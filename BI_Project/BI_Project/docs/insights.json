@@ -1,0 +1,18 @@
+{
+ "insights": [
+  "Total sales ₹6.10 Cr with profit ₹38.8 L (margin 6.4%).",
+  "West region leads sales (₹221 L); East has the lowest margin (5.4%).",
+  "Technology is the top category (₹403 L sales); best profit sub-category: Laptops.",
+  "Loss-making sub-category: Tables, Bookcases.",
+  "Margin falls from 10.8% (no discount) to -9.0% at 30-40% discount.",
+  "Oct–Dec drives 36% of sales (seasonal peak).",
+  "Top 10 customers give 27% of sales; 92% of customers ordered more than once."
+ ],
+ "kpi": {
+  "sales": 60993736.0,
+  "profit": 3884047.0,
+  "orders": 1191,
+  "customers": 179,
+  "margin": 6.367944078716542
+ }
+}

@@ -1,0 +1,7 @@
+Step,Result
+Raw rows,1215
+Duplicate rows removed,12
+Text columns trimmed + standardised case,done
+Unparseable dates,0
+Rows dropped (missing Sales),10
+Final clean rows,1193

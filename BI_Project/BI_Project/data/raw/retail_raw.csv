@@ -1,0 +1,1216 @@
+Order ID,Order Date,Ship Date,Ship Mode,Customer ID,Customer Name,Segment,Country,Region,State,City,Category,Sub-Category,Sales,Quantity,Discount,Profit
+ORD-20015,2024-10-22,2024-10-28,Second Class,CUST-1088,Zoya Joshi,Home Office,India,West,Maharashtra,Mumbai,Office Supplies,Paper,1105,1,0,296
+ORD-20256,2025-11-23,2025-11-24,Standard Class,CUST-1119,Kabir Patil,Home Office,India,west,Delhi,New Delhi,Office Supplies,Storage,19830,6,0.05,2188
+ORD-20291,2025-10-15,2025-10-19,Standard Class,CUST-1168,Rahul Sharma,Consumer,India,North,Delhi,New Delhi,Technology,Accessories,7024,4,0,1668
+ORD-20379,2024-07-22,2024-07-24,Second Class,CUST-1083,Aarav Mehta,Home Office,India,West,Gujarat,Ahmedabad,Office Supplies,Paper,3968,4,0,1128
+ORD-21047,2024-06-04,2024-06-09,Second Class,CUST-1087,Priya Verma,Home Office,India,South,Karnataka,Mysuru,Technology,Accessories,2440,5,0.2,361
+ORD-20324,2024-03-08,2024-03-10,Second Class,CUST-1003,Arjun Patil,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Chairs,53070,5,0.3,-564
+ORD-20700,2024-09-17,2024-09-22,First Class,CUST-1053,Kavya Sharma,Consumer,India,South,Kerala,Kochi,Office Supplies,Paper,771,3,0,248
+ORD-20140,2024-07-30,2024-07-31,First Class,CUST-1106,Ananya Mehta,Corporate,India,North,Punjab,Amritsar,Furniture,Tables,65835,3,0,-2863
+ORD-20575,2025-03-27,2025-04-03,Second Class,CUST-1028,Diya Joshi,Consumer,India,South,Kerala,Kochi,Furniture,Bookcases,45485,6,0.2,-3555
+ORD-20833,2025-03-29,2025-04-05,Standard Class,CUST-1180,Tara Patil,Consumer,India,East,Odisha,Bhubaneswar,Furniture,Bookcases,106542,6,0,803
+ORD-21161,2025-03-12,2025-03-17,Same Day,CUST-1088,Zoya Joshi,Home Office,India,West,Maharashtra,Mumbai,Office Supplies,Binders,3585,2,0.05,811
+ORD-20515,2024-07-26,2024-08-02,Same Day,CUST-1060,Vikram Iyer,Home Office,India,West,Maharashtra,Pune,Office Supplies,Binders,377,1,0,94
+ORD-20606,2025-11-03,2025-11-08,Second Class,CUST-1111,Zoya Mehta,Home Office,India,West,Gujarat,Surat,Office Supplies,Paper,1183,1,0,334
+ORD-20581,2024-12-23,2024-12-24,Same Day,CUST-1030,Vikram Das,Home Office,India,East,Odisha,Bhubaneswar,Furniture,Chairs,50515,6,0.2,3697
+ORD-21011,2025-04-20,2025-04-22,First Class,CUST-1128,Uma Patil,Consumer,India,West,Maharashtra,Nagpur,Furniture,Chairs,17476,2,0,2129
+ORD-21154,2024-11-29,2024-12-04,Standard Class,CUST-1113,Uma Gupta,Corporate,India,South,Karnataka,Mysuru,Furniture,Tables,47706,2,0,297
+ORD-20791,2024-01-26,2024-01-30,Standard Class,CUST-1165,Uma Reddy,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Bookcases,21372,3,0.2,-1878
+ORD-21024,2025-07-31,2025-08-06,First Class,CUST-1012,Kavya Gupta,Home Office,India,North,Uttar Pradesh,Lucknow,Technology,Phones,48480,3,0,8223
+ORD-21070,2024-05-14,2024-05-19,First Class,CUST-1154,Priya Das,Consumer,India,East,West Bengal,Siliguri,Furniture,Tables,46269,2,0.2,-3788
+ORD-20985,2025-11-12,2025-11-17,Second Class,CUST-1037,Uma Verma,Corporate,India,North,Delhi,New Delhi,Office Supplies,Storage,10532,2,0,1435
+ORD-20473,2025-03-23,2025-03-25,First Class,CUST-1141,Nikhil Iyer,Consumer,India,East,West Bengal,Siliguri,Furniture,Bookcases,6823,1,0,73
+ORD-20403,2025-06-23,2025-06-27,First Class,CUST-1049,Zoya Nair,Consumer,India,East,West Bengal,Kolkata,Furniture,Chairs,61236,5,0.1,6778
+ORD-20167,2025-04-23,2025-04-26,Same Day,CUST-1028,Diya Joshi,Consumer,India,South,Kerala,Kochi,Furniture,Bookcases,39176,4,0,-190
+ORD-20133,2025-12-13,2025-12-15,First Class,CUST-1157,Aarav Verma,Corporate,India,West,Gujarat,Ahmedabad,Office Supplies,Storage,1447,2,0.1,135
+ORD-20741,2024-11-16,2024-11-21,Standard Class,CUST-1028,Diya Joshi,Consumer,India,South,Kerala,Kochi,Technology,Phones,115326,6,0.4,-804
+ORD-20978,2025-10-03,2025-10-07,First Class,CUST-1088,Zoya Joshi,Home Office,India,West,Maharashtra,Mumbai,Furniture,Chairs,49010,6,0.3,-2175
+ORD-20435,2024-11-09,2024-11-16,Same Day,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Furniture,Chairs,36648,3,0.2,2305
+ORD-20271,2025-05-27,2025-05-30,Second Class,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Office Supplies,Paper,2999,3,0.3,421
+ORD-20576,2025-11-02,2025-11-04,First Class,CUST-1161,Aditya Das,Corporate,India,West,Gujarat,Ahmedabad,Office Supplies,Paper,914,1,0.05,257
+ORD-20156,2025-04-14,2025-04-19,Standard Class,CUST-1128,Uma Patil,Consumer,India,West,Maharashtra,Nagpur,Technology,Accessories,21168,5,0.1,4715
+ORD-20570,2025-03-21,2025-03-26,Standard Class,CUST-1093,Zoya Patil,Consumer,India,West,Maharashtra,Nagpur,Furniture,Chairs,4474,1,0.05,514
+ORD-20664,2025-08-12,2025-08-14,First Class,CUST-1175,Ananya Khan,Corporate,India,North,Delhi,New Delhi,Furniture,Bookcases,12369,1,0.1,-162
+ORD-20165,2024-07-05,2024-07-07,Same Day,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Technology,Phones,182126,6,0.1,25031
+ORD-20533,2025-03-04,2025-03-07,Second Class,CUST-1150,Rohan Mehta,Consumer,India,North,Punjab,Amritsar,Technology,Laptops,381732,6,0,40474
+ORD-20398,2024-10-02,2024-10-03,First Class,CUST-1059,Meera Iyer,Home Office,India,West,Gujarat,Ahmedabad,Furniture,Chairs,25459,2,0.2,1252
+ORD-20509,2025-11-10,2025-11-15,First Class,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Technology,Accessories,9913,5,0.05,2379
+ORD-20352,2025-11-15,2025-11-19,First Class,CUST-1088,Zoya Joshi,Home Office,India,West,Maharashtra,Mumbai,Technology,Laptops,265012,4,0,41089
+ORD-20311,2025-08-06,2025-08-08,First Class,CUST-1077,Diya Khan,Corporate,India,East,Odisha,Bhubaneswar,Office Supplies,Paper,130,1,0,37
+ORD-20520,2025-11-06,2025-11-08,Same Day,CUST-1056,Kavya Reddy,Corporate,India,North,Delhi,New Delhi,Technology,Accessories,15952,4,0.3,1725
+ORD-20523,2024-09-10,2024-09-12,First Class,CUST-1110,Neha Joshi,Home Office,India,West,Maharashtra,Nagpur,Technology,Phones,43349,4,0.4,-682
+ORD-20428,2024-04-13,2024-04-16,Second Class,CUST-1128,Uma Patil,Consumer,India,West,Maharashtra,Nagpur,Office Supplies,Binders,1262,1,0.05,296
+ORD-20869,2025-03-14,2025-03-19,First Class,CUST-1058,Neha Patil,Consumer,India,West,Maharashtra,Mumbai,Furniture,Tables,67836,4,0.3,-9571
+ORD-21147,2024-12-07,2024-12-12,Standard Class,CUST-1037,Uma Verma,Corporate,India,North,Delhi,New Delhi,Technology,Laptops,303053,6,0.1,16212
+ORD-20391,2025-09-03,2025-09-04,Standard Class,CUST-1020,Diya Patil,Corporate,India,East,Odisha,Bhubaneswar,Office Supplies,Paper,642,3,0,175
+ORD-20601,2025-07-02,2025-07-07,Standard Class,CUST-1097,Aarav Singh,Consumer,India,West,Gujarat,Ahmedabad,Office Supplies,Binders,3407,6,0.1,598
+ORD-20564,2024-06-02,2024-06-03,Same Day,CUST-1106,Ananya Mehta,Corporate,India,south,Punjab,Amritsar,Technology,Laptops,223204,5,0.2,1995
+ORD-20884,2025-12-24,2025-12-31,Standard Class,CUST-1028,Diya Joshi,Consumer,India,South,Kerala,Kochi,Furniture,Bookcases,32346,6,0.1,-1219
+ORD-20151,2025-06-13,2025-06-18,Standard Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Office Supplies,Binders,2737,5,0.3,295
+ORD-20592,2025-08-02,2025-08-06,Second Class,CUST-1101,Meera Khan,Consumer,India,North,Uttar Pradesh,Noida,Technology,Phones,246155,5,0,41073
+ORD-20990,2024-12-31,2025-01-05,Standard Class,CUST-1070,Meera Gupta,Home Office,India,North,Punjab,Amritsar,Furniture,Chairs,20682,3,0,2775
+ORD-20746,2024-05-23,2024-05-24,First Class,CUST-1106,Ananya Mehta,Corporate,India,North,Punjab,Amritsar,Office Supplies,Binders,2383,1,0,480
+ORD-20634,2024-11-29,2024-12-02,Second Class,CUST-1032,Kavya Sharma,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Tables,33248,3,0.1,-2216
+ORD-20443,2025-12-30,2026-01-02,Same Day,CUST-1031,Vikram Verma,Consumer,India,West,Gujarat,Surat,Furniture,Chairs,41316,3,0.2,3166
+ORD-21009,2024-12-18,2024-12-22,First Class,CUST-1179,Sanjay Verma,Home Office,India,East,Odisha,Bhubaneswar,Furniture,Tables,28521,1,0,-449
+ORD-20289,2025-09-05,2025-09-10,Second Class,CUST-1108,Aditya Khan,Consumer,India,South,Tamil Nadu,Coimbatore,Technology,Laptops,299934,6,0,24112
+ORD-20346,2024-08-24,2024-08-26,Second Class,CUST-1104,Vikram Singh,Consumer,India,East,Odisha,Bhubaneswar,Technology,Accessories,23182,6,0.05,4313
+ORD-20004,2024-11-12,2024-11-13,Same Day,CUST-1141,Nikhil Iyer,Consumer,India,East,West Bengal,Siliguri,Technology,Accessories,26490,6,0,6814
+ORD-20657,2025-08-26,2025-08-30,Second Class,CUST-1021,Vikram Gupta,Consumer,India,West,Maharashtra,Mumbai,Furniture,Chairs,44901,3,0,5911
+ORD-20363,2024-11-10,2024-11-12,Second Class,CUST-1141,Nikhil Iyer,Consumer,India,East,West Bengal,Siliguri,Office Supplies,Paper,5964,6,0,1951
+ORD-20001,2024-01-12,2024-01-16,Same Day,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Furniture,Tables,89204,5,0.3,-14126
+ORD-20691,2024-10-02,2024-10-07,First Class,CUST-1128,Uma Patil,Consumer,India,West,Maharashtra,Nagpur,Office Supplies,Paper,1576,4,0,433
+ORD-20206,2025-01-09,2025-01-15,Standard Class,CUST-1096,Aditya Gupta,Consumer,India,South,Karnataka,Bengaluru,Office Supplies,Paper,2910,2,0,864
+ORD-20425,2024-11-08,2024-11-13,Standard Class,CUST-1042,Uma Khan,Consumer,India,South,Karnataka,Mysuru,Technology,Phones,28883,1,0.2,2723
+ORD-21174,2025-02-12,2025-02-15,First Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Office Supplies,Paper,1965,4,0.05,554
+ORD-21130,2024-09-09,2024-09-12,Same Day,CUST-1036,Aarav Sharma,Corporate,India,West,Gujarat,Surat,Furniture,Chairs,58686,5,0.05,5554
+ORD-20157,2025-03-26,2025-04-01,Standard Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Office Supplies,Paper,,5,0.1,391
+ORD-20055,2024-02-21,2024-02-22,First Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Office Supplies,Paper,1901,6,0.2,415
+ORD-21063,2024-10-15,2024-10-20,Standard Class,CUST-1122,Priya Sharma,Consumer,India,North,Punjab,Amritsar,Technology,Accessories,6377,5,0.3,484
+ORD-20997,2025-05-31,2025-06-06,First Class,CUST-1175,Ananya Khan,Corporate,India,North,Delhi,New Delhi,Office Supplies,Storage,11448,6,0.2,635
+ORD-20519,2025-08-13,2025-08-14,First Class,CUST-1156,Meera Khan,Consumer,India,South,Tamil Nadu,Coimbatore,Technology,Laptops,84888,1,0,10888
+ORD-20345,2024-10-29,2024-10-30,Standard Class,CUST-1146,Neha Joshi,Corporate,India,North,Punjab,Ludhiana,Furniture,Tables,16728,2,0,70
+ORD-20849,2024-11-14,2024-11-17,Second Class,CUST-1084,Kabir Nair,Consumer,India,North,Uttar Pradesh,Lucknow,Office Supplies,Paper,318,1,0,90
+ORD-21170,2025-12-22,2025-12-23,Standard Class,CUST-1151,Kabir Joshi,Consumer,India,East,West Bengal,Siliguri,Furniture,Chairs,41850,3,0,4971
+ORD-20574,2024-11-04,2024-11-08,Same Day,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Office Supplies,Storage,30270,6,0,4072
+ORD-20577,2025-03-18,2025-03-21,First Class,CUST-1088,Zoya Joshi,Home Office,India,West,Maharashtra,Mumbai,Furniture,Chairs,47040,5,0,5259
+ORD-20505,2024-12-02,2024-12-03,Same Day,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Office Supplies,Paper,1941,3,0,537
+ORD-20282,2025-12-08,2025-12-11,Standard Class,CUST-1180,Tara Patil,Consumer,India,East,Odisha,Bhubaneswar,Furniture,Chairs,8364,1,0.2,517
+ORD-20229,2025-01-24,2025-01-26,Same Day,CUST-1080,Nikhil Reddy,Home Office,India,South,Kerala,Kochi,Technology,Laptops,212292,3,0,28773
+ORD-20588,2024-09-13,2024-09-16,Second Class,CUST-1158,Priya Mehta,Consumer,India,South,Karnataka,Bengaluru,Furniture,Bookcases,36945,5,0,19
+ORD-21008,2024-12-15,2024-12-17,First Class,CUST-1066,Diya Nair,Home Office,India,South,Tamil Nadu,Coimbatore,Technology,Phones,109638,3,0,17188
+ORD-20517,2024-04-16,2024-04-23,Standard Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Office Supplies,Binders,7880,4,0.1,1486
+ORD-20878,2025-06-15,2025-06-22,Second Class,CUST-1112,Sanjay Nair, Consumer ,India,North,Punjab,Ludhiana,Office Supplies,Paper,5476,5,0.2,1085
+ORD-20131,2024-06-08,2024-06-10,Second Class,CUST-1009,Kabir Patil,Home Office,India,North,Delhi,New Delhi,Technology,Laptops,68627,1,0.1,5563
+ORD-20268,2024-12-15,2024-12-21,Second Class,CUST-1137,Vivaan Verma,Corporate,India,East,West Bengal,Siliguri,Furniture,Bookcases,31133,4,0.2,-1893
+ORD-21148,2025-06-21,2025-06-25,Standard Class,CUST-1012,Kavya Gupta,Home Office,India,North,Uttar Pradesh,Lucknow,Technology,Phones,80485,5,0,13990
+ORD-20563,2025-05-15,2025-05-19,Second Class,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Technology,Laptops,202787,5,0.05,22334
+ORD-20690,2024-05-30,2024-06-01,Second Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Technology,Accessories,1107,1,0.1,214
+ORD-20043,2024-03-18,2024-03-19,First Class,CUST-1074,Zoya Nair,Home Office,India,West,Maharashtra,Nagpur,Furniture,Bookcases,12061,3,0.1,-945
+ORD-20949,2025-11-13,2025-11-14,First Class,CUST-1125,Aarav Iyer,Consumer,India,South,Tamil Nadu,Coimbatore,Technology,Accessories,16556,3,0.05,3856
+ORD-20210,2025-07-23,2025-07-29,First Class,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Furniture,Chairs,63380,5,0,7243
+ORD-20611,2025-02-11,2025-02-15,Standard Class,CUST-1002,Aditya Khan,Consumer,India,West,Maharashtra,Mumbai,Furniture,Bookcases,4268,1,0.1,-29
+ORD-20839,2025-04-04,2025-04-10,Second Class,CUST-1163,Kavya Joshi,Consumer,India,North,Uttar Pradesh,Lucknow,Technology,Accessories,4962,1,0,1341
+ORD-20235,2025-08-16,2025-08-19,Standard Class,CUST-1008,Uma Gupta,Consumer,India,West,Gujarat,Surat,Technology,Accessories,21071,6,0.1,4135
+ORD-20102,2025-11-24,2025-11-30,Second Class,CUST-1068,Meera Sharma,Consumer,India,South,Tamil Nadu,Chennai,Technology,Accessories,11351,2,0.05,2306
+ORD-20267,2025-12-29,2026-01-04,Standard Class,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Office Supplies,Binders,2616,3,0,673
+ORD-20142,2024-01-12,2024-01-18,First Class,CUST-1028,Diya Joshi,Consumer,India,South,Kerala,Kochi,Technology,Phones,219992,4,0,32237
+ORD-20909,2025-09-25,2025-10-02,Second Class,CUST-1144,Priya Verma,Consumer,India,West,Gujarat,Surat,Office Supplies,Binders,268,1,0.2,28
+ORD-21136,2025-09-01,2025-09-03,Second Class,CUST-1154,Priya Das,Consumer,India,East,West Bengal,Siliguri,Technology,Laptops,228676,4,0.3,-4377
+ORD-20359,2024-09-10,2024-09-15,First Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Office Supplies,Binders,3600,5,0.05,839
+ORD-20169,2025-08-05,2025-08-10,Standard Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Furniture,Tables,86676,5,0.4,-22299
+ORD-20272,2025-12-30,2026-01-01,Second Class,CUST-1118,Uma Mehta,Consumer,India,East,Odisha,Bhubaneswar,Office Supplies,Binders,10058,5,0.1,1527
+ORD-20030,2025-07-08,2025-07-12,Same Day,CUST-1021,Vikram Gupta,Consumer,India,West,Maharashtra,Mumbai,Office Supplies,Binders,6327,4,0.05,1245
+ORD-20845,2025-06-26,2025-06-27,First Class,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Furniture,Chairs,44013,4,0.2,652
+ORD-20320,2025-10-04,2025-10-10,Standard Class,CUST-1046,Aarav Das,Corporate,India,West,Maharashtra,Mumbai,Office Supplies,Paper,4963,5,0.3,733
+ORD-20973,2025-09-28,2025-10-01,Second Class,CUST-1088,Zoya Joshi,Home Office,India,West,Maharashtra,Mumbai,Furniture,Bookcases,25100,5,0.2,-1764
+ORD-20889,2024-05-18,2024-05-25,Standard Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Technology,Phones,104152,2,0,16534
+ORD-20258,2024-05-20,2024-05-25,Standard Class,CUST-1008,Uma Gupta,Consumer,India,West,Gujarat,Surat,Furniture,Tables,75756,3,0,1018
+ORD-20976,2025-02-27,2025-03-04,Standard Class,CUST-1043,Diya Sharma,Corporate,India,West,Maharashtra,Mumbai,Furniture,Bookcases,15850,1,0,-200
+ORD-21096,2025-03-27,2025-04-03,Same Day,CUST-1106,Ananya Mehta,Corporate,India,North,Punjab,Amritsar,Furniture,Tables,27516,2,0,-1576
+ORD-20085,2025-08-11,2025-08-12,Standard Class,CUST-1008,Uma Gupta,Consumer,India,West,Gujarat,Surat,Office Supplies,Binders,1975,1,0,509
+ORD-20194,2024-08-28,2024-09-02,Second Class,CUST-1151,Kabir Joshi,Consumer,India,East,West Bengal,Siliguri,Technology,Accessories,4374,6,0.1,703
+ORD-20707,2024-12-28,2025-01-03,Second Class,CUST-1134,Kabir Sharma,Home Office,India,West,Maharashtra,Nagpur,Furniture,Chairs,82123,5,0.05,11457
+ORD-21016,2024-10-23,2024-10-26,Standard Class,CUST-1038,Kabir Patil,Home Office,India,East,Odisha,Bhubaneswar,Furniture,Chairs,56906,5,0.3,-797
+ORD-20319,2024-04-10,2024-04-14,Same Day,CUST-1139,Rohan Singh,Corporate,India,South,Kerala,Kochi,Office Supplies,Binders,2059,6,0.2,184
+ORD-20602,2025-02-21,2025-02-25,First Class,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Furniture,Tables,29127,1,0,436
+ORD-20935,2024-12-23,2024-12-25,Second Class,CUST-1016,Rahul Iyer,Consumer,India,South,Karnataka,Mysuru,Technology,Accessories,8429,3,0.2,1307
+ORD-20168,2025-09-15,2025-09-18,Standard Class,CUST-1063,Sanjay Mehta,Consumer,India,North,Uttar Pradesh,Lucknow,Technology,Phones,27862,2,0.2,1165
+ORD-20768,2024-08-02,2024-08-07,Same Day,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Office Supplies,Paper,6944,6,0.1,1492
+ORD-20914,2024-04-15,2024-04-18,First Class,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Furniture,Bookcases,8992,2,0,216
+ORD-20682,2024-06-02,2024-06-09,Same Day,CUST-1104,Vikram Singh,Consumer,India,East,Odisha,Bhubaneswar,Technology,Accessories,24360,5,0,6039
+ORD-20642,2025-12-19,2025-12-21,Same Day,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Furniture,Chairs,6811,1,0.2,534
+ORD-21198,2024-12-03,2024-12-09,Standard Class,CUST-1003,Arjun Patil,Consumer,India,West,Gujarat,Ahmedabad,Office Supplies,Paper,5018,4,0.1,1389
+ORD-20771,2025-03-01,2025-03-05,First Class,CUST-1126,Aarav Patil,Consumer,India,South,Tamil Nadu,Coimbatore,Furniture,Bookcases,45400,3,0.05,-992
+ORD-20969,2024-12-26,2024-12-29,First Class,CUST-1077,Diya Khan,Corporate,India,East,Odisha,Bhubaneswar,Office Supplies,Binders,12080,5,0,2213
+ORD-20214,2025-10-20,2025-10-24,Same Day,CUST-1076,Zoya Das,Corporate,India,North,Punjab,Amritsar,Office Supplies,Binders,2458,1,0,533
+ORD-21092,2025-05-01,2025-05-08,First Class,CUST-1067,Aditya Das,Home Office,India,North,Uttar Pradesh,Noida,Furniture,Chairs,48354,6,0,6690
+ORD-20559,2024-02-04,2024-02-08,First Class,CUST-1039,Nikhil Gupta,Consumer,India,West,Maharashtra,Pune,Technology,Phones,215505,5,0,37597
+ORD-20011,2024-04-19,2024-04-26,Standard Class,CUST-1150,Rohan Mehta,Consumer,India,North,Punjab,Amritsar,Office Supplies,Binders,582,2,0,149
+ORD-20643,2025-02-01,2025-02-02,Standard Class,CUST-1128,Uma Patil,Consumer,India,West,Maharashtra,Nagpur,Technology,Laptops,168627,4,0.3,-10768
+ORD-20277,2024-10-07,2024-10-12,Same Day,CUST-1088,Zoya Joshi,Home Office,India,West,Maharashtra,Mumbai,Technology,Accessories,18485,5,0,4454
+ORD-21026,2024-06-01,2024-06-03,First Class,CUST-1026,Nikhil Sharma,Home Office,India,North,Delhi,New Delhi,Office Supplies,Storage,6630,2,0,570
+ORD-20187,2024-01-16,2024-01-17,Second Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Furniture,Chairs,58993,6,0.3,1128
+ORD-20854,2024-07-11,2024-07-13,Standard Class,CUST-1157,Aarav Verma,Corporate,India,West,Gujarat,Ahmedabad,Technology,Laptops,145784,2,0,18615
+ORD-21054,2024-09-30,2024-10-02,Same Day,CUST-1013,Nikhil Singh,Corporate,India,South,Tamil Nadu,Coimbatore,Technology,Laptops,262137,3,0,34829
+ORD-20103,2025-05-01,2025-05-05,Standard Class,CUST-1110,Neha Joshi,Home Office,India,West,Maharashtra,Nagpur,Furniture,Bookcases,91133,6,0.2,-6718
+ORD-20254,2025-11-03,2025-11-10,Same Day,CUST-1169,Nikhil Gupta,Home Office,India,West,Maharashtra,Mumbai,Furniture,Bookcases,35248,3,0.1,-748
+ORD-20199,2024-10-02,2024-10-06,Same Day,CUST-1125,Aarav Iyer,Consumer,India,South,Tamil Nadu,Coimbatore,Office Supplies,Storage,10365,3,0.05,1377
+ORD-20212,2025-03-29,2025-04-02,First Class,CUST-1111,Zoya Mehta,Home Office,India,West,Gujarat,Surat,Furniture,Chairs,6270,1,0.2,486
+ORD-20705,2025-07-24,2025-07-30,First Class,CUST-1156,Meera Khan,Consumer,India,South,Tamil Nadu,Coimbatore,Furniture,Chairs,59746,6,0.1,3350
+ORD-20400,2025-08-10,2025-08-11,Standard Class,CUST-1094,Kabir Verma,Corporate,India,North,Delhi,New Delhi,Technology,Phones,97205,3,0.1,12287
+ORD-20607,2024-04-02,2024-04-06,Standard Class,CUST-1084,Kabir Nair, Consumer ,India,North,Uttar Pradesh,Lucknow,Office Supplies,Storage,3272,2,0,511
+ORD-21180,2025-05-26,2025-05-30,First Class,CUST-1085,Sanjay Gupta,Corporate,India,West,Maharashtra,Mumbai,Furniture,Chairs,14393,1,0.2,906
+ORD-20459,2025-07-08,2025-07-14,Second Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Furniture,Chairs,36306,6,0,4382
+ORD-20945,2025-07-27,2025-08-03,Same Day,CUST-1067,Aditya Das,Home Office,India,North,Uttar Pradesh,Noida,Technology,Phones,109810,2,0,19348
+ORD-20792,2025-01-25,2025-01-30,Second Class,CUST-1101,Meera Khan,Consumer,India,North,Uttar Pradesh,Noida,Technology,Laptops,452634,6,0,44574
+ORD-20965,2024-01-16,2024-01-23,Standard Class,CUST-1030,Vikram Das,Home Office,India,East,Odisha,Bhubaneswar,Furniture,Bookcases,21833,2,0.05,498
+ORD-21169,2025-04-19,2025-04-21,Second Class,CUST-1178,Tara Sharma,Consumer,India,North,Punjab,Amritsar,Furniture,Tables,95140,5,0.2,-8516
+ORD-21081,2025-10-08,2025-10-14,Standard Class,CUST-1020,Diya Patil,Corporate,India,East,Odisha,Bhubaneswar,Technology,Phones,124295,5,0,16255
+ORD-20780,2025-06-15,2025-06-19,Standard Class,CUST-1026,Nikhil Sharma,Home Office,India,North,Delhi,New Delhi,Office Supplies,Binders,6334,4,0.3,422
+ORD-20021,2025-12-21,2025-12-27,First Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Furniture,Tables,55555,5,0,999
+ORD-20098,2025-08-06,2025-08-11,First Class,CUST-1147,Isha Patil,Corporate,India,South,Tamil Nadu,Coimbatore,Office Supplies,Storage,14016,4,0,1638
+ORD-20824,2024-08-21,2024-08-26,Second Class,CUST-1168,Rahul Sharma,Consumer,India,North,Delhi,New Delhi,Technology,Phones,61173,3,0.3,1532
+ORD-20567,2024-03-25,2024-03-29,Same Day,CUST-1175,Ananya Khan,Corporate,India,North,Delhi,New Delhi,Technology,Accessories,9210,6,0,1854
+ORD-20783,2024-02-01,2024-02-08,Second Class,CUST-1119,Kabir Patil,Home Office,India,North,Delhi,New Delhi,Furniture,Chairs,25542,4,0.2,1355
+ORD-20781,2024-07-31,2024-08-02,Same Day,CUST-1030,Vikram Das,Home Office,India,East,Odisha,Bhubaneswar,Furniture,Tables,64880,4,0,249
+ORD-21179,2025-07-01,2025-07-08,First Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Office Supplies,Binders,6895,5,0.3,348
+ORD-20993,2024-11-04,2024-11-05,Second Class,CUST-1018,Isha Singh,Consumer,India,North,Punjab,Ludhiana,Office Supplies,Binders,2333,2,0.2,337
+ORD-20608,2024-06-05,2024-06-12,Same Day,CUST-1164,Meera Gupta,Corporate,India,South,Tamil Nadu,Coimbatore,Technology,Phones,85136,2,0,16060
+ORD-20233,2024-11-03,2024-11-09,First Class,CUST-1031,Vikram Verma,Consumer,India,West,Gujarat,Surat,Technology,Accessories,13320,3,0,2928
+ORD-20537,2024-10-21,2024-10-26,Second Class,CUST-1056,Kavya Reddy,Corporate,India,North,Delhi,New Delhi,Office Supplies,Paper,5228,4,0,1559
+ORD-20558,2025-07-29,2025-08-01,Standard Class,CUST-1066,Diya Nair,Home Office,India,South,Tamil Nadu,Coimbatore,Office Supplies,Binders,2796,4,0,558
+ORD-20448,2025-04-27,2025-04-30,Standard Class,CUST-1128,Uma Patil,Consumer,India,West,Maharashtra,Nagpur,Technology,Phones,55818,5,0.3,-1512
+ORD-21155,2025-10-17,2025-10-19,Same Day,CUST-1009,Kabir Patil,Home Office,India,North,Delhi,New Delhi,Office Supplies,Storage,17600,4,0,2456
+ORD-20534,2024-11-06,2024-11-10,Same Day,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Office Supplies,Binders,1394,1,0.3,49
+ORD-21152,2025-11-16,2025-11-17,Second Class,CUST-1017,Diya Verma,Corporate,India,North,Delhi,New Delhi,Furniture,Tables,59183,6,0.05,-4644
+ORD-20183,2025-04-09,2025-04-10,Same Day,CUST-1119,Kabir Patil,Home Office,India,North,Delhi,New Delhi,Office Supplies,Storage,7820,3,0.05,513
+ORD-20597,2024-05-19,2024-05-22,Standard Class,CUST-1072,Zoya Reddy,Consumer,India,West,Gujarat,Surat,Office Supplies,Binders,11788,6,0.05,1983
+ORD-20902,2025-06-14,2025-06-20,Standard Class,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Office Supplies,Binders,6250,4,0.2,586
+ORD-20292,2024-07-10,2024-07-15,Same Day,CUST-1134,Kabir Sharma,Home Office,India,West,Maharashtra,Nagpur,Office Supplies,Paper,5740,5,0,1641
+ORD-20986,2025-11-14,2025-11-15,Second Class,CUST-1068,Meera Sharma,Consumer,India,South,Tamil Nadu,Chennai,Technology,Laptops,126663,3,0.05,7074
+ORD-20373,2025-01-05,2025-01-12,Second Class,CUST-1030,Vikram Das,Home Office,India,East,Odisha,Bhubaneswar,Office Supplies,Storage,691,1,0,105
+ORD-20401,2025-01-20,2025-01-26,First Class,CUST-1105,Sanjay Das,Consumer,India,West,Gujarat,Surat,Technology,Phones,32879,1,0.1,3464
+ORD-20091,2025-10-12,2025-10-16,Standard Class,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Technology,Phones,171014,4,0.1,19162
+ORD-21141,2025-09-04,2025-09-09,First Class,CUST-1175,Ananya Khan,Corporate,India,North,Delhi,New Delhi,Furniture,Bookcases,16979,1,0.1,-644
+ORD-20921,2024-09-30,2024-10-05,Second Class,CUST-1104,Vikram Singh,Consumer,India,East,Odisha,Bhubaneswar,Technology,Phones,40754,1,0.2,3876
+ORD-21034,2025-11-21,2025-11-24,Second Class,CUST-1080,Nikhil Reddy,Home Office,India,South,Kerala,Kochi,Technology,Phones,328018,6,0.05,31187
+ORD-20716,2024-07-06,2024-07-07,Standard Class,CUST-1152,Aditya Sharma,Corporate,India,West,Maharashtra,Pune,Furniture,Chairs,67370,6,0.1,7442
+ORD-20899,2024-10-02,2024-10-03,First Class,CUST-1054,Nikhil Nair,Corporate,India,East,Odisha,Bhubaneswar,Technology,Laptops,201658,4,0.2,2643
+ORD-21187,2025-12-18,2025-12-22,Second Class,CUST-1154,Priya Das,Consumer,India,East,West Bengal,Siliguri,Technology,Phones,25717,3,0.3,864
+ORD-20232,2024-08-20,2024-08-21,First Class,CUST-1032,Kavya Sharma,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Tables,76863,3,0,-3993
+ORD-20723,2025-07-09,2025-07-13,Standard Class,CUST-1113,Uma Gupta,Corporate,India,South,Karnataka,Mysuru,Technology,Accessories,2965,1,0.05,742
+ORD-20040,2025-06-27,2025-06-30,Same Day,CUST-1031,Vikram Verma,Consumer,India,West,Gujarat,Surat,Office Supplies,Paper,1220,4,0.1,310
+ORD-20076,2024-02-28,2024-03-01,First Class,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Technology,Accessories,6066,4,0.1,1123
+ORD-20692,2025-09-24,2025-09-27,Second Class,CUST-1002,Aditya Khan,Consumer,India,West,Maharashtra,Mumbai,Technology,Accessories,2866,1,0.1,472
+ORD-20148,2025-03-29,2025-04-02,Second Class,CUST-1124,Meera Reddy,Corporate,India,South,Karnataka,Bengaluru,Technology,Phones,42468,4,0,7986
+ORD-20073,2024-11-01,2024-11-04,First Class,CUST-1021,Vikram Gupta,Consumer,India,west,Maharashtra,Mumbai,Furniture,Chairs,15126,4,0.2,570
+ORD-20881,2024-12-21,2024-12-26,Standard Class,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Furniture,Tables,78551,5,0.05,-404
+ORD-20720,2025-03-11,2025-03-14,Same Day,CUST-1111,Zoya Mehta,Home Office,India,West,Gujarat,Surat,Furniture,Chairs,42756,6,0.05,3899
+ORD-20077,2024-01-27,2024-01-28,First Class,CUST-1086,Aditya Gupta,Consumer,India,West,Gujarat,Ahmedabad,Technology,Phones,56988,3,0,8027
+ORD-20463,2024-01-17,2024-01-24,Second Class,CUST-1028,Diya Joshi,Consumer,India,South,Kerala,Kochi,Office Supplies,Paper,1955,2,0.05,543
+ORD-20182,2024-12-04,2024-12-11,First Class,CUST-1119,Kabir Patil,Home Office,India,North,Delhi,New Delhi,Office Supplies,Storage,22060,5,0,3112
+ORD-21103,2025-02-16,2025-02-18,Same Day,CUST-1036,Aarav Sharma,Corporate,India,West,Gujarat,Surat,Furniture,Bookcases,70570,4,0.05,-1923
+ORD-20645,2024-09-01,2024-09-03,Same Day,CUST-1111,Zoya Mehta,Home Office,India,West,Gujarat,Surat,Furniture,Tables,30823,2,0.1,-1831
+ORD-20961,2025-04-03,2025-04-10,Standard Class,CUST-1160,Vivaan Singh,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Tables,45216,3,0,-1768
+ORD-21108,2025-10-29,2025-11-04,Same Day,CUST-1030,Vikram Das,Home Office,India,East,Odisha,Bhubaneswar,Furniture,Bookcases,45534,3,0,97
+ORD-20386,2025-09-23,2025-09-24,First Class,CUST-1051,Priya Joshi,Consumer,India,South,Karnataka,Bengaluru,Technology,Phones,98804,4,0.05,12259
+ORD-20127,2024-04-21,2024-04-22,First Class,CUST-1126,Aarav Patil,Consumer,India,South,Tamil Nadu,Coimbatore,Technology,Laptops,203294,3,0.2,764
+ORD-20828,2024-05-12,2024-05-17,Standard Class,CUST-1102,Arjun Patil,Consumer,India,East,West Bengal,Kolkata,Furniture,Bookcases,45144,4,0,1679
+ORD-21173,2025-02-07,2025-02-13,First Class,CUST-1098,Rohan Joshi,Consumer,India,West,Maharashtra,Nagpur,Furniture,Bookcases,5435,1,0,-112
+ORD-20087,2025-07-04,2025-07-06,Standard Class,CUST-1090,Aditya Sharma,Corporate,India,South,Karnataka,Bengaluru,Technology,Accessories,2798,2,0.4,139
+ORD-20894,2025-10-26,2025-11-01,Second Class,CUST-1105,Sanjay Das,Consumer,India,West,Gujarat,Surat,Technology,Laptops,339328,5,0.2,4865
+ORD-20461,2025-11-18,2025-11-23,Second Class,CUST-1055,Zoya Nair,Corporate,India,West,Gujarat,Surat,Technology,Accessories,9401,3,0.1,1781
+ORD-20831,2025-09-25,2025-09-28,Standard Class,CUST-1134,Kabir Sharma,Home Office,India,West,Maharashtra,Nagpur,Technology,Accessories,2510,1,0.2,315
+ORD-20205,2025-08-26,2025-08-31,First Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Furniture,Bookcases,6094,2,0.4,-950
+ORD-21031,2024-03-22,2024-03-24,First Class,CUST-1156,Meera Khan,Consumer,India,South,Tamil Nadu,Coimbatore,Office Supplies,Storage,5640,2,0.4,-365
+ORD-20962,2024-01-02,2024-01-05,Same Day,CUST-1101,Meera Khan,Consumer,India,North,Uttar Pradesh,Noida,Furniture,Tables,61792,5,0.2,-5129
+ORD-20024,2024-02-04,2024-02-07,Same Day,CUST-1033,Meera Nair,Corporate,India,West,Maharashtra,Nagpur,Furniture,Tables,80636,4,0.1,-2542
+ORD-20480,2024-08-02,2024-08-07,Same Day,CUST-1126,Aarav Patil,Consumer,India,South,Tamil Nadu,Coimbatore,Technology,Phones,83962,3,0.2,6055
+ORD-20655,2024-09-04,2024-09-07,Standard Class,CUST-1097,Aarav Singh,Consumer,India,West,Gujarat,Ahmedabad,Technology,Phones,123816,4,0,21735
+ORD-20765,2025-08-22,2025-08-26,Second Class,CUST-1037,Uma Verma,Corporate,India,North,Delhi,New Delhi,Office Supplies,Paper,7027,6,0.2,1290
+ORD-20623,2025-06-14,2025-06-19,Second Class,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Furniture,Tables,81054,6,0.05,-4238
+ORD-20753,2024-12-24,2024-12-25,First Class,CUST-1053,Kavya Sharma,Consumer,India,South,Kerala,Kochi,Furniture,Chairs,10448,1,0,1734
+ORD-20455,2024-10-07,2024-10-10,First Class,CUST-1107,Rohan Verma,Consumer,India,South,Tamil Nadu,Chennai,Office Supplies,Storage,3172,1,0.1,309
+ORD-20494,2024-09-14,2024-09-15,Same Day,CUST-1142,Nikhil Iyer,Home Office,India,North,Uttar Pradesh,Lucknow,Furniture,Tables,18089,3,0.2,-2079
+ORD-20175,2024-12-31,2025-01-03,Second Class,CUST-1055,Zoya Nair,Corporate,India,West,Gujarat,Surat,Furniture,Tables,46848,6,0.05,-839
+ORD-21025,2024-04-16,2024-04-18,First Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Technology,Laptops,357858,5,0.1,37096
+ORD-20598,2024-01-27,2024-02-03,Standard Class,CUST-1003,Arjun Patil,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Chairs,15644,2,0,2590
+ORD-20988,2024-10-17,2024-10-19,Standard Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Office Supplies,Binders,3730,6,0.4,2
+ORD-20409,2025-01-27,2025-01-30,Second Class,CUST-1139,Rohan Singh,Corporate,India,South,Kerala,Kochi,Office Supplies,Paper,4503,4,0.05,1405
+ORD-21182,2024-08-07,2024-08-09,Second Class,CUST-1090,Aditya Sharma,Corporate,India,South,Karnataka,Bengaluru,Office Supplies,Storage,7756,5,0.2,-153
+ORD-20283,2024-12-11,2024-12-16,First Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Furniture,Tables,28571,4,0.3,-4057
+ORD-20177,2024-07-20,2024-07-21,First Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Office Supplies,Paper,798,1,0.4,51
+ORD-20101,2025-07-18,2025-07-25,Same Day,CUST-1012,Kavya Gupta,Home Office,India,North,Uttar Pradesh,Lucknow,Technology,Phones,34382,3,0.05,4688
+ORD-20532,2024-07-24,2024-07-30,Second Class,CUST-1022,Kavya Mehta,Consumer,India,West,Maharashtra,Pune,Furniture,Tables,66787,4,0.2,-7845
+ORD-21001,2025-10-29,2025-11-01,Second Class,CUST-1113,Uma Gupta,Corporate,India,South,Karnataka,Mysuru,Technology,Laptops,102195,2,0.05,11266
+ORD-20013,2025-09-08,2025-09-09,Same Day,CUST-1088,Zoya Joshi,Home Office,India,West,Maharashtra,Mumbai,Technology,Laptops,99981,3,0.1,9311
+ORD-20120,2024-06-26,2024-06-29,Standard Class,CUST-1004,Arjun Gupta,Home Office,India,South,Kerala,Kochi,Technology,Phones,108204,4,0,16413
+ORD-20613,2025-07-06,2025-07-07,First Class,CUST-1103,Nikhil Joshi,Consumer,India,North,Punjab,Ludhiana,Office Supplies,Storage,24174,6,0,2079
+ORD-20216,2024-10-28,2024-11-04,Standard Class,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Furniture,Bookcases,18992,4,0.2,-2332
+ORD-20656,2025-06-26,2025-07-03,Standard Class,CUST-1175,Ananya Khan,Corporate,India,North,Delhi,New Delhi,Technology,Accessories,30816,6,0,8527
+ORD-20813,2025-01-01,2025-01-05,Same Day,CUST-1047,Meera Nair,Consumer,India,North,Uttar Pradesh,Noida,Furniture,Tables,115258,6,0.2,-14415
+ORD-20633,2024-01-02,2024-01-07,Second Class,CUST-1112,Sanjay Nair,Consumer,India,North,Punjab,Ludhiana,Office Supplies,Binders,9590,5,0,1870
+ORD-21084,2025-06-04,2025-06-11,Same Day,CUST-1169,Nikhil Gupta,Home Office,India,West,Maharashtra,Mumbai,Furniture,Tables,77410,4,0.05,-2534
+ORD-20750,2024-09-18,2024-09-25,First Class,CUST-1129,Arjun Sharma,Corporate,India,West,Maharashtra,Mumbai,Furniture,Chairs,47830,5,0.1,3901
+ORD-20666,2024-10-09,2024-10-15,Standard Class,CUST-1160,Vivaan Singh,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Chairs,14876,2,0,1700
+ORD-20638,2024-01-05,2024-01-12,Standard Class,CUST-1154,Priya Das,Consumer,India,East,West Bengal,Siliguri,Technology,Phones,31542,1,0.2,2673
+ORD-20250,2024-05-29,2024-06-03,Standard Class,CUST-1084,Kabir Nair,Consumer,India,North,Uttar Pradesh,Lucknow,Furniture,Tables,37812,2,0,286
+ORD-20730,2025-08-20,2025-08-25,Second Class,CUST-1097,Aarav Singh,Consumer,India,West,Gujarat,Ahmedabad,Technology,Accessories,16160,4,0,4078
+ORD-20850,2024-03-18,2024-03-19,Same Day,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Technology,Laptops,168142,3,0.2,-1341
+ORD-20437,2024-05-11,2024-05-16,First Class,CUST-1111,Zoya Mehta,Home Office,India,West,Gujarat,Surat,Office Supplies,Storage,20509,4,0.05,1432
+ORD-20397,2025-12-23,2025-12-27,Second Class,CUST-1148,Ananya Nair,Consumer,India,West,Gujarat,Surat,Furniture,Tables,138575,5,0,-3783
+ORD-20788,2024-04-28,2024-05-01,Second Class,CUST-1017,Diya Verma,Corporate,India,North,Delhi,New Delhi,Technology,Phones,55284,2,0,9174
+ORD-21188,2025-03-21,2025-03-26,Standard Class,CUST-1121,Tara Khan,Corporate,India,West,Maharashtra,Nagpur,Office Supplies,Storage,11226,6,0,1262
+ORD-20877,2025-07-11,2025-07-12,Second Class,CUST-1171,Nikhil Verma,Corporate,India,South,Karnataka,Bengaluru,Office Supplies,Binders,11622,6,0,2962
+ORD-21064,2025-08-05,2025-08-11,First Class,CUST-1100,Aditya Singh,Corporate,India,East,West Bengal,Siliguri,Office Supplies,Binders,6683,5,0.05,1180
+ORD-20245,2025-05-23,2025-05-27,Second Class,CUST-1104,Vikram Singh,Consumer,India,East,Odisha,Bhubaneswar,Furniture,Bookcases,79057,6,0.3,-13896
+ORD-20560,2024-02-29,2024-03-02,Standard Class,CUST-1149,Tara Patil, Consumer ,India,West,Gujarat,Surat,Furniture,Bookcases,74886,6,0,3640
+ORD-20071,2025-02-06,2025-02-08,Second Class,CUST-1115,Neha Das,Consumer,India,North,Punjab,Amritsar,Office Supplies,Storage,4852,2,0,773
+ORD-20038,2024-10-27,2024-10-31,First Class,CUST-1034,Kavya Nair,Consumer,India,West,Maharashtra,Nagpur,Technology,Accessories,2172,1,0.1,358
+ORD-21067,2024-06-02,2024-06-07,First Class,CUST-1097,Aarav Singh,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Chairs,21768,6,0,2488
+ORD-20252,2024-10-04,2024-10-11,Same Day,CUST-1075,Ananya Joshi,Home Office,India,North,Delhi,New Delhi,Technology,Laptops,99386,2,0,10746
+ORD-20012,2024-10-21,2024-10-24,First Class,CUST-1144,Priya Verma,Consumer,India,West,Gujarat,Surat,Office Supplies,Storage,11588,2,0,1117
+ORD-20964,2025-01-12,2025-01-16,Standard Class,CUST-1171,Nikhil Verma,Corporate,India,South,Karnataka,Bengaluru,Furniture,Tables,6275,1,0.1,-598
+ORD-20445,2025-01-18,2025-01-23,First Class,CUST-1088,Zoya Joshi,Home Office,India,West,Maharashtra,Mumbai,Technology,Phones,25764,1,0.3,279
+ORD-20619,2024-11-17,2024-11-21,First Class,CUST-1105,Sanjay Das,Consumer,India,West,Gujarat,Surat,Technology,Laptops,297300,5,0,28914
+ORD-20081,2025-02-22,2025-03-01,Second Class,CUST-1030,Vikram Das,Home Office,India,East,Odisha,Bhubaneswar,Furniture,Chairs,84085,5,0,9620
+ORD-20420,2025-07-10,2025-07-17,Standard Class,CUST-1069,Aditya Das,Corporate,India,South,Karnataka,Bengaluru,Furniture,Tables,19234,2,0,-248
+ORD-20605,2025-07-22,2025-07-29,First Class,CUST-1123,Zoya Nair,Consumer,India,North,Punjab,Ludhiana,Furniture,Bookcases,73996,4,0,-1804
+ORD-20066,2024-06-01,2024-06-05,Standard Class,CUST-1070,Meera Gupta,Home Office,India,North,Punjab,Amritsar,Office Supplies,Binders,2336,4,0,490
+ORD-20772,2024-01-08,2024-01-12,Second Class,CUST-1028,Diya Joshi,Consumer,India,South,Kerala,Kochi,Furniture,Chairs,,3,0,2714
+ORD-20029,2024-04-18,2024-04-20,First Class,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Furniture,Tables,147340,5,0,375
+ORD-21050,2024-12-27,2024-12-29,Same Day,CUST-1134,Kabir Sharma,Home Office,India,West,Maharashtra,Nagpur,Furniture,Tables,88098,3,0,649
+ORD-21191,2025-04-18,2025-04-21,Same Day,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Office Supplies,Binders,6656,4,0.2,913
+ORD-20898,2025-11-01,2025-11-05,Standard Class,CUST-1082,Kabir Sharma,Consumer,India,North,Punjab,Amritsar,Office Supplies,Storage,22956,4,0,3186
+ORD-20222,2024-12-15,2024-12-16,Standard Class,CUST-1129,Arjun Sharma,Corporate,India,West,Maharashtra,Mumbai,Technology,Laptops,207101,6,0.1,18295
+ORD-20432,2024-03-17,2024-03-23,First Class,CUST-1102,Arjun Patil,Consumer,India,East,West Bengal,Kolkata,Office Supplies,Paper,1656,3,0,508
+ORD-20449,2024-08-05,2024-08-06,First Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Technology,Phones,25222,4,0.3,1064
+ORD-20729,2025-07-22,2025-07-24,First Class,CUST-1072,Zoya Reddy,Consumer,India,West,Gujarat,Surat,Office Supplies,Storage,2878,3,0.05,381
+ORD-20023,2024-11-05,2024-11-06,First Class,CUST-1031,Vikram Verma,Consumer,India,West,Gujarat,Surat,Technology,Phones,60644,4,0,10372
+ORD-20551,2025-07-17,2025-07-19,First Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Furniture,Bookcases,8738,2,0.05,-152
+ORD-20192,2025-12-02,2025-12-05,Second Class,CUST-1029,Ananya Patil,Consumer,India,North,Punjab,Amritsar,Technology,Laptops,35617,1,0,3229
+ORD-20930,2025-05-06,2025-05-11,Standard Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Furniture,Bookcases,6058,1,0,93
+ORD-20901,2025-07-27,2025-08-03,Second Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Office Supplies,Storage,14749,4,0.1,506
+ORD-20500,2024-04-08,2024-04-14,Same Day,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Office Supplies,Storage,5759,1,0,760
+ORD-20161,2024-05-05,2024-05-06,First Class,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Office Supplies,Storage,13696,5,0.2,517
+ORD-20380,2025-08-26,2025-08-30,Same Day,CUST-1090,Aditya Sharma,Corporate,India,South,Karnataka,Bengaluru,Technology,Phones,176850,5,0,28009
+ORD-20242,2024-11-06,2024-11-10,Same Day,CUST-1111,Zoya Mehta,Home Office,India,West,Gujarat,Surat,Office Supplies,Paper,1706,4,0.1,360
+ORD-20416,2024-10-14,2024-10-20,Second Class,CUST-1010,Neha Gupta,Corporate,India,North,Punjab,Amritsar,Furniture,Chairs,51480,5,0.1,4286
+ORD-20888,2025-09-27,2025-10-04,Standard Class,CUST-1052,Kabir Reddy,Consumer,India,North,Delhi,New Delhi,Technology,Accessories,23861,6,0.2,3692
+ORD-20179,2025-11-26,2025-11-27,First Class,CUST-1118,Uma Mehta,Consumer,India,East,Odisha,Bhubaneswar,Furniture,Bookcases,21574,2,0,727
+ORD-20706,2025-08-13,2025-08-15,Second Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Technology,Phones,41675,1,0,7464
+ORD-20355,2024-02-22,2024-02-25,Second Class,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Office Supplies,Paper,1908,6,0,603
+ORD-20236,2024-06-16,2024-06-22,Same Day,CUST-1074,Zoya Nair,Home Office,India,West,Maharashtra,Nagpur,Office Supplies,Storage,13507,6,0.3,-940
+ORD-20812,2024-08-15,2024-08-16,Standard Class,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Office Supplies,Binders,7996,5,0.2,940
+ORD-21052,2024-12-02,2024-12-09,Standard Class,CUST-1015,Neha Verma,Corporate,India,West,Gujarat,Surat,Office Supplies,Binders,2462,1,0,568
+ORD-20092,2024-11-24,2024-11-30,First Class,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Furniture,Tables,114765,5,0,-5540
+ORD-21122,2025-01-25,2025-01-29,Same Day,CUST-1089,Zoya Nair,Consumer,India,South,Kerala,Kochi,Furniture,Bookcases,72075,4,0.05,-1555
+ORD-20539,2025-12-15,2025-12-17,First Class,CUST-1088,Zoya Joshi,Home Office,India,West,Maharashtra,Mumbai,Technology,Laptops,460452,6,0,72863
+ORD-20417,2024-08-17,2024-08-20,Same Day,CUST-1003,Arjun Patil,Consumer,India,West,Gujarat,Ahmedabad,Technology,Phones,56474,1,0,9106
+ORD-20211,2024-04-03,2024-04-10,First Class,CUST-1160,Vivaan Singh,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Chairs,17651,4,0.3,-701
+ORD-20767,2025-07-18,2025-07-19,Same Day,CUST-1105,Sanjay Das,Consumer,India,West,Gujarat,Surat,Furniture,Bookcases,51582,3,0,-666
+ORD-20033,2025-02-05,2025-02-11,Second Class,CUST-1037,Uma Verma,Corporate,India,North,Delhi,New Delhi,Office Supplies,Binders,864,2,0,211
+ORD-20640,2025-06-15,2025-06-21,Standard Class,CUST-1023,Zoya Gupta,Corporate,India,West,Maharashtra,Nagpur,Furniture,Bookcases,57033,5,0.1,-1029
+ORD-20571,2025-05-18,2025-05-22,First Class,CUST-1083,Aarav Mehta,Home Office,India,West,Gujarat,Ahmedabad,Technology,Laptops,207171,5,0.05,19740
+ORD-21146,2025-11-16,2025-11-21,Same Day,CUST-1107,Rohan Verma,Consumer,India,South,Tamil Nadu,Chennai,Office Supplies,Storage,5479,2,0.1,485
+ORD-20257,2025-07-24,2025-07-30,Same Day,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Office Supplies,Paper,,3,0.2,215
+ORD-20302,2024-03-22,2024-03-25,First Class,CUST-1001,Kavya Patil,Consumer,India,West,Maharashtra,Mumbai,Technology,Laptops,55556,1,0,6333
+ORD-20089,2024-04-15,2024-04-19,Same Day,CUST-1096,Aditya Gupta,Consumer,India,South,Karnataka,Bengaluru,Office Supplies,Binders,268,1,0.2,27
+ORD-20764,2025-10-28,2025-10-29,First Class,CUST-1106,Ananya Mehta,Corporate,India,North,Punjab,Amritsar,Furniture,Chairs,3466,1,0.2,131
+ORD-20347,2025-05-28,2025-06-03,Standard Class,CUST-1021,Vikram Gupta,Consumer,India,West,Maharashtra,Mumbai,Office Supplies,Binders,1915,5,0,349
+ORD-20550,2024-01-11,2024-01-18,First Class,CUST-1141,Nikhil Iyer,Consumer,India,East,West Bengal,Siliguri,Furniture,Chairs,12911,1,0.1,1047
+ORD-20603,2024-10-07,2024-10-14,Same Day,CUST-1059,Meera Iyer,Home Office,India,West,Gujarat,Ahmedabad,Technology,Accessories,17508,3,0,3717
+ORD-20816,2025-11-03,2025-11-09,Standard Class,CUST-1175,Ananya Khan,Corporate,India,North,Delhi,New Delhi,Office Supplies,Binders,2688,5,0.05,430
+ORD-20364,2024-02-26,2024-03-04,Standard Class,CUST-1097,Aarav Singh,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Bookcases,29437,2,0.2,-2003
+ORD-20224,2024-02-29,2024-03-01,Same Day,CUST-1083,Aarav Mehta,Home Office,India,West,Gujarat,Ahmedabad,Office Supplies,Binders,4266,6,0,1062
+ORD-21055,2025-08-05,2025-08-06,First Class,CUST-1108,Aditya Khan,Consumer,India,South,Tamil Nadu,Coimbatore,Technology,Accessories,4740,2,0,1045
+ORD-21015,2025-03-17,2025-03-23,First Class,CUST-1120,Rahul Das,Consumer,India,North,Punjab,Ludhiana,Office Supplies,Binders,4165,2,0.1,677
+ORD-20725,2025-11-14,2025-11-19,Standard Class,CUST-1164,Meera Gupta,Corporate,India,South,Tamil Nadu,Coimbatore,Technology,Accessories,1832,1,0,511
+ORD-20458,2024-02-29,2024-03-06,Standard Class,CUST-1145,Rohan Iyer,Consumer,India,West,Maharashtra,Pune,Furniture,Bookcases,12957,2,0.3,-1625
+ORD-20007,2024-11-30,2024-12-07,Same Day,CUST-1151,Kabir Joshi,Consumer,India,East,West Bengal,Siliguri,Technology,Phones,94696,4,0,14238
+ORD-20960,2024-04-29,2024-05-03,First Class,CUST-1131,Aditya Das,Corporate,India,South,Karnataka,Bengaluru,Furniture,Tables,45510,5,0.3,-5952
+ORD-21017,2025-10-11,2025-10-12,Second Class,CUST-1119,Kabir Patil,Home Office,India,North,Delhi,New Delhi,Furniture,Bookcases,14116,1,0.05,-566
+ORD-20366,2024-01-27,2024-01-29,Same Day,CUST-1014,Vikram Verma,Corporate,India,North,Delhi,New Delhi,Technology,Laptops,60865,1,0.1,5435
+ORD-20019,2025-09-11,2025-09-18,Same Day,CUST-1169,Nikhil Gupta,Home Office,India,West,Maharashtra,Mumbai,Technology,Accessories,12890,3,0.1,2094
+ORD-20510,2025-06-03,2025-06-07,Same Day,CUST-1009,Kabir Patil,Home Office,India,North,Delhi,New Delhi,Office Supplies,Binders,3645,3,0,849
+ORD-21041,2024-05-25,2024-06-01,First Class,CUST-1135,Aarav Reddy,Home Office,India,South,Tamil Nadu,Chennai,Office Supplies,Paper,6182,6,0.2,1240
+ORD-20290,2024-02-09,2024-02-13,Second Class,CUST-1113,Uma Gupta,Corporate,India,South,Karnataka,Mysuru,Office Supplies,Storage,1298,2,0.2,22
+ORD-20693,2025-11-03,2025-11-10,Same Day,CUST-1156,Meera Khan,Consumer,India,South,Tamil Nadu,Coimbatore,Office Supplies,Paper,441,2,0.3,51
+ORD-20149,2025-06-07,2025-06-11,First Class,CUST-1036,Aarav Sharma,Corporate,India,West,Gujarat,Surat,Furniture,Chairs,11718,3,0,1654
+ORD-20112,2025-06-07,2025-06-12,Standard Class,CUST-1112,Sanjay Nair,Consumer,India,North,Punjab,Ludhiana,Office Supplies,Binders,752,2,0.05,154
+ORD-20891,2024-04-21,2024-04-27,Same Day,CUST-1021,Vikram Gupta,Consumer,India,West,Maharashtra,Mumbai,Office Supplies,Storage,19991,4,0.1,1249
+ORD-20324,2024-03-08,2024-03-10,Second Class,CUST-1003,Arjun Patil,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Chairs,53070,5,0.3,-564
+ORD-20371,2024-08-12,2024-08-13,Same Day,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Office Supplies,Paper,5010,6,0.05,1433
+ORD-20667,2025-02-28,2025-03-07,Standard Class,CUST-1169,Nikhil Gupta,Home Office,India,West,Maharashtra,Mumbai,Furniture,Chairs,76771,6,0.2,435
+ORD-20526,2024-05-03,2024-05-04,First Class,CUST-1103,Nikhil Joshi,Consumer,India,North,Punjab,Ludhiana,Technology,Laptops,80024,2,0.2,4176
+ORD-21105,2024-01-16,2024-01-18,Same Day,CUST-1052,Kabir Reddy,Consumer,India,North,Delhi,New Delhi,Technology,Phones,168097,6,0.3,2902
+ORD-20554,2024-04-29,2024-05-06,Same Day,CUST-1028,Diya Joshi,Consumer,India,South,Kerala,Kochi,Office Supplies,Binders,2720,5,0,556
+ORD-20762,2025-01-03,2025-01-04,Second Class,CUST-1161,Aditya Das,Corporate,India,West,Gujarat,Ahmedabad,Technology,Accessories,8574,5,0.4,208
+ORD-20418,2024-03-09,2024-03-12,Second Class,CUST-1083,Aarav Mehta,Home Office,India,West,Gujarat,Ahmedabad,Office Supplies,Paper,1174,6,0.4,148
+ORD-20679,2024-07-04,2024-07-05,Standard Class,CUST-1100,Aditya Singh,Corporate,India,East,West Bengal,Siliguri,Office Supplies,Paper,5406,5,0.05,1494
+ORD-20274,2025-04-02,2025-04-09,Standard Class,CUST-1001,Kavya Patil,Consumer,India,West,Maharashtra,Mumbai,Office Supplies,Paper,785,1,0.4,82
+ORD-20339,2024-07-20,2024-07-25,Same Day,CUST-1113,Uma Gupta,Corporate,India,South,Karnataka,Mysuru,Office Supplies,Storage,4963,3,0.1,475
+ORD-20247,2024-07-21,2024-07-27,Standard Class,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Technology,Phones,201420,5,0,33436
+ORD-20078,2024-02-28,2024-03-02,Standard Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Furniture,Chairs,51131,6,0.3,-604
+ORD-20310,2025-11-08,2025-11-09,Standard Class,CUST-1148,Ananya Nair,Consumer,India,West,Gujarat,Surat,Technology,Phones,65952,6,0,8672
+ORD-20733,2025-12-09,2025-12-12,Standard Class,CUST-1030,Vikram Das,Home Office,India,west,Odisha,Bhubaneswar,Office Supplies,Paper,5818,6,0.2,1156
+ORD-20153,2024-12-17,2024-12-23,Same Day,CUST-1119,Kabir Patil,Home Office,India,North,Delhi,New Delhi,Technology,Laptops,284256,6,0,27800
+ORD-20395,2025-04-07,2025-04-12,Second Class,CUST-1098,Rohan Joshi,Consumer,India,West,Maharashtra,Nagpur,Office Supplies,Paper,711,1,0.1,187
+ORD-20647,2025-11-04,2025-11-07,First Class,CUST-1017,Diya Verma,Corporate,India,North,Delhi,New Delhi,Technology,Accessories,1813,1,0,363
+ORD-20201,2024-04-28,2024-05-03,First Class,CUST-1179,Sanjay Verma,Home Office,India,East,Odisha,Bhubaneswar,Technology,Accessories,3620,5,0.2,480
+ORD-20226,2025-06-12,2025-06-16,Second Class,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Office Supplies,Paper,287,1,0,96
+ORD-20427,2025-11-16,2025-11-20,Standard Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Technology,Phones,37781,3,0.1,3371
+ORD-20727,2025-05-02,2025-05-06,Second Class,CUST-1083,Aarav Mehta,Home Office,India,West,Gujarat,Ahmedabad,Furniture,Chairs,4018,1,0.05,490
+ORD-20300,2024-11-03,2024-11-05,Same Day,CUST-1045,Ananya Nair,Corporate,India,West,Maharashtra,Nagpur,Technology,Laptops,41207,1,0,3831
+ORD-21190,2024-06-09,2024-06-15,Second Class,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Furniture,Chairs,44484,4,0,4635
+ORD-20255,2025-03-02,2025-03-05,First Class,CUST-1024,Sanjay Khan,Corporate,India,South,Tamil Nadu,Coimbatore,Furniture,Bookcases,41815,5,0,1950
+ORD-21189,2025-05-01,2025-05-06,First Class,CUST-1028,Diya Joshi,Consumer,India,east,Kerala,Kochi,Technology,Accessories,5825,6,0.3,635
+ORD-20238,2024-09-19,2024-09-21,Second Class,CUST-1101,Meera Khan,Consumer,India,North,Uttar Pradesh,Noida,Technology,Accessories,10096,2,0,2184
+ORD-20933,2024-08-27,2024-09-03,Standard Class,CUST-1131,Aditya Das,Corporate,India,South,Karnataka,Bengaluru,Office Supplies,Paper,2822,6,0.3,445
+ORD-20562,2024-05-09,2024-05-13,First Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Technology,Laptops,263268,5,0.2,-3601
+ORD-20132,2025-11-17,2025-11-24,First Class,CUST-1101,Meera Khan,Consumer,India,North,Uttar Pradesh,Noida,Office Supplies,Storage,2974,3,0.3,-10
+ORD-20757,2024-03-22,2024-03-28,Second Class,CUST-1024,Sanjay Khan,Corporate,India,South,Tamil Nadu,Coimbatore,Technology,Laptops,78723,1,0,7141
+ORD-21127,2025-11-24,2025-11-30,Standard Class,CUST-1139,Rohan Singh,Corporate,India,South,Kerala,Kochi,Technology,Laptops,337530,5,0,28281
+ORD-20134,2025-12-12,2025-12-13,First Class,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Technology,Laptops,267138,6,0.1,14023
+ORD-20406,2024-12-17,2024-12-24,Standard Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Furniture,Bookcases,31190,5,0,674
+ORD-20451,2025-04-18,2025-04-22,Second Class,CUST-1047,Meera Nair,Consumer,India,North,Uttar Pradesh,Noida,Office Supplies,Binders,10365,5,0,2320
+ORD-20361,2024-11-30,2024-12-03,First Class,CUST-1003,Arjun Patil,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Bookcases,20057,3,0.2,-1084
+ORD-20713,2024-12-21,2024-12-24,Same Day,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Furniture,Chairs,28670,6,0.2,2127
+ORD-20285,2025-06-28,2025-07-05,Standard Class,CUST-1024,Sanjay Khan,Corporate,India,South,Tamil Nadu,Coimbatore,Technology,Phones,47611,1,0.2,1280
+ORD-20493,2024-08-15,2024-08-17,First Class,CUST-1003,Arjun Patil,Consumer,India,West,Gujarat,Ahmedabad,Technology,Accessories,4905,1,0.1,939
+ORD-20758,2025-07-09,2025-07-14,First Class,CUST-1066,Diya Nair,Home Office,India,South,Tamil Nadu,Coimbatore,Office Supplies,Binders,1562,1,0.1,267
+ORD-20369,2025-11-05,2025-11-10,Same Day,CUST-1034,Kavya Nair,Consumer,India,West,Maharashtra,Nagpur,Furniture,Bookcases,11981,1,0.1,-925
+ORD-20890,2024-12-26,2024-12-31,First Class,CUST-1174,Rohan Sharma,Corporate,India,West,Gujarat,Ahmedabad,Technology,Laptops,226060,4,0,35559
+ORD-20835,2024-12-29,2025-01-01,Standard Class,CUST-1001,Kavya Patil,Consumer,India,West,Maharashtra,Mumbai,Office Supplies,Binders,1691,2,0.4,28
+ORD-20556,2025-10-24,2025-10-27,Standard Class,CUST-1037,Uma Verma,Corporate,India,North,Delhi,New Delhi,Technology,Laptops,50204,1,0.05,3313
+ORD-20372,2024-07-10,2024-07-14,Second Class,CUST-1032,Kavya Sharma,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Tables,53470,5,0,-621
+ORD-20046,2024-12-07,2024-12-13,Same Day,CUST-1069,Aditya Das,Corporate,India,South,Karnataka,Bengaluru,Furniture,Tables,36326,3,0.3,-4795
+ORD-20627,2025-12-12,2025-12-13,First Class,CUST-1034,Kavya Nair,Consumer,India,West,Maharashtra,Nagpur,Technology,Accessories,8194,2,0,2022
+ORD-20159,2024-02-12,2024-02-18,Second Class,CUST-1083,Aarav Mehta,Home Office,India,West,Gujarat,Ahmedabad,Technology,Laptops,195381,5,0.4,-18758
+ORD-20174,2025-08-08,2025-08-09,Second Class,CUST-1131,Aditya Das,Corporate,India,South,Karnataka,Bengaluru,Furniture,Bookcases,21348,3,0,356
+ORD-20678,2024-09-25,2024-09-28,Second Class,CUST-1172,Diya Sharma,Corporate,India,West,Gujarat,Surat,Technology,Phones,21416,2,0.3,-482
+ORD-20003,2024-07-20,2024-07-26,Same Day,CUST-1003,Arjun Patil,Consumer,India,West,Gujarat,Ahmedabad,Office Supplies,Storage,10952,2,0.05,1047
+ORD-20446,2024-07-09,2024-07-12,Second Class,CUST-1179,Sanjay Verma,Home Office,India,East,Odisha,Bhubaneswar,Furniture,Tables,7790,1,0.2,-772
+ORD-20646,2024-08-11,2024-08-12,Second Class,CUST-1047,Meera Nair,Consumer,India,North,Uttar Pradesh,Noida,Office Supplies,Binders,9652,4,0,2020
+ORD-20941,2024-10-08,2024-10-14,First Class,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Furniture,Bookcases,15400,2,0,-302
+ORD-20474,2024-10-11,2024-10-16,Second Class,CUST-1037,Uma Verma,Corporate,India,North,Delhi,New Delhi,Furniture,Tables,19558,2,0.2,-2877
+ORD-20377,2025-12-28,2025-12-29,Same Day,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Office Supplies,Storage,2604,4,0.3,-81
+ORD-21102,2025-12-28,2025-12-31,First Class,CUST-1078,Aditya Joshi,Home Office,India,East,West Bengal,Kolkata,Furniture,Tables,31920,3,0,175
+ORD-20065,2025-05-03,2025-05-10,First Class,CUST-1152,Aditya Sharma,Corporate,India,West,Maharashtra,Pune,Office Supplies,Binders,1874,2,0,351
+ORD-20190,2024-11-03,2024-11-05,First Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Furniture,Chairs,51864,3,0,8883
+ORD-20858,2024-03-15,2024-03-19,Same Day,CUST-1175,Ananya Khan,Corporate,India,North,Delhi,New Delhi,Office Supplies,Paper,637,1,0.4,77
+ORD-20826,2024-01-06,2024-01-09,Standard Class,CUST-1038,Kabir Patil,Home Office,India,East,Odisha,Bhubaneswar,Office Supplies,Storage,8026,2,0.05,905
+ORD-21097,2025-11-01,2025-11-06,Second Class,CUST-1048,Arjun Nair,Consumer,India,West,Gujarat,Surat,Technology,Laptops,108590,2,0.1,3445
+ORD-20702,2024-12-15,2024-12-20,Second Class,CUST-1147,Isha Patil,Corporate,India,South,Tamil Nadu,Coimbatore,Office Supplies,Paper,2782,5,0.3,368
+ORD-21156,2025-12-18,2025-12-25,Standard Class,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Office Supplies,Paper,399,2,0.05,94
+ORD-20139,2025-07-30,2025-08-01,Second Class,CUST-1152,Aditya Sharma,Corporate,India,West,Maharashtra,Pune,Technology,Accessories,23957,6,0.2,3210
+ORD-20249,2024-01-05,2024-01-09,Same Day,CUST-1120,Rahul Das,Consumer,India,North,Punjab,Ludhiana,Furniture,Tables,48120,5,0,494
+ORD-20504,2024-06-23,2024-06-24,Second Class,CUST-1148,Ananya Nair,Consumer,India,West,Gujarat,Surat,Office Supplies,Paper,5125,5,0.05,1342
+ORD-20147,2025-03-09,2025-03-10,Second Class,CUST-1158,Priya Mehta,Consumer,India,South,Karnataka,Bengaluru,Technology,Laptops,89392,2,0.4,-6571
+ORD-20751,2025-11-17,2025-11-20,Same Day,CUST-1101,Meera Khan,Consumer,India,North,Uttar Pradesh,Noida,Office Supplies,Storage,22135,5,0.05,2171
+ORD-20490,2025-03-11,2025-03-12,Same Day,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Office Supplies,Paper,1233,3,0.3,148
+ORD-20770,2024-11-20,2024-11-21,First Class,CUST-1073,Rahul Sharma,Consumer,India,North,Delhi,New Delhi,Office Supplies,Storage,21444,6,0,2612
+ORD-20658,2025-10-15,2025-10-20,Same Day,CUST-1136,Meera Reddy,Consumer,India,South,Tamil Nadu,Chennai,Office Supplies,Storage,1306,1,0.4,-134
+ORD-20184,2025-10-05,2025-10-06,Second Class,CUST-1021,Vikram Gupta,Consumer,India,West,Maharashtra,Mumbai,Furniture,Chairs,9263,1,0.3,-364
+ORD-20811,2024-04-15,2024-04-21,Second Class,CUST-1175,Ananya Khan,Corporate,India,North,Delhi,New Delhi,Furniture,Tables,87651,3,0,1286
+ORD-20253,2025-09-13,2025-09-15,Standard Class,CUST-1056,Kavya Reddy,Corporate,India,North,Delhi,New Delhi,Furniture,Bookcases,8296,2,0,-249
+ORD-20635,2024-11-24,2024-11-29,Standard Class,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Technology,Phones,258240,5,0,37167
+ORD-20434,2025-11-05,2025-11-07,Standard Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Office Supplies,Paper,5274,6,0,1410
+ORD-20475,2024-04-11,2024-04-15,Second Class,CUST-1089,Zoya Nair,Consumer,India,South,Kerala,Kochi,Office Supplies,Binders,4720,2,0.05,770
+ORD-20905,2024-04-15,2024-04-19,First Class,CUST-1069,Aditya Das,Corporate,India,South,Karnataka,Bengaluru,Furniture,Tables,176886,6,0,-9018
+ORD-21200,2024-09-29,2024-09-30,Standard Class,CUST-1169,Nikhil Gupta,Home Office,India,West,Maharashtra,Mumbai,Furniture,Tables,122638,5,0.1,-5552
+ORD-20937,2024-08-07,2024-08-14,Second Class,CUST-1162,Uma Iyer,Corporate,India,West,Gujarat,Surat,Office Supplies,Binders,3060,2,0.1,423
+ORD-20044,2025-05-10,2025-05-13,Standard Class,CUST-1139,Rohan Singh,Corporate,India,South,Kerala,Kochi,Technology,Accessories,7808,2,0,1952
+ORD-20830,2025-04-28,2025-04-30,Standard Class,CUST-1087,Priya Verma,Home Office,India,South,Karnataka,Mysuru,Office Supplies,Paper,270,1,0.3,49
+ORD-20804,2025-12-14,2025-12-15,Same Day,CUST-1099,Uma Singh,Consumer,India,South,Tamil Nadu,Coimbatore,Technology,Phones,217382,5,0.1,30466
+ORD-20936,2024-11-03,2024-11-08,Second Class,CUST-1088,Zoya Joshi,Home Office,India,West,Maharashtra,Mumbai,Technology,Accessories,3666,6,0,1018
+ORD-20518,2024-11-07,2024-11-08,Same Day,CUST-1021,Vikram Gupta,Consumer,India,West,Maharashtra,Mumbai,Office Supplies,Binders,4615,4,0.1,847
+ORD-20511,2024-11-21,2024-11-27,Second Class,CUST-1090,Aditya Sharma,Corporate,India,South,Karnataka,Bengaluru,Furniture,Bookcases,93172,6,0.1,-6609
+ORD-20281,2025-10-18,2025-10-20,First Class,CUST-1014,Vikram Verma,Corporate,India,North,Delhi,New Delhi,Technology,Laptops,407846,6,0.05,34027
+ORD-20143,2025-05-15,2025-05-21,First Class,CUST-1021,Vikram Gupta,Consumer,India,West,Maharashtra,Mumbai,Furniture,Tables,88865,5,0,1205
+ORD-20604,2024-11-07,2024-11-10,Same Day,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Technology,Laptops,278075,5,0,41883
+ORD-20593,2025-04-10,2025-04-17,First Class,CUST-1041,Vikram Iyer,Consumer,India,North,Uttar Pradesh,Lucknow,Office Supplies,Binders,1890,3,0,400
+ORD-20094,2025-04-09,2025-04-15,First Class,CUST-1037,Uma Verma,Corporate,India,North,Delhi,New Delhi,Furniture,Tables,27023,1,0,-279
+ORD-20062,2024-05-30,2024-05-31,Same Day,CUST-1052,Kabir Reddy,Consumer,India,North,Delhi,New Delhi,Technology,Accessories,20678,5,0.1,3675
+ORD-20763,2025-06-04,2025-06-09,Standard Class,CUST-1036,Aarav Sharma,Corporate,India,West,Gujarat,Surat,Technology,Accessories,1345,1,0,363
+ORD-20338,2024-06-13,2024-06-19,Second Class,CUST-1126,Aarav Patil,Consumer,India,South,Tamil Nadu,Coimbatore,Office Supplies,Storage,1736,1,0.4,-92
+ORD-20322,2025-10-28,2025-10-29,Same Day,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Furniture,Bookcases,23022,2,0,970
+ORD-20675,2024-05-08,2024-05-09,First Class,CUST-1136,Meera Reddy,Consumer,India,South,Tamil Nadu,Chennai,Office Supplies,Binders,1878,1,0.05,417
+ORD-20728,2025-09-24,2025-09-25,Same Day,CUST-1009,Kabir Patil,Home Office,India,North,Delhi,New Delhi,Furniture,Chairs,18814,4,0.4,-1176
+ORD-20585,2024-11-25,2024-11-30,First Class,CUST-1148,Ananya Nair,Consumer,India,West,Gujarat,Surat,Furniture,Chairs,16489,2,0.3,-9
+ORD-20447,2024-07-11,2024-07-12,Second Class,CUST-1122,Priya Sharma,Consumer,India,North,Punjab,Amritsar,Office Supplies,Storage,24772,5,0.1,1202
+ORD-20927,2025-09-11,2025-09-15,Second Class,CUST-1156,Meera Khan,Consumer,India,South,Tamil Nadu,Coimbatore,Office Supplies,Paper,2266,2,0,665
+ORD-20075,2025-10-05,2025-10-11,First Class,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Technology,Phones,69981,3,0,11071
+ORD-20918,2024-12-05,2024-12-11,Standard Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Technology,Accessories,6929,2,0.3,556
+ORD-21036,2025-04-21,2025-04-22,Standard Class,CUST-1114,Vivaan Nair,Corporate,India,South,Tamil Nadu,Coimbatore,Technology,Laptops,72795,1,0,8767
+ORD-20402,2025-01-12,2025-01-18,First Class,CUST-1017,Diya Verma,Corporate,India,North,Delhi,New Delhi,Furniture,Bookcases,28490,4,0.2,-3215
+ORD-20390,2024-06-01,2024-06-05,Same Day,CUST-1169,Nikhil Gupta,Home Office,India,West,Maharashtra,Mumbai,Office Supplies,Storage,9140,2,0,1359
+ORD-21066,2024-03-16,2024-03-17,Second Class,CUST-1103,Nikhil Joshi,Consumer,India,North,Punjab,Ludhiana,Furniture,Bookcases,7097,1,0.3,-846
+ORD-20357,2024-04-29,2024-05-03,Second Class,CUST-1154,Priya Das,Consumer,India,East,West Bengal,Siliguri,Furniture,Bookcases,66356,6,0.3,-7144
+ORD-20318,2024-04-13,2024-04-15,Standard Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Furniture,Chairs,30070,3,0.05,4144
+ORD-20734,2025-12-10,2025-12-14,Second Class,CUST-1108,Aditya Khan,Consumer,India,South,Tamil Nadu,Coimbatore,Office Supplies,Storage,8648,2,0,1250
+ORD-20841,2025-09-22,2025-09-28,Second Class,CUST-1040,Aditya Joshi,Home Office,India,North,Uttar Pradesh,Noida,Technology,Laptops,253868,5,0.1,13724
+ORD-20755,2025-02-27,2025-03-01,First Class,CUST-1123,Zoya Nair,Consumer,India,North,Punjab,Ludhiana,Technology,Phones,90041,2,0.1,11189
+ORD-20306,2024-11-07,2024-11-08,Second Class,CUST-1106,Ananya Mehta,Corporate,India,North,Punjab,Amritsar,Office Supplies,Binders,1254,6,0,233
+ORD-20820,2024-11-24,2024-11-30,First Class,CUST-1096,Aditya Gupta,Consumer,India,South,Karnataka,Bengaluru,Office Supplies,Paper,4000,5,0,1223
+ORD-20620,2024-01-27,2024-01-28,Same Day,CUST-1172,Diya Sharma,Corporate,India,West,Gujarat,Surat,Furniture,Bookcases,65925,5,0,1402
+ORD-20528,2025-04-03,2025-04-10,First Class,CUST-1123,Zoya Nair,Consumer,India,North,Punjab,Ludhiana,Office Supplies,Storage,5405,3,0.1,221
+ORD-20123,2024-06-12,2024-06-17,Second Class,CUST-1098,Rohan Joshi,Consumer,India,West,Maharashtra,Nagpur,Furniture,Chairs,14680,2,0.2,739
+ORD-20578,2025-03-27,2025-04-01,Standard Class,CUST-1054,Nikhil Nair,Corporate,India,East,Odisha,Bhubaneswar,Office Supplies,Paper,6690,6,0,1980
+ORD-20137,2024-08-29,2024-09-02,Standard Class,CUST-1028,Diya Joshi,Consumer,India,South,Kerala,Kochi,Technology,Accessories,2251,2,0.4,64
+ORD-20367,2025-01-22,2025-01-25,First Class,CUST-1115,Neha Das,Consumer,India,North,Punjab,Amritsar,Furniture,Tables,104567,6,0.3,-18023
+ORD-20408,2024-03-05,2024-03-09,Same Day,CUST-1026,Nikhil Sharma,Home Office,India,North,Delhi,New Delhi,Office Supplies,Binders,8847,5,0.1,1300
+ORD-20349,2025-12-21,2025-12-26,First Class,CUST-1024,Sanjay Khan,Corporate,India,South,Tamil Nadu,Coimbatore,Technology,Phones,135816,6,0.2,7025
+ORD-20810,2025-03-17,2025-03-22,Same Day,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Office Supplies,Paper,449,1,0.1,115
+ORD-21045,2025-04-06,2025-04-10,Second Class,CUST-1032,Kavya Sharma,Consumer,India,West,Gujarat,Ahmedabad,Technology,Laptops,45270,1,0.05,4616
+ORD-20794,2024-02-05,2024-02-06,Standard Class,CUST-1168,Rahul Sharma,Consumer,India,North,Delhi,New Delhi,Furniture,Chairs,84899,6,0.1,6415
+ORD-20579,2024-01-16,2024-01-22,First Class,CUST-1072,Zoya Reddy,Consumer,India,West,Gujarat,Surat,Technology,Accessories,1989,1,0.3,238
+ORD-20991,2024-08-10,2024-08-16,Standard Class,CUST-1165,Uma Reddy,Consumer,India,West,Gujarat,Ahmedabad,Office Supplies,Paper,454,1,0.2,108
+ORD-20191,2024-08-05,2024-08-12,Same Day,CUST-1123,Zoya Nair,Consumer,India,North,Punjab,Ludhiana,Office Supplies,Binders,2276,2,0.3,77
+ORD-21062,2025-11-10,2025-11-17,Standard Class,CUST-1123,Zoya Nair,Consumer,India,north,Punjab,Ludhiana,Technology,Accessories,1322,1,0.2,201
+ORD-20382,2024-04-12,2024-04-16,Second Class,CUST-1128,Uma Patil,Consumer,India,West,Maharashtra,Nagpur,Technology,Laptops,324800,4,0,43931
+ORD-20948,2024-06-25,2024-06-29,First Class,CUST-1046,Aarav Das,Corporate,India,West,Maharashtra,Mumbai,Office Supplies,Binders,5236,4,0.3,487
+ORD-21079,2025-03-17,2025-03-24,Standard Class,CUST-1031,Vikram Verma,Consumer,India,West,Gujarat,Surat,Office Supplies,Binders,6824,4,0.3,426
+ORD-20421,2025-08-11,2025-08-17,Standard Class,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Office Supplies,Storage,18821,4,0.05,2164
+ORD-20037,28/11/2024,2024-11-29,Standard Class,CUST-1163,Kavya Joshi,Consumer,India,North,Uttar Pradesh,Lucknow,Furniture,Chairs,16443,2,0.05,2066
+ORD-21150,2024-01-22,2024-01-29,First Class,CUST-1147,Isha Patil,Corporate,India,South,Tamil Nadu,Coimbatore,Office Supplies,Paper,3548,5,0.2,836
+ORD-20686,2024-04-29,2024-05-04,Same Day,CUST-1123,Zoya Nair,Consumer,India,North,Punjab,Ludhiana,Office Supplies,Paper,1510,3,0.3,243
+ORD-20726,2025-10-31,2025-11-02,Standard Class,CUST-1079,Aditya Joshi,Corporate,India,West,Maharashtra,Mumbai,Technology,Phones,30756,1,0.4,-1388
+ORD-21135,2025-11-15,2025-11-22,First Class,CUST-1033,Meera Nair,Corporate,India,West,Maharashtra,Nagpur,Technology,Laptops,160550,2,0.05,21318
+ORD-20958,2025-07-17,2025-07-20,Standard Class,CUST-1020,Diya Patil,Corporate,India,East,Odisha,Bhubaneswar,Office Supplies,Binders,2022,6,0,418
+ORD-20552,2024-09-22,2024-09-29,Second Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Technology,Accessories,27422,6,0.2,4405
+ORD-20907,2025-01-09,2025-01-13,Same Day,CUST-1063,Sanjay Mehta,Consumer,India,North,Uttar Pradesh,Lucknow,Furniture,Bookcases,90846,6,0,2054
+ORD-20096,2024-05-03,2024-05-08,Second Class,CUST-1056,Kavya Reddy,Corporate,India,North,Delhi,New Delhi,Office Supplies,Paper,955,5,0.3,141
+ORD-20351,2025-12-03,2025-12-04,Same Day,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Technology,Laptops,199555,5,0,17660
+ORD-20010,2024-02-17,2024-02-24,Standard Class,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Office Supplies,Storage,8528,5,0.2,387
+ORD-20507,2024-02-29,2024-03-05,Standard Class,CUST-1042,Uma Khan,Consumer,India,South,Karnataka,Mysuru,Furniture,Chairs,3529,1,0.3,39
+ORD-21095,2024-02-13,2024-02-15,Second Class,CUST-1090,Aditya Sharma,Corporate,India,South,Karnataka,Bengaluru,Technology,Laptops,162183,3,0,16346
+ORD-20082,2024-10-07,2024-10-12,First Class,CUST-1129,Arjun Sharma,Corporate,India,West,Maharashtra,Mumbai,Technology,Accessories,10166,2,0.1,2185
+ORD-20115,2024-06-09,2024-06-14,Same Day,CUST-1084,Kabir Nair,Consumer,India,North,Uttar Pradesh,Lucknow,Technology,Phones,72800,5,0,9179
+ORD-21048,2024-10-20,2024-10-24,Second Class,CUST-1131,Aditya Das,Corporate,India,South,Karnataka,Bengaluru,Technology,Laptops,229014,5,0.1,9823
+ORD-20696,2025-10-13,2025-10-20,First Class,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Furniture,Tables,10881,1,0,104
+ORD-20412,2025-08-14,2025-08-15,First Class,CUST-1103,Nikhil Joshi,Consumer,India,North,Punjab,Ludhiana,Furniture,Tables,39394,3,0.2,-5658
+ORD-20982,2025-12-24,2025-12-30,Same Day,CUST-1108,Aditya Khan,Consumer,India,South,Tamil Nadu,Coimbatore,Technology,Phones,99858,6,0,16185
+ORD-20158,2025-07-11,2025-07-18,Standard Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Office Supplies,Binders,956,2,0.1,135
+ORD-20296,2025-01-11,2025-01-16,First Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Technology,Phones,42449,3,0.2,2527
+ORD-20072,2024-02-18,2024-02-22,Standard Class,CUST-1009,Kabir Patil,Home Office,India,North,Delhi,New Delhi,Furniture,Tables,108760,5,0.2,-10775
+ORD-20526,2024-05-03,2024-05-04,First Class,CUST-1103,Nikhil Joshi,Consumer,India,North,Punjab,Ludhiana,Technology,Laptops,80024,2,0.2,4176
+ORD-20631,2025-10-07,2025-10-11,Same Day,CUST-1062,Rahul Sharma,Consumer,India,West,Gujarat,Ahmedabad,Technology,Accessories,7414,2,0,1781
+ORD-20365,2024-12-13,2024-12-16,Second Class,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Office Supplies,Binders,3286,4,0.2,455
+ORD-20209,2025-11-27,2025-12-02,First Class,CUST-1134,Kabir Sharma,Home Office,India,West,Maharashtra,Nagpur,Technology,Phones,89577,4,0.05,12973
+ORD-20251,2025-03-28,2025-04-03,Standard Class,CUST-1052,Kabir Reddy,Consumer,India,North,Delhi,New Delhi,Technology,Laptops,171640,5,0.2,-462
+ORD-21171,2024-01-08,2024-01-10,Same Day,CUST-1054,Nikhil Nair,Corporate,India,East,Odisha,Bhubaneswar,Furniture,Bookcases,37360,5,0.2,-2784
+ORD-20269,2025-11-16,2025-11-20,Standard Class,CUST-1097,Aarav Singh,Consumer,India,West,Gujarat,Ahmedabad,Office Supplies,Binders,4611,3,0,1082
+ORD-20989,2024-11-23,2024-11-28,Second Class,CUST-1021,Vikram Gupta,Consumer,India,West,Maharashtra,Mumbai,Furniture,Bookcases,96239,6,0.1,-4301
+ORD-20572,2025-01-07,2025-01-09,Second Class,CUST-1047,Meera Nair,Consumer,India,North,Uttar Pradesh,Noida,Technology,Phones,95005,5,0.05,16542
+ORD-20486,2024-06-15,2024-06-21,First Class,CUST-1009,Kabir Patil,Home Office,India,North,Delhi,New Delhi,Furniture,Tables,85304,6,0.1,-9212
+ORD-20531,2025-11-14,2025-11-18,Same Day,CUST-1017,Diya Verma,Corporate,India,North,Delhi,New Delhi,Technology,Phones,102978,2,0,12792
+ORD-21192,2024-06-20,2024-06-21,Standard Class,CUST-1100,Aditya Singh,Corporate,India,East,West Bengal,Siliguri,Furniture,Chairs,7360,2,0.2,318
+ORD-20799,2025-01-02,2025-01-08,Standard Class,CUST-1086,Aditya Gupta,Consumer,India,West,Gujarat,Ahmedabad,Office Supplies,Paper,3784,4,0,1173
+ORD-20874,2025-04-02,2025-04-07,Standard Class,CUST-1147,Isha Patil,Corporate,India,South,Tamil Nadu,Coimbatore,Office Supplies,Paper,806,1,0.4,106
+ORD-20897,2024-12-23,2024-12-26,Second Class,CUST-1032,Kavya Sharma,Consumer,India,West,Gujarat,Ahmedabad,Office Supplies,Storage,13910,3,0.1,682
+ORD-20100,2024-09-01,2024-09-03,First Class,CUST-1003,Arjun Patil,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Chairs,21848,3,0.05,3174
+ORD-20360,2024-12-15,2024-12-20,First Class,CUST-1058,Neha Patil,Consumer,India,West,Maharashtra,Mumbai,Office Supplies,Storage,2850,6,0.05,354
+ORD-20947,2024-09-30,2024-10-02,Same Day,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Technology,Laptops,78587,1,0.05,7781
+ORD-20116,2025-12-01,2025-12-03,Standard Class,CUST-1143,Diya Khan,Home Office,India,West,Maharashtra,Nagpur,Office Supplies,Binders,3375,3,0,703
+ORD-20155,2024-07-26,2024-07-28,First Class,CUST-1081,Meera Singh,Corporate,India,West,Maharashtra,Mumbai,Technology,Phones,24612,1,0,4233
+ORD-21077,2024-10-06,2024-10-12,Second Class,CUST-1070,Meera Gupta,Home Office,India,North,Punjab,Amritsar,Furniture,Chairs,64610,5,0,9415
+ORD-20629,2024-04-17,2024-04-18,Same Day,CUST-1122,Priya Sharma,Consumer,India,North,Punjab,Amritsar,Technology,Laptops,106690,2,0.1,10480
+ORD-20063,2024-08-27,2024-08-30,Standard Class,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Technology,Accessories,3880,1,0.1,802
+ORD-20717,2025-11-03,2025-11-06,Standard Class,CUST-1121,Tara Khan,Corporate,India,West,Maharashtra,Nagpur,Furniture,Bookcases,59832,6,0,482
+ORD-20426,2024-02-29,2024-03-06,Second Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Office Supplies,Storage,1339,1,0,163
+ORD-20987,2024-07-23,2024-07-28,Same Day,CUST-1131,Aditya Das,Corporate,India,South,Karnataka,Bengaluru,Technology,Laptops,133701,3,0.3,1013
+ORD-20870,2025-12-04,2025-12-11,First Class,CUST-1009,Kabir Patil,Home Office,India,North,Delhi,New Delhi,Office Supplies,Binders,3758,6,0.2,489
+ORD-20535,2024-04-15,2024-04-17,Standard Class,CUST-1046,Aarav Das,Corporate,India,West,Maharashtra,Mumbai,Furniture,Tables,53419,6,0.2,-6363
+ORD-20544,2025-01-24,2025-01-26,First Class,CUST-1120,Rahul Das,Consumer,India,North,Punjab,Ludhiana,Office Supplies,Paper,2872,5,0.2,543
+ORD-20668,2025-05-04,2025-05-06,Second Class,CUST-1069,Aditya Das,Corporate,India,South,Karnataka,Bengaluru,Technology,Laptops,60595,2,0.3,-4000
+ORD-21123,2024-08-15,2024-08-19,Same Day,CUST-1052,Kabir Reddy,Consumer,India,North,Delhi,New Delhi,Furniture,Tables,46451,2,0.05,-3903
+ORD-20124,2024-07-28,2024-07-31,Same Day,CUST-1054,Nikhil Nair,Corporate,India,East,Odisha,Bhubaneswar,Furniture,Bookcases,69966,4,0.1,-1643
+ORD-20275,2025-05-10,2025-05-12,Second Class,CUST-1009,Kabir Patil,Home Office,India,North,Delhi,New Delhi,Furniture,Chairs,35377,6,0.3,-267
+ORD-21083,2024-05-26,2024-05-30,Same Day,CUST-1088,Zoya Joshi,Home Office,India,West,Maharashtra,Mumbai,Furniture,Chairs,19550,2,0,2608
+ORD-20970,2025-06-29,2025-06-30,Same Day,CUST-1049,Zoya Nair,Consumer,India,East,West Bengal,Kolkata,Technology,Laptops,269758,4,0.05,27001
+ORD-20760,2024-12-30,2025-01-04,Same Day,CUST-1052,Kabir Reddy,Consumer,India,North,Delhi,New Delhi,Furniture,Bookcases,18421,1,0,-157
+ORD-21128,2025-04-06,2025-04-09,First Class,CUST-1020,Diya Patil,Corporate,India,East,Odisha,Bhubaneswar,Office Supplies,Paper,796,1,0.3,137
+ORD-20626,2025-01-08,2025-01-09,Same Day,CUST-1130,Meera Nair,Corporate,India,West,Maharashtra,Nagpur,Technology,Accessories,2320,1,0.05,451
+ORD-20971,2025-06-08,2025-06-09,First Class,CUST-1141,Nikhil Iyer,Consumer,India,East,West Bengal,Siliguri,Office Supplies,Storage,2244,1,0,203
+ORD-20848,2025-08-10,2025-08-17,Second Class,CUST-1002,Aditya Khan,Consumer,India,West,Maharashtra,Mumbai,Furniture,Bookcases,19279,2,0.3,-3199
+ORD-20246,2024-11-02,2024-11-09,First Class,CUST-1088,Zoya Joshi,Home Office,India,West,Maharashtra,Mumbai,Office Supplies,Storage,26985,5,0.05,1734
+ORD-20368,2024-04-18,2024-04-24,Second Class,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Furniture,Bookcases,56545,5,0,187
+ORD-20778,2024-07-22,2024-07-24,Second Class,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Technology,Phones,324444,6,0,57184
+ORD-20639,2024-01-14,2024-01-18,Second Class,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Technology,Laptops,275300,5,0.2,15550
+ORD-20457,2025-06-28,2025-07-02,Second Class,CUST-1180,Tara Patil,Consumer,India,East,Odisha,Bhubaneswar,Technology,Accessories,7644,4,0,2012
+ORD-20545,2024-02-14,2024-02-20,First Class,CUST-1119,Kabir Patil,Home Office,India,North,Delhi,New Delhi,Technology,Phones,168849,3,0,25706
+ORD-20064,2024-03-30,2024-04-04,First Class,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Furniture,Bookcases,18756,3,0.2,-1841
+ORD-20542,2025-07-30,2025-08-02,Standard Class,CUST-1062,Rahul Sharma,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Tables,67290,6,0,-3734
+ORD-20821,2024-01-16,2024-01-19,First Class,CUST-1077,Diya Khan,Corporate,India,East,Odisha,Bhubaneswar,Office Supplies,Storage,16317,5,0.1,1584
+ORD-20243,2024-05-23,2024-05-24,Same Day,CUST-1007,Aditya Gupta,Corporate,India,West,Maharashtra,Nagpur,Technology,Phones,97988,2,0.1,14510
+ORD-20266,2024-11-08,2024-11-13,Standard Class,CUST-1009,Kabir Patil,Home Office,India,North,Delhi,New Delhi,Office Supplies,Storage,7479,3,0,1128
+ORD-20775,2025-09-25,2025-10-02,Second Class,CUST-1113,Uma Gupta,Corporate,India,South,Karnataka,Mysuru,Office Supplies,Paper,453,1,0.2,100
+ORD-20892,2024-12-10,2024-12-12,Standard Class,CUST-1090,Aditya Sharma,Corporate,India,South,Karnataka,Bengaluru,Office Supplies,Storage,2050,2,0,230
+ORD-21181,2024-04-28,2024-05-05,First Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Furniture,Tables,66178,4,0.3,-10921
+ORD-20754,2024-09-20,2024-09-25,First Class,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Furniture,Chairs,41512,4,0,6360
+ORD-20625,2025-07-11,2025-07-17,Second Class,CUST-1088,Zoya Joshi,Home Office,India,West,Maharashtra,Mumbai,Technology,Accessories,15256,3,0.05,3721
+ORD-20237,2024-04-29,2024-05-01,Second Class,CUST-1055,Zoya Nair,Corporate,India,West,Gujarat,Surat,Furniture,Chairs,14039,3,0.05,1417
+ORD-20301,2024-09-12,2024-09-15,First Class,CUST-1134,Kabir Sharma,Home Office,India,West,Maharashtra,Nagpur,Furniture,Tables,67810,5,0,-1118
+ORD-20423,2024-02-20,2024-02-22,Second Class,CUST-1088,Zoya Joshi,Home Office,India,West,Maharashtra,Mumbai,Furniture,Chairs,18080,5,0,2682
+ORD-20950,2024-02-10,2024-02-14,Same Day,CUST-1108,Aditya Khan,Consumer,India,South,Tamil Nadu,Coimbatore,Office Supplies,Paper,940,5,0,319
+ORD-20637,2025-10-07,2025-10-10,First Class,CUST-1104,Vikram Singh,Consumer,India,East,Odisha,Bhubaneswar,Technology,Accessories,24290,5,0,5768
+ORD-20110,2025-02-15,2025-02-20,Standard Class,CUST-1151,Kabir Joshi,Consumer,India,East,West Bengal,Siliguri,Furniture,Tables,88368,5,0.3,-16130
+ORD-20676,2024-04-18,2024-04-19,First Class,CUST-1125,Aarav Iyer,Consumer,India,South,Tamil Nadu,Coimbatore,Technology,Laptops,153436,2,0,19101
+ORD-20336,2024-09-29,2024-10-05,Standard Class,CUST-1180,Tara Patil,Consumer,India,East,Odisha,Bhubaneswar,Office Supplies,Paper,4655,5,0,1440
+ORD-20328,2024-08-27,2024-08-30,Second Class,CUST-1103,Nikhil Joshi,Consumer,India,North,Punjab,Ludhiana,Technology,Phones,33884,1,0.1,4513
+ORD-20565,2024-10-31,2024-11-07,First Class,CUST-1021,Vikram Gupta,Consumer,India,West,Maharashtra,Mumbai,Office Supplies,Paper,3350,4,0.2,662
+ORD-20766,2025-10-07,2025-10-14,Second Class,CUST-1082,Kabir Sharma,Consumer,India,North,Punjab,Amritsar,Technology,Laptops,285090,5,0,43017
+ORD-20742,2024-03-16,2024-03-22,Standard Class,CUST-1139,Rohan Singh,Corporate,India,South,Kerala,Kochi,Technology,Phones,57293,1,0,8084
+ORD-20108,2025-05-24,2025-05-28,Same Day,CUST-1005,Neha Khan,Consumer,India,East,West Bengal,Kolkata,Furniture,Bookcases,51288,5,0.2,-4124
+ORD-20325,2024-11-13,2024-11-17,Second Class,CUST-1030,Vikram Das,Home Office,India,East,Odisha,Bhubaneswar,Furniture,Chairs,61528,4,0,7737
+ORD-21049,2024-11-30,2024-12-07,Second Class,CUST-1054,Nikhil Nair,Corporate,India,East,Odisha,Bhubaneswar,Office Supplies,Storage,34164,6,0,5038
+ORD-20284,2025-06-15,2025-06-22,Same Day,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Technology,Laptops,218630,6,0.2,9827
+ORD-20154,2025-08-15,2025-08-20,Same Day,CUST-1125,Aarav Iyer,Consumer,India,South,Tamil Nadu,Coimbatore,Technology,Accessories,12072,5,0.3,1115
+ORD-20863,2025-09-29,2025-10-01,Standard Class,CUST-1021,Vikram Gupta,Consumer,India,West,Maharashtra,Mumbai,Office Supplies,Binders,2128,1,0,546
+ORD-21094,2024-06-18,2024-06-23,First Class,CUST-1062,Rahul Sharma,Consumer,India,West,Gujarat,Ahmedabad,Technology,Accessories,21717,5,0.05,4979
+ORD-20800,2024-04-02,2024-04-09,First Class,CUST-1098,Rohan Joshi,Consumer,India,West,Maharashtra,Nagpur,Technology,Accessories,13005,4,0.2,1677
+ORD-20940,2024-11-27,2024-12-02,Second Class,CUST-1034,Kavya Nair,Consumer,India,West,Maharashtra,Nagpur,Technology,Phones,64847,3,0.4,-3268
+ORD-21194,2025-07-18,2025-07-23,Second Class,CUST-1089,Zoya Nair,Consumer,India,South,Kerala,Kochi,Furniture,Bookcases,,5,0,750
+ORD-20929,2025-08-09,2025-08-12,Standard Class,CUST-1063,Sanjay Mehta,Consumer,India,south,Uttar Pradesh,Lucknow,Office Supplies,Storage,12340,4,0,1346
+ORD-20759,2025-10-29,2025-11-04,Standard Class,CUST-1052,Kabir Reddy,Consumer,India,North,Delhi,New Delhi,Furniture,Bookcases,91524,6,0,4505
+ORD-20790,2025-08-26,2025-08-31,First Class,CUST-1107,Rohan Verma,Consumer,India,South,Tamil Nadu,Chennai,Technology,Phones,12274,1,0.2,482
+ORD-20471,2024-11-19,2024-11-26,Second Class,CUST-1092,Meera Sharma,Consumer,India,West,Maharashtra,Pune,Furniture,Bookcases,6271,1,0.3,-1001
+ORD-20350,2024-04-01,2024-04-07,Second Class,CUST-1012,Kavya Gupta,Home Office,India,North,Uttar Pradesh,Lucknow,Office Supplies,Binders,2192,3,0.05,370
+ORD-20317,2024-08-09,2024-08-11,Second Class,CUST-1017,Diya Verma,Corporate,India,North,Delhi,New Delhi,Technology,Laptops,253208,4,0,30888
+ORD-20083,2025-06-16,2025-06-19,First Class,CUST-1032,Kavya Sharma,Consumer,India,West,Gujarat,Ahmedabad,Technology,Accessories,19937,6,0.3,2290
+ORD-20105,2025-04-13,2025-04-18,Same Day,CUST-1076,Zoya Das,Corporate,India,North,Punjab,Amritsar,Furniture,Bookcases,31200,3,0,377
+ORD-21172,2024-11-15,2024-11-21,First Class,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Technology,Phones,42762,2,0,7059
+ORD-21140,2025-05-09,2025-05-11,Same Day,CUST-1024,Sanjay Khan,Corporate,India,South,Tamil Nadu,Coimbatore,Office Supplies,Storage,1991,1,0.4,-221
+ORD-20587,2024-06-26,2024-06-28,First Class,CUST-1104,Vikram Singh,Consumer,India,East,Odisha,Bhubaneswar,Furniture,Chairs,30732,3,0.05,4716
+ORD-20197,2024-10-06,2024-10-08,Standard Class,CUST-1172,Diya Sharma,Corporate,India,West,Gujarat,Surat,Technology,Laptops,39516,1,0,6216
+ORD-20861,2025-10-13,2025-10-16,Same Day,CUST-1017,Diya Verma,Corporate,India,North,Delhi,New Delhi,Technology,Accessories,1928,1,0,536
+ORD-20865,2024-08-02,2024-08-08,First Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Technology,Laptops,114187,2,0.1,8158
+ORD-20468,2024-08-10,2024-08-11,First Class,CUST-1081,Meera Singh,Corporate,India,West,Maharashtra,Mumbai,Technology,Phones,87786,3,0.05,11860
+ORD-20617,2024-08-24,2024-08-25,First Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Furniture,Chairs,69482,6,0.1,4092
+ORD-20006,2025-12-03,2025-12-05,Standard Class,CUST-1129,Arjun Sharma,Corporate,India,West,Maharashtra,Mumbai,Furniture,Bookcases,26529,5,0.4,-4739
+ORD-21078,2025-07-14,2025-07-19,Standard Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Technology,Accessories,35244,6,0,8849
+ORD-20736,2024-10-21,2024-10-22,Second Class,CUST-1080,Nikhil Reddy,Home Office,India,South,Kerala,Kochi,Furniture,Tables,22991,3,0.4,-4267
+ORD-20529,2025-12-14,2025-12-17,First Class,CUST-1153,Rahul Das,Consumer,India,South,Kerala,Kochi,Technology,Accessories,3008,1,0,786
+ORD-20880,2025-05-19,2025-05-21,First Class,CUST-1129,Arjun Sharma,Corporate,India,West,Maharashtra,Mumbai,Furniture,Tables,13316,1,0.3,-1987
+ORD-20659,2025-04-25,2025-05-01,First Class,CUST-1089,Zoya Nair,Consumer,India,South,Kerala,Kochi,Technology,Laptops,519156,6,0,59263
+ORD-20745,2025-01-05,2025-01-11,Same Day,CUST-1061,Zoya Khan,Home Office,India,South,Karnataka,Mysuru,Furniture,Bookcases,40915,3,0.05,975
+ORD-20454,2025-01-15,2025-01-22,First Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Furniture,Chairs,86890,5,0,11383
+ORD-20470,2025-10-31,2025-11-03,Standard Class,CUST-1175,Ananya Khan,Corporate,India,North,Delhi,New Delhi,Technology,Phones,38294,3,0.1,3488
+ORD-21095,2024-02-13,2024-02-15,Second Class,CUST-1090,Aditya Sharma,Corporate,India,South,Karnataka,Bengaluru,Technology,Laptops,162183,3,0,16346
+ORD-21133,2024-09-22,2024-09-25,First Class,CUST-1088,Zoya Joshi,Home Office,India,West,Maharashtra,Mumbai,Technology,Accessories,23025,5,0,4888
+ORD-20048,2025-08-10,2025-08-14,Standard Class,CUST-1131,Aditya Das,Corporate,India,South,Karnataka,Bengaluru,Furniture,Bookcases,14280,3,0,-211
+ORD-20485,2024-11-28,2024-11-29,First Class,CUST-1004,Arjun Gupta,Home Office,India,South,Kerala,Kochi,Furniture,Bookcases,12198,2,0,-319
+ORD-20883,2025-01-12,2025-01-16,First Class,CUST-1022,Kavya Mehta,Consumer,India,west,Maharashtra,Pune,Furniture,Chairs,34514,3,0.2,260
+ORD-20867,2025-03-15,2025-03-19,Standard Class,CUST-1106,Ananya Mehta,Corporate,India,North,Punjab,Amritsar,Furniture,Tables,25596,3,0.1,-910
+ORD-20513,2025-04-01,2025-04-06,Standard Class,CUST-1141,Nikhil Iyer,Consumer,India,East,West Bengal,Siliguri,Technology,Phones,158024,4,0,28359
+ORD-20541,2025-08-07,2025-08-12,Same Day,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Office Supplies,Storage,11268,2,0,1434
+ORD-21126,2024-08-17,2024-08-24,Standard Class,CUST-1072,Zoya Reddy,Consumer,India,West,Gujarat,Surat,Furniture,Bookcases,38323,4,0.2,-2492
+ORD-20378,2025-11-24,2025-11-29,First Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Technology,Accessories,16336,3,0.05,3142
+ORD-20181,2024-08-03,2024-08-08,Second Class,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Technology,Phones,31706,1,0,4878
+ORD-20536,2025-01-20,2025-01-26,Second Class,CUST-1092,Meera Sharma,Consumer,India,West,Maharashtra,Pune,Furniture,Tables,39424,5,0.1,-1425
+ORD-20414,2024-11-03,2024-11-04,Second Class,CUST-1069,Aditya Das,Corporate,India,South,Karnataka,Bengaluru,Office Supplies,Paper,7806,6,0,2070
+ORD-21099,2025-07-10,2025-07-15,Same Day,CUST-1089,Zoya Nair,Consumer,India,South,Kerala,Kochi,Technology,Laptops,113139,2,0.2,6191
+ORD-20975,2024-08-19,2024-08-21,Standard Class,CUST-1175,Ananya Khan,Corporate,India,North,Delhi,New Delhi,Furniture,Chairs,12543,1,0.05,1563
+ORD-20903,2024-08-16,2024-08-19,Standard Class,CUST-1003,Arjun Patil,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Chairs,11033,1,0,1898
+ORD-21113,2024-03-27,2024-04-03,Second Class,CUST-1031,Vikram Verma,Consumer,India,West,Gujarat,Surat,Technology,Phones,18099,2,0.2,798
+ORD-20919,2024-04-29,2024-05-02,Second Class,CUST-1127,Kabir Patil,Consumer,India,East,Odisha,Bhubaneswar,Furniture,Tables,143914,6,0.2,-12713
+ORD-21060,2024-08-05,2024-08-06,Second Class,CUST-1050,Diya Iyer,Consumer,India,North,Delhi,New Delhi,Furniture,Bookcases,70870,5,0.1,-806
+ORD-21056,2024-12-15,2024-12-22,Same Day,CUST-1100,Aditya Singh,Corporate,India,East,West Bengal,Siliguri,Office Supplies,Paper,859,1,0.05,257
+ORD-20934,2025-09-05,2025-09-07,Same Day,CUST-1004,Arjun Gupta,Home Office,India,South,Kerala,Kochi,Technology,Accessories,4805,3,0.2,765
+ORD-20710,2025-10-31,2025-11-05,Standard Class,CUST-1142,Nikhil Iyer,Home Office,India,North,Uttar Pradesh,Lucknow,Office Supplies,Binders,2383,4,0.4,-20
+ORD-20280,2025-12-21,2025-12-22,Standard Class,CUST-1017,Diya Verma,Corporate,India,North,Delhi,New Delhi,Office Supplies,Paper,2118,3,0,677
+ORD-20419,2025-03-13,2025-03-18,Second Class,CUST-1088,Zoya Joshi,Home Office,India,West,Maharashtra,Mumbai,Office Supplies,Paper,5166,6,0,1643
+ORD-20305,2024-08-02,2024-08-04,Standard Class,CUST-1043,Diya Sharma,Corporate,India,West,Maharashtra,Mumbai,Furniture,Chairs,40617,5,0.4,-1656
+ORD-21200,2024-09-29,2024-09-30,Standard Class,CUST-1169,Nikhil Gupta,Home Office,India,West,Maharashtra,Mumbai,Furniture,Tables,122638,5,0.1,-5552
+ORD-20695,2024-11-02,2024-11-08,Second Class,CUST-1097,Aarav Singh,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Bookcases,68584,4,0.1,-3180
+ORD-20671,2024-11-12,2024-11-16,First Class,CUST-1034,Kavya Nair,Consumer,India,West,Maharashtra,Nagpur,Office Supplies,Binders,1434,1,0.3,51
+ORD-20680,2024-10-22,2024-10-23,Second Class,CUST-1037,Uma Verma,Corporate,India,North,Delhi,New Delhi,Office Supplies,Paper,3154,4,0.05,861
+ORD-20017,2025-12-14,2025-12-18,Standard Class,CUST-1027,Rahul Gupta,Consumer,India,North,Uttar Pradesh,Lucknow,Office Supplies,Paper,745,1,0.1,162
+ORD-20917,2024-12-04,2024-12-10,Standard Class,CUST-1123,Zoya Nair,Consumer,India,North,Punjab,Ludhiana,Office Supplies,Binders,1938,6,0,430
+ORD-21166,2024-01-10,2024-01-11,Standard Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Furniture,Tables,136014,6,0,2673
+ORD-21100,2025-06-03,2025-06-07,Same Day,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Technology,Accessories,6408,2,0.1,1375
+ORD-20561,2024-10-07,2024-10-14,Standard Class,CUST-1129,Arjun Sharma,Corporate,India,West,Maharashtra,Mumbai,Technology,Phones,170476,4,0,32567
+ORD-20332,2025-01-26,2025-01-29,First Class,CUST-1106,Ananya Mehta,Corporate,India,west,Punjab,Amritsar,Furniture,Bookcases,52351,6,0.4,-11050
+ORD-20873,2025-03-11,2025-03-18,Same Day,CUST-1162,Uma Iyer,Corporate,India,West,Gujarat,Surat,Technology,Accessories,6487,6,0.4,201
+ORD-20034,2024-05-29,2024-06-01,Second Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Office Supplies,Storage,18648,6,0.2,325
+ORD-21149,2024-09-21,2024-09-22,Second Class,CUST-1142,Nikhil Iyer,Home Office,India,North,Uttar Pradesh,Lucknow,Office Supplies,Storage,780,1,0.05,45
+ORD-21040,2025-11-01,2025-11-04,Same Day,CUST-1030,Vikram Das,Home Office,India,East,Odisha,Bhubaneswar,Furniture,Bookcases,14913,3,0,90
+ORD-20887,2025-03-02,2025-03-04,Second Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Office Supplies,Binders,4566,2,0,1135
+ORD-21091,2024-08-31,2024-09-02,Second Class,CUST-1037,Uma Verma,Corporate,India,North,Delhi,New Delhi,Furniture,Chairs,14726,2,0,1980
+ORD-20977,2024-01-03,2024-01-10,Same Day,CUST-1139,Rohan Singh,Corporate,India,South,Kerala,Kochi,Office Supplies,Storage,5220,1,0.05,430
+ORD-20999,2025-01-19,2025-01-26,Same Day,CUST-1020,Diya Patil,Corporate,India,East,Odisha,Bhubaneswar,Furniture,Bookcases,36726,2,0,616
+ORD-21090,2025-12-29,2025-12-31,Second Class,CUST-1034,Kavya Nair,Consumer,India,West,Maharashtra,Nagpur,Technology,Accessories,5953,2,0.4,68
+ORD-20025,2025-02-18,2025-02-23,Same Day,CUST-1004,Arjun Gupta,Home Office,India,South,Kerala,Kochi,Furniture,Bookcases,15463,2,0.3,-1916
+ORD-20060,2024-09-09,2024-09-16,Same Day,CUST-1107,Rohan Verma,Consumer,India,South,Tamil Nadu,Chennai,Furniture,Bookcases,99834,6,0,4162
+ORD-20806,2025-11-26,2025-11-28,Standard Class,CUST-1178,Tara Sharma,Consumer,India,North,Punjab,Amritsar,Technology,Laptops,72482,1,0,10940
+ORD-20939,2024-01-20,2024-01-24,Same Day,CUST-1039,Nikhil Gupta,Consumer,India,West,Maharashtra,Pune,Office Supplies,Storage,7233,2,0.05,548
+ORD-20259,2025-08-26,2025-08-31,Standard Class,CUST-1180,Tara Patil,Consumer,India,East,Odisha,Bhubaneswar,Technology,Accessories,6696,3,0.1,1160
+ORD-20650,2025-04-09,2025-04-15,Second Class,CUST-1146,Neha Joshi,Corporate,India,North,Punjab,Ludhiana,Furniture,Chairs,6018,1,0,899
+ORD-20056,2024-01-12,2024-01-15,Second Class,CUST-1111,Zoya Mehta,Home Office,India,West,Gujarat,Surat,Office Supplies,Binders,2570,6,0.1,414
+ORD-20983,2024-01-06,2024-01-10,Second Class,CUST-1063,Sanjay Mehta,Consumer,India,North,Uttar Pradesh,Lucknow,Furniture,Tables,20316,3,0,-1091
+ORD-20118,2024-09-12,2024-09-19,Same Day,CUST-1089,Zoya Nair,Consumer,India,South,Kerala,Kochi,Office Supplies,Paper,637,2,0.3,86
+ORD-20610,2025-06-25,2025-06-30,Second Class,CUST-1024,Sanjay Khan,Corporate,India,South,Tamil Nadu,Coimbatore,Office Supplies,Storage,27054,6,0,3359
+ORD-21121,2024-09-10,2024-09-16,Standard Class,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Furniture,Tables,37142,3,0.2,-3569
+ORD-20441,2024-10-06,2024-10-11,First Class,CUST-1114,Vivaan Nair,Corporate,India,South,Tamil Nadu,Coimbatore,Office Supplies,Paper,498,3,0,147
+ORD-20836,2025-11-20,2025-11-24,Second Class,CUST-1128,Uma Patil,Consumer,India,West,Maharashtra,Nagpur,Technology,Accessories,5149,1,0,1343
+ORD-20653,2025-03-02,2025-03-04,Second Class,CUST-1083,Aarav Mehta,Home Office,India,West,Gujarat,Ahmedabad,Technology,Accessories,15120,4,0.05,3610
+ORD-20851,2024-11-23,2024-11-25,Same Day,CUST-1103,Nikhil Joshi,Consumer,India,North,Punjab,Ludhiana,Office Supplies,Paper,419,1,0,132
+ORD-20963,2025-11-25,2025-12-01,Second Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Office Supplies,Binders,5394,6,0,1015
+ORD-21014,2024-12-10,2024-12-14,Same Day,CUST-1146,Neha Joshi,Corporate,India,North,Punjab,Ludhiana,Furniture,Tables,7604,1,0.3,-1543
+ORD-20925,2025-12-06,2025-12-11,Second Class,CUST-1069,Aditya Das,Corporate,India,South,Karnataka,Bengaluru,Technology,Laptops,110061,3,0,14683
+ORD-20701,2025-04-05,2025-04-09,First Class,CUST-1093,Zoya Patil,Consumer,India,West,Maharashtra,Nagpur,Office Supplies,Storage,5094,3,0,625
+ORD-20882,2025-05-14,2025-05-19,First Class,CUST-1105,Sanjay Das,Consumer,India,West,Gujarat,Surat,Office Supplies,Storage,2483,1,0.1,155
+ORD-20067,2024-12-19,2024-12-26,Same Day,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Office Supplies,Paper,840,5,0,232
+ORD-20582,2025-09-23,2025-09-28,Standard Class,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Technology,Accessories,21319,6,0.1,3895
+ORD-21142,2024-12-18,2024-12-23,Same Day,CUST-1099,Uma Singh,Consumer,India,South,Tamil Nadu,Coimbatore,Technology,Accessories,28998,6,0,6758
+ORD-20957,2025-04-26,2025-05-02,Standard Class,CUST-1051,Priya Joshi,Consumer,India,South,Karnataka,Bengaluru,Furniture,Tables,54557,2,0.05,-4570
+ORD-21164,2025-10-27,2025-11-02,Standard Class,CUST-1150,Rohan Mehta,Consumer,India,North,Punjab,Amritsar,Technology,Phones,138969,3,0.1,15492
+ORD-21111,2024-01-11,2024-01-16,Same Day,CUST-1143,Diya Khan,Home Office,India,West,Maharashtra,Nagpur,Technology,Accessories,12477,3,0,3390
+ORD-20900,2025-03-24,2025-03-30,Same Day,CUST-1140,Uma Reddy,Home Office,India,West,Maharashtra,Mumbai,Furniture,Bookcases,54362,4,0.3,-8799
+ORD-20240,2025-03-10,2025-03-11,Second Class,CUST-1019,Kavya Das,Consumer,India,West,Maharashtra,Pune,Technology,Phones,226715,5,0,43357
+ORD-20353,2025-09-25,2025-10-02,Second Class,CUST-1097,Aarav Singh,Consumer,India,West,Gujarat,Ahmedabad,Office Supplies,Binders,5164,4,0,984
+ORD-20061,2024-09-26,2024-10-03,Standard Class,CUST-1050,Diya Iyer,Consumer,India,North,Delhi,New Delhi,Technology,Laptops,159257,2,0.1,14503
+ORD-20316,2024-07-14,2024-07-19,Standard Class,CUST-1088,Zoya Joshi,Home Office,India,West,Maharashtra,Mumbai,Technology,Phones,67454,3,0.05,11462
+ORD-21120,2024-05-15,2024-05-17,Same Day,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Technology,Phones,70434,2,0,11146
+ORD-21159,2024-07-16,2024-07-17,First Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Furniture,Chairs,49648,4,0.1,4228
+ORD-21087,2025-03-27,2025-03-28,Same Day,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Furniture,Tables,42476,4,0,-2495
+ORD-20186,2024-09-05,2024-09-12,Same Day,CUST-1097,Aarav Singh,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Bookcases,75788,4,0,-187
+ORD-21073,2025-10-02,2025-10-03,Standard Class,CUST-1136,Meera Reddy,Consumer,India,South,Tamil Nadu,Chennai,Furniture,Chairs,15797,1,0,1794
+ORD-20032,2024-01-14,2024-01-17,Standard Class,CUST-1049,Zoya Nair,Consumer,India,East,West Bengal,Kolkata,Furniture,Chairs,50605,4,0.1,3956
+ORD-20299,2025-11-28,2025-12-01,Same Day,CUST-1130,Meera Nair,Corporate,India,West,Maharashtra,Nagpur,Technology,Accessories,3037,4,0.2,347
+ORD-21143,2025-11-11,2025-11-12,Standard Class,CUST-1092,Meera Sharma,Consumer,India,West,Maharashtra,Pune,Technology,Phones,154364,5,0.2,9525
+ORD-20832,2025-01-09,2025-01-11,Second Class,CUST-1180,Tara Patil,Consumer,India,East,Odisha,Bhubaneswar,Office Supplies,Binders,2814,2,0.2,307
+ORD-20479,2025-02-27,2025-02-28,Same Day,CUST-1037,Uma Verma,Corporate,India,North,Delhi,New Delhi,Technology,Accessories,2012,2,0.3,154
+ORD-20591,2024-10-13,2024-10-19,Standard Class,CUST-1061,Zoya Khan,Home Office,India,South,Karnataka,Mysuru,Technology,Laptops,416045,6,0.2,-6510
+ORD-20866,2025-05-30,2025-06-06,Second Class,CUST-1050,Diya Iyer,Consumer,India,North,Delhi,New Delhi,Technology,Laptops,48964,1,0.1,1763
+ORD-20840,2025-04-13,2025-04-20,Second Class,CUST-1108,Aditya Khan,Consumer,India,South,Tamil Nadu,Coimbatore,Furniture,Bookcases,71986,4,0.1,-1615
+ORD-20104,2024-04-30,2024-05-05,Standard Class,CUST-1001,Kavya Patil,Consumer,India,West,Maharashtra,Mumbai,Office Supplies,Storage,13940,5,0,2089
+ORD-20689,2025-12-18,2025-12-22,Same Day,CUST-1019,Kavya Das,Consumer,India,West,Maharashtra,Pune,Technology,Laptops,61015,1,0.1,2042
+ORD-20876,2025-12-13,2025-12-15,Same Day,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Office Supplies,Binders,3395,5,0,710
+ORD-20499,2024-03-22,2024-03-24,Same Day,CUST-1140,Uma Reddy,Home Office,India,West,Maharashtra,Mumbai,Office Supplies,Paper,3780,6,0,1191
+ORD-21116,2025-10-27,2025-10-28,Standard Class,CUST-1027,Rahul Gupta,Consumer,India,North,Uttar Pradesh,Lucknow,Furniture,Tables,127966,5,0.1,-10687
+ORD-20376,2024-09-18,2024-09-20,Standard Class,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Technology,Accessories,3864,2,0,1052
+ORD-20910,2025-11-26,2025-11-30,Same Day,CUST-1097,Aarav Singh,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Tables,100578,6,0,1652
+ORD-21132,2025-10-26,2025-11-02,Standard Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Office Supplies,Paper,963,3,0.05,228
+ORD-20016,2025-06-11,2025-06-13,Same Day,CUST-1175,Ananya Khan,Corporate,India,North,Delhi,New Delhi,Office Supplies,Binders,2058,2,0,525
+ORD-20932,2025-07-04,2025-07-11,Standard Class,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Office Supplies,Binders,10075,5,0,2567
+ORD-21106,2025-11-21,2025-11-24,Standard Class,CUST-1147,Isha Patil,Corporate,India,South,Tamil Nadu,Coimbatore,Furniture,Chairs,33120,6,0.4,-2459
+ORD-20522,2025-10-25,2025-10-31,First Class,CUST-1135,Aarav Reddy,Home Office,India,South,Tamil Nadu,Chennai,Technology,Phones,98949,3,0,18501
+ORD-20648,2025-12-03,2025-12-06,Second Class,CUST-1077,Diya Khan,Corporate,India,East,Odisha,Bhubaneswar,Technology,Laptops,156753,3,0,17053
+ORD-20852,2024-12-26,2024-12-30,First Class,CUST-1083,Aarav Mehta,Home Office,India,West,Gujarat,Ahmedabad,Technology,Phones,40153,1,0.3,1914
+ORD-21175,2024-04-03,2024-04-08,Second Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Office Supplies,Paper,401,3,0.2,95
+ORD-20732,2024-01-27,2024-01-29,Same Day,CUST-1020,Diya Patil,Corporate,India,East,Odisha,Bhubaneswar,Furniture,Bookcases,73194,6,0.05,-1584
+ORD-20793,2024-05-01,2024-05-06,Standard Class,CUST-1173,Priya Khan,Consumer,India,West,Maharashtra,Mumbai,Furniture,Tables,17484,1,0,278
+ORD-20327,2024-05-20,2024-05-22,Second Class,CUST-1108,Aditya Khan,Consumer,India,South,Tamil Nadu,Coimbatore,Furniture,Bookcases,98660,5,0,324
+ORD-20176,2025-10-03,2025-10-05,First Class,CUST-1049,Zoya Nair,Consumer,India,East,West Bengal,Kolkata,Furniture,Bookcases,28686,6,0,56
+ORD-20703,2024-03-17,2024-03-20,Standard Class,CUST-1021,Vikram Gupta,Consumer,India,West,Maharashtra,Mumbai,Furniture,Tables,8371,1,0.4,-1933
+ORD-20465,2025-11-18,2025-11-22,First Class,CUST-1011,Priya Iyer,Home Office,India,West,Gujarat,Ahmedabad,Office Supplies,Binders,4154,6,0.3,454
+ORD-21044,2025-01-30,2025-02-01,Standard Class,CUST-1009,Kabir Patil,Home Office,India,North,Delhi,New Delhi,Technology,Phones,129664,4,0,23396
+ORD-20998,2024-12-05,2024-12-06,First Class,CUST-1077,Diya Khan,Corporate,India,west,Odisha,Bhubaneswar,Furniture,Chairs,46668,4,0,6516
+ORD-21112,2024-10-20,2024-10-21,Same Day,CUST-1106,Ananya Mehta,Corporate,India,North,Punjab,Amritsar,Technology,Laptops,297680,4,0,46002
+ORD-20714,2024-05-03,2024-05-06,Second Class,CUST-1035,Sanjay Verma,Consumer,India,West,Maharashtra,Mumbai,Office Supplies,Storage,32530,6,0.05,3632
+ORD-20838,2024-04-19,2024-04-24,First Class,CUST-1075,Ananya Joshi,Home Office,India,North,Delhi,New Delhi,Office Supplies,Binders,5221,3,0.3,171
+ORD-20058,2025-10-06,2025-10-13,First Class,CUST-1070,Meera Gupta,Home Office,India,North,Punjab,Amritsar,Office Supplies,Paper,4108,4,0,1379
+ORD-20484,2025-10-12,2025-10-18,First Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Furniture,Bookcases,20880,2,0,471
+ORD-21100,2025-06-03,2025-06-07,Same Day,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Technology,Accessories,6408,2,0.1,1375
+ORD-20436,2025-06-29,2025-07-02,Second Class,CUST-1175,Ananya Khan,Corporate,India,North,Delhi,New Delhi,Office Supplies,Storage,16315,5,0,1470
+ORD-20786,2024-04-29,2024-05-01,Second Class,CUST-1086,Aditya Gupta,Consumer,India,West,Gujarat,Ahmedabad,Office Supplies,Paper,2635,5,0,855
+ORD-20959,2024-11-12,2024-11-17,Same Day,CUST-1129,Arjun Sharma,Corporate,India,West,Maharashtra,Mumbai,Office Supplies,Binders,700,4,0,129
+ORD-20312,2024-05-21,2024-05-27,Standard Class,CUST-1070,Meera Gupta,Home Office,India,North,Punjab,Amritsar,Office Supplies,Paper,5100,6,0,1394
+ORD-20488,2024-11-25,2024-11-30,First Class,CUST-1175,Ananya Khan,Corporate,India,North,Delhi,New Delhi,Furniture,Chairs,45317,6,0.2,1882
+ORD-20715,2025-03-15,2025-03-20,Second Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Office Supplies,Binders,2250,3,0,468
+ORD-20138,2024-01-07,2024-01-10,Second Class,CUST-1032,Kavya Sharma,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Chairs,54000,4,0,6918
+ORD-20641,2024-06-27,2024-07-03,Second Class,CUST-1017,Diya Verma,Corporate,India,North,Delhi,New Delhi,Technology,Phones,35856,3,0,5295
+ORD-20923,2025-07-12,2025-07-16,First Class,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Office Supplies,Binders,1550,2,0.1,262
+ORD-20673,2025-06-14,2025-06-18,Standard Class,CUST-1021,Vikram Gupta,Consumer,India,West,Maharashtra,Mumbai,Furniture,Tables,30316,2,0,496
+ORD-20968,2025-08-01,2025-08-07,Second Class,CUST-1061,Zoya Khan,Home Office,India,South,Karnataka,Mysuru,Office Supplies,Binders,9732,6,0,2281
+ORD-20654,2025-10-17,2025-10-19,Same Day,CUST-1024,Sanjay Khan,Corporate,India,South,Tamil Nadu,Coimbatore,Furniture,Chairs,32270,2,0.05,4216
+ORD-21021,2024-03-22,2024-03-23,Second Class,CUST-1060,Vikram Iyer,Home Office,India,West,Maharashtra,Pune,Office Supplies,Binders,504,3,0,125
+ORD-20330,2025-03-06,2025-03-11,Standard Class,CUST-1052,Kabir Reddy,Consumer,India,North,Delhi,New Delhi,Technology,Phones,164669,4,0.2,11901
+ORD-21139,2025-04-22,2025-04-23,Second Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Technology,Phones,121218,6,0,14668
+ORD-20825,2024-03-26,2024-03-29,Standard Class,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Office Supplies,Storage,17345,6,0.05,2254
+ORD-20514,2025-08-23,2025-08-24,Standard Class,CUST-1084,Kabir Nair,Consumer,India,North,Uttar Pradesh,Lucknow,Technology,Phones,120627,3,0,18487
+ORD-20719,2025-03-19,2025-03-24,First Class,CUST-1124,Meera Reddy,Corporate,India,South,Karnataka,Bengaluru,Office Supplies,Paper,1734,2,0,572
+ORD-20913,2024-01-01,2024-01-06,Second Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Furniture,Tables,27584,1,0.05,-1300
+ORD-20399,2025-09-17,2025-09-24,Standard Class,CUST-1059,Meera Iyer,Home Office,India,West,Gujarat,Ahmedabad,Office Supplies,Binders,7528,5,0.3,799
+ORD-20164,2024-10-02,2024-10-06,Standard Class,CUST-1146,Neha Joshi,Corporate,India,North,Punjab,Ludhiana,Office Supplies,Binders,768,1,0,168
+ORD-20974,2025-11-12,2025-11-18,Second Class,CUST-1071,Isha Das,Consumer,India,North,Delhi,New Delhi,Office Supplies,Binders,978,1,0.3,63
+ORD-20241,2025-12-28,2025-12-29,Second Class,CUST-1038,Kabir Patil,Home Office,India,East,Odisha,Bhubaneswar,Office Supplies,Storage,6526,2,0,1035
+ORD-20819,2024-11-23,2024-11-27,Standard Class,CUST-1123,Zoya Nair,Consumer,India,North,Punjab,Ludhiana,Furniture,Chairs,46147,4,0.2,2788
+ORD-20335,2024-08-26,2024-08-29,Second Class,CUST-1097,Aarav Singh,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Chairs,83208,6,0,11611
+ORD-20227,2025-12-13,2025-12-20,First Class,CUST-1119,Kabir Patil,Home Office,India,North,Delhi,New Delhi,Furniture,Bookcases,14096,2,0.2,-978
+ORD-20995,2025-11-29,2025-12-06,Standard Class,CUST-1075,Ananya Joshi,Home Office,India,North,Delhi,New Delhi,Furniture,Bookcases,49200,3,0.05,-1976
+ORD-21137,2025-11-15,2025-11-21,First Class,CUST-1166,Priya Patil,Consumer,India,West,Gujarat,Ahmedabad,Technology,Accessories,6941,3,0.4,424
+ORD-20264,2024-11-18,2024-11-25,Same Day,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Furniture,Bookcases,28090,3,0.2,-2165
+ORD-20946,2024-04-06,2024-04-07,Second Class,CUST-1087,Priya Verma,Home Office,India,South,Karnataka,Mysuru,Furniture,Tables,64420,6,0.3,-12098
+ORD-20223,2024-02-06,2024-02-11,Same Day,CUST-1083,Aarav Mehta,Home Office,India,West,Gujarat,Ahmedabad,Office Supplies,Binders,4028,4,0,984
+ORD-20908,2024-06-17,2024-06-23,Second Class,CUST-1047,Meera Nair,Consumer,India,North,Uttar Pradesh,Noida,Furniture,Bookcases,16317,3,0,726
+ORD-21178,2025-10-08,2025-10-14,First Class,CUST-1170,Nikhil Das,Consumer,India,West,Maharashtra,Pune,Technology,Phones,63252,5,0.3,2713
+ORD-20784,2025-08-08,2025-08-14,First Class,CUST-1140,Uma Reddy,Home Office,India,West,Maharashtra,Mumbai,Technology,Accessories,3742,2,0.3,398
+ORD-20079,2024-04-09,2024-04-12,Second Class,CUST-1046,Aarav Das,Corporate,India,West,Maharashtra,Mumbai,Technology,Laptops,108548,4,0.3,-371
+ORD-20303,2024-06-13,2024-06-17,Standard Class,CUST-1014,Vikram Verma,Corporate,India,North,Delhi,New Delhi,Technology,Laptops,63256,1,0.1,3137
+ORD-20375,2024-08-09,2024-08-12,Second Class,CUST-1108,Aditya Khan,Consumer,India,South,Tamil Nadu,Coimbatore,Technology,Laptops,342848,4,0,27583
+ORD-20405,2024-02-04,2024-02-05,Second Class,CUST-1068,Meera Sharma,Consumer,India,South,Tamil Nadu,Chennai,Furniture,Chairs,16949,1,0,2768
+ORD-20538,2024-01-26,2024-02-02,Second Class,CUST-1028,Diya Joshi,Consumer,India,South,Kerala,Kochi,Furniture,Bookcases,40524,5,0.2,-2427
+ORD-20093,2025-10-09,2025-10-11,Standard Class,CUST-1043,Diya Sharma,Corporate,India,West,Maharashtra,Mumbai,Furniture,Bookcases,4877,1,0.05,-142
+ORD-21082,2025-11-08,2025-11-15,Standard Class,CUST-1129,Arjun Sharma,Corporate,India,West,Maharashtra,Mumbai,Technology,Accessories,9196,3,0.3,1110
+ORD-20225,2024-06-17,2024-06-22,Second Class,CUST-1029,Ananya Patil,Consumer,India,North,Punjab,Amritsar,Office Supplies,Storage,13992,6,0.2,618
+ORD-20967,2024-12-09,2024-12-11,First Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Office Supplies,Paper,,4,0.2,210
+ORD-20586,2024-10-09,2024-10-11,Second Class,CUST-1045,Ananya Nair,Corporate,India,West,Maharashtra,Nagpur,Office Supplies,Storage,15876,6,0,2161
+ORD-20842,2025-10-20,2025-10-21,Standard Class,CUST-1072,Zoya Reddy,Consumer,India,West,Gujarat,Surat,Furniture,Bookcases,4078,1,0,-21
+ORD-20472,2025-10-03,2025-10-04,Same Day,CUST-1098,Rohan Joshi,Consumer,India,West,Maharashtra,Nagpur,Office Supplies,Storage,13882,6,0.2,469
+ORD-21110,2024-10-28,2024-10-31,Second Class,CUST-1172,Diya Sharma,Corporate,India,West,Gujarat,Surat,Office Supplies,Binders,2331,6,0.3,211
+ORD-20670,2025-10-21,2025-10-22,Second Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Office Supplies,Binders,7122,5,0.3,290
+ORD-20548,2024-01-14,2024-01-17,First Class,CUST-1098,Rohan Joshi,Consumer,India,West,Maharashtra,Nagpur,Furniture,Chairs,66448,6,0.3,40
+ORD-20769,2025-02-24,2025-02-26,First Class,CUST-1151,Kabir Joshi,Consumer,India,East,West Bengal,Siliguri,Office Supplies,Paper,2109,3,0,627
+ORD-20337,2025-08-13,2025-08-20,Same Day,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Furniture,Tables,48782,3,0.2,-6578
+ORD-20496,2025-08-11,2025-08-14,Standard Class,CUST-1122,Priya Sharma,Consumer,India,North,Punjab,Amritsar,Furniture,Chairs,23740,3,0.05,2348
+ORD-21043,2024-11-15,2024-11-21,Standard Class,CUST-1111,Zoya Mehta,Home Office,India,West,Gujarat,Surat,Technology,Accessories,3293,6,0.3,361
+ORD-21177,2025-11-19,2025-11-22,Standard Class,CUST-1041,Vikram Iyer,Consumer,India,North,Uttar Pradesh,Lucknow,Office Supplies,Binders,1220,5,0.2,152
+ORD-20677,2024-09-06,2024-09-08,Standard Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Technology,Accessories,1562,1,0,313
+ORD-20452,2024-04-03,2024-04-04,Second Class,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Technology,Laptops,70960,2,0.1,2660
+ORD-20622,2025-04-14,2025-04-16,Standard Class,CUST-1098,Rohan Joshi,Consumer,India,West,Maharashtra,Nagpur,Office Supplies,Storage,7761,3,0,837
+ORD-20683,2024-04-27,2024-05-04,Same Day,CUST-1159,Zoya Reddy,Consumer,India,South,Kerala,Kochi,Technology,Laptops,248180,5,0,27500
+ORD-20823,2024-10-25,2024-10-27,First Class,CUST-1078,Aditya Joshi,Home Office,India,East,West Bengal,Kolkata,Office Supplies,Paper,2622,5,0.3,294
+ORD-21185,2024-06-07,2024-06-11,First Class,CUST-1164,Meera Gupta,Corporate,India,South,Tamil Nadu,Coimbatore,Office Supplies,Storage,22616,4,0,2133
+ORD-20342,2024-06-01,2024-06-07,Same Day,CUST-1021,Vikram Gupta,Consumer,India,West,Maharashtra,Mumbai,Technology,Phones,27532,1,0.05,3258
+ORD-20708,2024-07-23,2024-07-29,Standard Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Technology,Laptops,195205,5,0,22846
+ORD-20439,2024-09-19,2024-09-25,First Class,CUST-1052,Kabir Reddy,Consumer,India,North,Delhi,New Delhi,Office Supplies,Paper,5535,6,0.1,1544
+ORD-20807,2024-07-04,2024-07-06,Standard Class,CUST-1134,Kabir Sharma,Home Office,India,West,Maharashtra,Nagpur,Furniture,Chairs,32087,2,0.05,3883
+ORD-20057,2024-03-02,2024-03-04,Standard Class,CUST-1172,Diya Sharma,Corporate,India,West,Gujarat,Surat,Furniture,Bookcases,46788,5,0.2,-3549
+ORD-20294,2025-09-21,2025-09-22,Second Class,CUST-1128,Uma Patil,Consumer,India,West,Maharashtra,Nagpur,Office Supplies,Storage,18310,4,0.1,1641
+ORD-20185,2025-09-12,2025-09-19,Second Class,CUST-1099,Uma Singh,Consumer,India,South,Tamil Nadu,Coimbatore,Technology,Laptops,116687,2,0.3,-180
+ORD-20584,2024-12-01,2024-12-03,First Class,CUST-1175,Ananya Khan,Corporate,India,North,Delhi,New Delhi,Office Supplies,Paper,940,1,0,315
+ORD-20356,2024-06-22,2024-06-25,Standard Class,CUST-1142,Nikhil Iyer,Home Office,India,North,Uttar Pradesh,Lucknow,Office Supplies,Binders,6061,4,0.2,828
+ORD-20749,2025-07-23,2025-07-26,First Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Furniture,Bookcases,12154,1,0,495
+ORD-20453,2025-06-03,2025-06-05,Standard Class,CUST-1072,Zoya Reddy,Consumer,India,West,Gujarat,Surat,Furniture,Tables,108432,6,0,2011
+ORD-20916,2025-10-31,2025-11-07,Same Day,CUST-1061,Zoya Khan,Home Office,India,South,Karnataka,Mysuru,Furniture,Bookcases,31453,2,0.05,-566
+ORD-20956,2024-12-25,2024-12-30,First Class,CUST-1130,Meera Nair,Corporate,India,West,Maharashtra,Nagpur,Furniture,Bookcases,92275,5,0,-129
+ORD-20113,2024-11-10,2024-11-11,Standard Class,CUST-1068,Meera Sharma,Consumer,India,South,Tamil Nadu,Chennai,Office Supplies,Storage,14970,5,0,1674
+ORD-20555,2025-11-25,2025-12-01,Standard Class,CUST-1047,Meera Nair,Consumer,India,North,Uttar Pradesh,Noida,Furniture,Tables,137860,5,0,2201
+ORD-20594,2025-12-27,2025-12-30,Standard Class,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Office Supplies,Binders,1771,2,0.4,5
+ORD-21107,2025-10-31,2025-11-07,Standard Class,CUST-1134,Kabir Sharma,Home Office,India,West,Maharashtra,Nagpur,Technology,Laptops,485904,6,0,40186
+ORD-20415,2025-12-01,2025-12-02,First Class,CUST-1098,Rohan Joshi,Consumer,India,West,Maharashtra,Nagpur,Technology,Accessories,3154,1,0.4,180
+ORD-20173,2025-02-18,2025-02-20,First Class,CUST-1153,Rahul Das,Consumer,India,South,Kerala,Kochi,Office Supplies,Binders,3364,5,0.2,427
+ORD-20795,2024-12-23,2024-12-29,Same Day,CUST-1003,Arjun Patil,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Bookcases,28401,3,0,1331
+ORD-20323,2024-07-15,2024-07-21,Second Class,CUST-1036,Aarav Sharma,Corporate,India,West,Gujarat,Surat,Technology,Laptops,106218,3,0.1,6602
+ORD-20662,2024-01-19,2024-01-26,First Class,CUST-1078,Aditya Joshi,Home Office,India,East,West Bengal,Kolkata,Technology,Laptops,32060,1,0.4,-3462
+ORD-20343,2024-03-26,2024-03-29,Second Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Furniture,Chairs,39672,3,0,4133
+ORD-20384,2024-06-09,2024-06-11,First Class,CUST-1171,Nikhil Verma,Corporate,India,South,Karnataka,Bengaluru,Office Supplies,Binders,797,6,0.2,124
+ORD-21186,2024-11-25,2024-12-01,Standard Class,CUST-1014,Vikram Verma,Corporate,India,North,Delhi,New Delhi,Office Supplies,Binders,2086,4,0.4,-18
+ORD-20297,2024-03-17,2024-03-21,Same Day,CUST-1136,Meera Reddy,Consumer,India,South,Tamil Nadu,Chennai,Technology,Phones,255096,6,0.1,22222
+ORD-20430,2025-10-05,2025-10-11,Same Day,CUST-1012,Kavya Gupta,Home Office,India,North,Uttar Pradesh,Lucknow,Technology,Laptops,,5,0.1,10566
+ORD-20568,2024-10-08,2024-10-11,Second Class,CUST-1168,Rahul Sharma,Consumer,India,North,Delhi,New Delhi,Office Supplies,Binders,3522,4,0.3,254
+ORD-20803,2024-04-30,2024-05-05,Same Day,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Furniture,Tables,8826,1,0.1,-651
+ORD-20926,2025-02-15,2025-02-17,Same Day,CUST-1123,Zoya Nair,Consumer,India,North,Punjab,Ludhiana,Furniture,Bookcases,36811,4,0.05,-1093
+ORD-20596,2025-06-12,2025-06-13,Second Class,CUST-1111,Zoya Mehta,Home Office,India,West,Gujarat,Surat,Office Supplies,Storage,2534,2,0.1,188
+ORD-20059,2025-10-28,2025-10-29,Second Class,CUST-1052,Kabir Reddy,Consumer,India,North,Delhi,New Delhi,Technology,Accessories,27310,5,0,7048
+ORD-20262,2024-10-31,2024-11-04,Second Class,CUST-1123,Zoya Nair,Consumer,India,North,Punjab,Ludhiana,Technology,Accessories,3659,3,0.4,80
+ORD-21134,2024-12-07,2024-12-10,First Class,CUST-1008,Uma Gupta,Consumer,India,West,Gujarat,Surat,Technology,Phones,72946,2,0.3,1822
+ORD-20150,2024-06-17,2024-06-22,Second Class,CUST-1014,Vikram Verma,Corporate,India,North,Delhi,New Delhi,Technology,Accessories,4859,1,0.05,1113
+ORD-21195,2025-09-24,2025-09-26,First Class,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Furniture,Chairs,6379,1,0.05,668
+ORD-21089,2024-10-31,2024-11-05,Second Class,CUST-1022,Kavya Mehta,Consumer,India,West,Maharashtra,Pune,Office Supplies,Storage,9122,4,0.1,456
+ORD-20777,2025-01-25,2025-01-28,First Class,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Technology,Phones,179091,3,0,21515
+ORD-20644,2025-09-22,2025-09-27,Second Class,CUST-1057,Uma Mehta,Home Office,India,West,Maharashtra,Pune,Technology,Laptops,71298,1,0.2,3625
+ORD-20915,2025-10-09,2025-10-10,First Class,CUST-1180,Tara Patil, Consumer ,India,East,Odisha,Bhubaneswar,Furniture,Chairs,78266,5,0.05,6388
+ORD-20721,2025-10-29,2025-11-05,First Class,CUST-1101,Meera Khan,Consumer,India,North,Uttar Pradesh,Noida,Furniture,Bookcases,14611,1,0,-256
+ORD-20495,2024-04-12,2024-04-19,First Class,CUST-1056,Kavya Reddy,Corporate,India,North,Delhi,New Delhi,Technology,Phones,209290,5,0.1,28686
+ORD-20264,2024-11-18,2024-11-25,Same Day,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Furniture,Bookcases,28090,3,0.2,-2165
+ORD-20661,2024-03-17,2024-03-20,First Class,CUST-1054,Nikhil Nair,Corporate,India,East,Odisha,Bhubaneswar,Furniture,Tables,33073,2,0.05,-1546
+ORD-20979,2025-09-06,2025-09-13,Second Class,CUST-1092,Meera Sharma,Consumer,India,West,Maharashtra,Pune,Furniture,Bookcases,44001,3,0,2110
+ORD-20009,2024-04-19,2024-04-20,Standard Class,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Technology,Phones,34590,2,0,6090
+ORD-20955,2025-03-04,2025-03-11,Second Class,CUST-1151,Kabir Joshi,Consumer,India,East,West Bengal,Siliguri,Furniture,Chairs,36856,5,0.2,1776
+ORD-20632,2024-08-21,2024-08-23,Same Day,CUST-1097,Aarav Singh,Consumer,India,West,Gujarat,Ahmedabad,Technology,Phones,84195,3,0,10897
+ORD-20776,2024-03-24,2024-03-26,Standard Class,CUST-1029,Ananya Patil,Consumer,India,North,Punjab,Amritsar,Technology,Phones,119494,2,0,15176
+ORD-20600,2025-01-29,2025-02-05,Standard Class,CUST-1082,Kabir Sharma,Consumer,India,North,Punjab,Amritsar,Technology,Laptops,165942,3,0.1,9888
+ORD-21160,2024-04-27,2024-05-02,Second Class,CUST-1047,Meera Nair,Consumer,India,North,Uttar Pradesh,Noida,Furniture,Bookcases,30173,4,0.2,-3205
+ORD-21032,2025-07-01,2025-07-02,First Class,CUST-1093,Zoya Patil,Consumer,India,West,Maharashtra,Nagpur,Office Supplies,Binders,8224,4,0,1875
+ORD-20774,2024-05-29,2024-06-01,Same Day,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Furniture,Tables,81150,6,0,-4534
+ORD-21086,2025-07-21,2025-07-28,First Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Technology,Accessories,22603,6,0.2,2397
+ORD-20805,2024-06-29,2024-07-02,Standard Class,CUST-1030,Vikram Das,Home Office,India,East,Odisha,Bhubaneswar,Furniture,Tables,39271,3,0.2,-5227
+ORD-20846,2024-02-19,2024-02-22,Second Class,CUST-1128,Uma Patil,Consumer,India,West,Maharashtra,Nagpur,Furniture,Chairs,30862,3,0.2,1827
+ORD-20456,2024-12-12,2024-12-13,Second Class,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Office Supplies,Paper,503,1,0.4,39
+ORD-21007,2024-08-07,2024-08-11,Same Day,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Office Supplies,Binders,12728,6,0.1,2044
+ORD-20712,2024-11-30,2024-12-02,Second Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Office Supplies,Binders,1400,5,0.3,149
+ORD-20953,2024-12-23,2024-12-30,Second Class,CUST-1021,Vikram Gupta,Consumer,India,West,Maharashtra,Mumbai,Furniture,Bookcases,12704,1,0.1,-467
+ORD-20014,2025-07-04,2025-07-07,Second Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Technology,Laptops,172015,6,0.3,-4135
+ORD-20569,2024-08-02,2024-08-05,Second Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Technology,Accessories,4162,1,0.3,433
+ORD-20740,2024-10-11,2024-10-17,Second Class,CUST-1050,Diya Iyer,Consumer,India,North,Delhi,New Delhi,Furniture,Bookcases,20924,4,0,260
+ORD-20737,2024-05-27,2024-05-30,Second Class,CUST-1069,Aditya Das,Corporate,India,South,Karnataka,Bengaluru,Technology,Accessories,6623,3,0.3,424
+ORD-20389,2024-05-23,2024-05-29,Standard Class,CUST-1004,Arjun Gupta,Home Office,India,South,Kerala,Kochi,Technology,Phones,73228,2,0,10333
+ORD-20731,2025-04-20,2025-04-25,Second Class,CUST-1007,Aditya Gupta,Corporate,India,West,Maharashtra,Nagpur,Technology,Phones,55108,5,0.2,1265
+ORD-20433,2024-10-10,2024-10-15,Same Day,CUST-1067,Aditya Das,Home Office,India,North,Uttar Pradesh,Noida,Office Supplies,Binders,623,4,0.05,103
+ORD-20798,2025-10-13,2025-10-20,First Class,CUST-1033,Meera Nair,Corporate,India,West,Maharashtra,Nagpur,Technology,Laptops,201050,3,0.05,13434
+ORD-20796,2024-05-07,2024-05-11,First Class,CUST-1169,Nikhil Gupta,Home Office,India,West,Maharashtra,Mumbai,Furniture,Bookcases,34220,5,0,1510
+ORD-21038,2024-10-12,2024-10-16,Second Class,CUST-1097,Aarav Singh,Consumer,India,West,Gujarat,Ahmedabad,Technology,Laptops,158394,2,0,14745
+ORD-20801,2025-10-14,2025-10-21,Same Day,CUST-1038,Kabir Patil,Home Office,India,East,Odisha,Bhubaneswar,Technology,Phones,43837,1,0.05,4532
+ORD-21068,2025-05-28,2025-05-30,First Class,CUST-1047,Meera Nair,Consumer,India,North,Uttar Pradesh,Noida,Furniture,Tables,118368,6,0,-5388
+ORD-20088,2024-01-20,2024-01-25,Same Day,CUST-1057,Uma Mehta,Home Office,India,West,Maharashtra,Pune,Office Supplies,Paper,3048,6,0.2,492
+ORD-20204,2024-03-14,2024-03-21,Same Day,CUST-1109,Tara Das,Consumer,India,South,Karnataka,Mysuru,Office Supplies,Binders,5558,5,0.1,839
+ORD-20735,2024-12-09,2024-12-16,Same Day,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Technology,Phones,211158,6,0,30443
+ORD-20651,2025-06-27,2025-06-30,Standard Class,CUST-1111,Zoya Mehta,Home Office,India,West,Gujarat,Surat,Office Supplies,Binders,2500,1,0,623
+ORD-20263,2025-01-05,2025-01-07,Same Day,CUST-1111,Zoya Mehta,Home Office,India,West,Gujarat,Surat,Furniture,Tables,68749,4,0.2,-9532
+ORD-20050,2025-10-02,2025-10-03,Standard Class,CUST-1009,Kabir Patil,Home Office,India,North,Delhi,New Delhi,Office Supplies,Binders,271,1,0.1,44
+ORD-20718,2025-01-17,2025-01-19,Standard Class,CUST-1115,Neha Das,Consumer,India,North,Punjab,Amritsar,Technology,Laptops,109095,5,0.4,-11260
+ORD-20896,2024-07-17,2024-07-18,First Class,CUST-1015,Neha Verma,Corporate,India,West,Gujarat,Surat,Technology,Phones,341268,6,0,49663
+ORD-20228,12/11/2024,2024-11-19,Second Class,CUST-1128,Uma Patil,Consumer,India,West,Maharashtra,Nagpur,Office Supplies,Paper,1536,3,0.05,380
+ORD-20549,2024-08-13,2024-08-18,First Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Office Supplies,Storage,27518,6,0.1,2500
+ORD-20321,2025-11-11,2025-11-14,Standard Class,CUST-1097,Aarav Singh,Consumer,India,West,Gujarat,Ahmedabad,Technology,Laptops,362310,6,0,52278
+ORD-20189,2025-03-11,2025-03-16,Second Class,CUST-1038,Kabir Patil,Home Office,India,East,Odisha,Bhubaneswar,Technology,Laptops,142120,3,0.3,-7486
+ORD-20704,2025-12-10,2025-12-15,First Class,CUST-1131,Aditya Das,Corporate,India,South,Karnataka,Bengaluru,Office Supplies,Paper,1764,4,0.4,192
+ORD-20049,2025-01-20,2025-01-21,Second Class,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Office Supplies,Storage,29074,6,0.1,2910
+ORD-20814,2025-01-31,2025-02-06,First Class,CUST-1038,Kabir Patil,Home Office,India,East,Odisha,Bhubaneswar,Furniture,Chairs,34015,6,0.1,1722
+ORD-20068,2024-10-13,2024-10-15,First Class,CUST-1104,Vikram Singh,Consumer,India,south,Odisha,Bhubaneswar,Technology,Laptops,283718,4,0.2,8142
+ORD-20904,2024-09-20,2024-09-21,Second Class,CUST-1021,Vikram Gupta,Consumer,India,West,Maharashtra,Mumbai,Technology,Accessories,1248,1,0.05,266
+ORD-21071,2024-06-26,2024-07-03,Standard Class,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Furniture,Bookcases,10117,1,0.05,-437
+ORD-20195,2024-01-21,2024-01-25,Second Class,CUST-1101,Meera Khan,Consumer,India,North,Uttar Pradesh,Noida,Office Supplies,Paper,975,3,0,263
+ORD-20748,2024-10-02,2024-10-03,Same Day,CUST-1155,Aarav Reddy,Consumer,India,South,Kerala,Kochi,Furniture,Bookcases,9578,1,0.4,-1719
+ORD-20501,2024-07-19,2024-07-25,Same Day,CUST-1009,Kabir Patil,Home Office,India,North,Delhi,New Delhi,Technology,Laptops,419105,6,0.1,22155
+ORD-20178,2024-10-04,2024-10-07,Standard Class,CUST-1131,Aditya Das,Corporate,India,South,Karnataka,Bengaluru,Technology,Phones,8826,1,0.1,768
+ORD-20309,2024-08-19,2024-08-24,Standard Class,CUST-1146,Neha Joshi,Corporate,India,North,Punjab,Ludhiana,Technology,Laptops,126330,2,0.2,865
+ORD-20248,2025-11-30,2025-12-02,First Class,CUST-1080,Nikhil Reddy,Home Office,India,South,Kerala,Kochi,Furniture,Bookcases,25572,3,0.2,-1385
+ORD-21129,2025-02-02,2025-02-03,Second Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Technology,Phones,188343,5,0.1,27534
+ORD-20028,2025-04-11,2025-04-13,First Class,CUST-1043,Diya Sharma,Corporate,India,West,Maharashtra,Mumbai,Furniture,Tables,105119,4,0.05,-1113
+ORD-20329,2025-12-30,2026-01-02,Standard Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Office Supplies,Binders,547,1,0.05,127
+ORD-20074,23/01/2025,2025-01-27,Second Class,CUST-1079,Aditya Joshi,Corporate,India,West,Maharashtra,Mumbai,Furniture,Tables,45126,2,0.2,-3999
+ORD-20099,2024-02-01,2024-02-06,Same Day,CUST-1109,Tara Das,Consumer,India,South,Karnataka,Mysuru,Furniture,Tables,47776,2,0,-1402
+ORD-20198,2024-09-30,2024-10-05,First Class,CUST-1083,Aarav Mehta,Home Office,India,West,Gujarat,Ahmedabad,Office Supplies,Binders,12048,6,0,2693
+ORD-20797,2025-12-27,2026-01-01,First Class,CUST-1098,Rohan Joshi,Consumer,India,West,Maharashtra,Nagpur,Furniture,Bookcases,50694,6,0.3,-8136
+ORD-20018,2025-01-15,2025-01-19,Second Class,CUST-1087,Priya Verma,Home Office,India,South,Karnataka,Mysuru,Office Supplies,Paper,3466,3,0.05,953
+ORD-20188,2025-11-03,2025-11-07,Second Class,CUST-1101,Meera Khan,Consumer,India,North,Uttar Pradesh,Noida,Furniture,Tables,13360,2,0,-521
+ORD-20525,2024-03-06,2024-03-11,Standard Class,CUST-1146,Neha Joshi,Corporate,India,North,Punjab,Ludhiana,Office Supplies,Storage,1596,1,0,247
+ORD-20951,2025-05-22,2025-05-29,Same Day,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Office Supplies,Storage,18852,6,0,2425
+ORD-21057,2024-02-02,2024-02-07,Standard Class,CUST-1034,Kavya Nair,Consumer,India,West,Maharashtra,Nagpur,Technology,Accessories,18365,6,0.05,4522
+ORD-20234,2025-07-26,2025-07-30,Same Day,CUST-1028,Diya Joshi,Consumer,India,South,Kerala,Kochi,Furniture,Chairs,85914,6,0.1,5405
+ORD-20663,2024-01-06,2024-01-10,Second Class,CUST-1060,Vikram Iyer,Home Office,India,West,Maharashtra,Pune,Furniture,Tables,18715,2,0.3,-3332
+ORD-20944,2024-06-15,2024-06-22,Second Class,CUST-1072,Zoya Reddy,Consumer,India,West,Gujarat,Surat,Furniture,Tables,41800,4,0.05,-3450
+ORD-20279,2025-04-10,2025-04-17,Second Class,CUST-1175,Ananya Khan,Corporate,India,North,Delhi,New Delhi,Office Supplies,Storage,19000,5,0,1772
+ORD-21061,2024-12-26,2024-12-30,First Class,CUST-1158,Priya Mehta,Consumer,India,South,Karnataka,Bengaluru,Office Supplies,Paper,2111,3,0.1,479
+ORD-20553,2025-02-11,2025-02-16,Second Class,CUST-1051,Priya Joshi,Consumer,India,South,Karnataka,Bengaluru,Furniture,Bookcases,18998,1,0,539
+ORD-20036,2024-11-24,2024-11-27,Second Class,CUST-1139,Rohan Singh,Corporate,India,South,Kerala,Kochi,Furniture,Tables,31676,4,0.1,-1814
+ORD-21157,2025-01-24,2025-01-26,First Class,CUST-1127,Kabir Patil,Consumer,India,East,Odisha,Bhubaneswar,Office Supplies,Paper,3560,5,0,1186
+ORD-20429,2024-08-15,2024-08-16,Standard Class,CUST-1047,Meera Nair,Consumer,India,North,Uttar Pradesh,Noida,Office Supplies,Binders,6890,4,0.1,934
+ORD-21088,2025-07-10,2025-07-14,Standard Class,CUST-1020,Diya Patil,Corporate,India,East,Odisha,Bhubaneswar,Technology,Phones,172944,6,0.05,25995
+ORD-21115,2025-01-25,2025-01-29,Second Class,CUST-1064,Kabir Patil,Consumer,India,West,Maharashtra,Mumbai,Technology,Laptops,291245,5,0,43697
+ORD-21069,2024-09-17,2024-09-22,Second Class,CUST-1009,Kabir Patil,Home Office,India,North,Delhi,New Delhi,Furniture,Bookcases,48176,4,0.05,589
+ORD-20614,2025-11-13,2025-11-17,First Class,CUST-1129,Arjun Sharma,Corporate,India,West,Maharashtra,Mumbai,Office Supplies,Binders,2116,2,0,439
+ORD-20462,2024-03-23,2024-03-26,Standard Class,CUST-1143,Diya Khan,Home Office,India,West,Maharashtra,Nagpur,Office Supplies,Paper,1033,1,0.1,277
+ORD-21006,2025-07-30,2025-07-31,Same Day,CUST-1093,Zoya Patil,Consumer,India,West,Maharashtra,Nagpur,Furniture,Tables,14867,1,0.05,-590
+ORD-20362,2024-10-17,2024-10-23,Second Class,CUST-1111,Zoya Mehta,Home Office,India,West,Gujarat,Surat,Furniture,Tables,56288,2,0,-1528
+ORD-20595,2025-09-19,2025-09-22,Second Class,CUST-1038,Kabir Patil,Home Office,India,East,Odisha,Bhubaneswar,Technology,Phones,182870,5,0,26914
+ORD-20170,2025-08-08,2025-08-15,Second Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Furniture,Bookcases,40783,3,0.2,-2707
+ORD-20203,2025-10-06,2025-10-11,First Class,CUST-1106,Ananya Mehta,Corporate,India,North,Punjab,Amritsar,Furniture,Chairs,16200,4,0,2130
+ORD-20145,2025-11-29,2025-12-01,First Class,CUST-1053,Kavya Sharma,Consumer,India,South,Kerala,Kochi,Technology,Accessories,26650,6,0.2,3361
+ORD-20521,2025-12-22,2025-12-28,Standard Class,CUST-1055,Zoya Nair,Corporate,India,West,Gujarat,Surat,Office Supplies,Paper,,6,0,1437
+ORD-20864,2025-06-08,2025-06-11,Second Class,CUST-1156,Meera Khan,Consumer,India,South,Tamil Nadu,Coimbatore,Furniture,Chairs,14362,2,0,1551
+ORD-20172,2025-05-08,2025-05-10,Standard Class,CUST-1128,Uma Patil,Consumer,India,West,Maharashtra,Nagpur,Office Supplies,Binders,2528,2,0.2,233
+ORD-20307,2025-10-25,2025-10-26,First Class,CUST-1099,Uma Singh,Consumer,India,South,Tamil Nadu,Coimbatore,Office Supplies,Binders,8371,6,0.3,370
+ORD-20489,2025-10-29,2025-11-01,First Class,CUST-1146,Neha Joshi,Corporate,India,North,Punjab,Ludhiana,Office Supplies,Paper,1796,2,0,577
+ORD-20047,2024-11-20,2024-11-21,Same Day,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Furniture,Chairs,24120,2,0.1,1375
+ORD-20106,2025-05-26,2025-05-30,Same Day,CUST-1118,Uma Mehta,Consumer,India,East,Odisha,Bhubaneswar,Technology,Accessories,8970,3,0,2370
+ORD-20497,2024-12-14,2024-12-17,First Class,CUST-1020,Diya Patil,Corporate,India,East,Odisha,Bhubaneswar,Office Supplies,Binders,2213,1,0,450
+ORD-20108,2025-05-24,2025-05-28,Same Day,CUST-1005,Neha Khan,Consumer,India,East,West Bengal,Kolkata,Furniture,Bookcases,,5,0.2,-4124
+ORD-20054,2024-03-31,2024-04-05,Second Class,CUST-1002,Aditya Khan,Consumer,India,West,Maharashtra,Mumbai,Office Supplies,Paper,136,1,0,38
+ORD-21013,2024-02-01,2024-02-08,Standard Class,CUST-1062,Rahul Sharma,Consumer,India,West,Gujarat,Ahmedabad,Technology,Accessories,26773,6,0.1,5463
+ORD-21098,2025-02-19,2025-02-22,Same Day,CUST-1172,Diya Sharma,Corporate,India,West,Gujarat,Surat,Technology,Accessories,4514,2,0.1,1037
+ORD-20912,2024-10-30,2024-11-03,Same Day,CUST-1088,Zoya Joshi,Home Office,India,West,Maharashtra,Mumbai,Office Supplies,Binders,2356,4,0.05,389
+ORD-21019,2024-08-02,2024-08-08,Second Class,CUST-1103,Nikhil Joshi,Consumer,India,North,Punjab,Ludhiana,Technology,Accessories,12423,3,0,2490
+ORD-20207,2024-05-05,2024-05-11,First Class,CUST-1060,Vikram Iyer,Home Office,India,West,Maharashtra,Pune,Furniture,Tables,56208,6,0,-1732
+ORD-20411,2024-12-02,2024-12-04,Same Day,CUST-1021,Vikram Gupta,Consumer,India,West,Maharashtra,Mumbai,Furniture,Bookcases,19724,1,0,-415
+ORD-20868,2025-12-05,2025-12-08,Standard Class,CUST-1132,Kabir Gupta,Corporate,India,North,Punjab,Amritsar,Office Supplies,Paper,588,2,0,172
+ORD-20722,2025-10-29,2025-10-31,Second Class,CUST-1012,Kavya Gupta,Home Office,India,North,Uttar Pradesh,Lucknow,Technology,Laptops,90645,2,0.05,10805
+ORD-20193,2024-06-21,2024-06-27,Same Day,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Furniture,Chairs,34252,4,0,5185
+ORD-21000,2024-04-01,2024-04-05,Second Class,CUST-1069,Aditya Das,Corporate,India,South,Karnataka,Bengaluru,Technology,Accessories,7610,6,0.05,1447
+ORD-20467,2024-08-13,2024-08-19,First Class,CUST-1077,Diya Khan,Corporate,India,East,Odisha,Bhubaneswar,Office Supplies,Binders,8064,6,0.4,-1
+ORD-20008,2024-08-27,2024-08-28,Second Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Office Supplies,Storage,8897,3,0.2,265
+ORD-21020,2025-03-18,2025-03-19,Same Day,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Office Supplies,Paper,1987,3,0.3,373
+ORD-20943,2024-02-29,2024-03-05,Standard Class,CUST-1134,Kabir Sharma,Home Office,India,West,Maharashtra,Nagpur,Furniture,Tables,41966,2,0,-1273
+ORD-20857,2025-06-10,2025-06-13,Standard Class,CUST-1096,Aditya Gupta,Consumer,India,South,Karnataka,Bengaluru,Office Supplies,Paper,3637,6,0.05,999
+ORD-20557,2025-06-04,2025-06-07,Standard Class,CUST-1114,Vivaan Nair,Corporate,India,South,Tamil Nadu,Coimbatore,Furniture,Chairs,30930,3,0,4327
+ORD-20630,2025-12-03,2025-12-04,Second Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Furniture,Tables,80530,4,0.05,-4991
+ORD-20466,2024-10-20,2024-10-25,Second Class,CUST-1098,Rohan Joshi,Consumer,India,West,Maharashtra,Nagpur,Technology,Phones,35934,1,0.3,509
+ORD-20261,2024-12-21,2024-12-27,Second Class,CUST-1026,Nikhil Sharma,Home Office,India,North,Delhi,New Delhi,Office Supplies,Binders,764,2,0.05,128
+ORD-20026,2025-10-30,2025-11-05,Standard Class,CUST-1148,Ananya Nair,Consumer,India,West,Gujarat,Surat,Office Supplies,Storage,11386,6,0.2,391
+ORD-21101,2025-06-16,2025-06-22,Second Class,CUST-1125,Aarav Iyer,Consumer,India,South,Tamil Nadu,Coimbatore,Furniture,Bookcases,34070,6,0.3,-5131
+ORD-20802,2025-02-20,2025-02-22,Second Class,CUST-1063,Sanjay Mehta,Consumer,India,North,Uttar Pradesh,Lucknow,Office Supplies,Binders,4629,3,0,1089
+ORD-21010,2024-11-06,2024-11-08,Second Class,CUST-1011,Priya Iyer,Home Office,India,West,Gujarat,Ahmedabad,Technology,Phones,190918,4,0.2,15797
+ORD-20837,2025-05-01,2025-05-08,Second Class,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Furniture,Tables,104064,6,0.2,-13863
+ORD-20530,2025-07-07,2025-07-09,Second Class,CUST-1021,Vikram Gupta,Consumer,India,West,Maharashtra,Mumbai,Furniture,Bookcases,10585,1,0,428
+ORD-20524,2024-10-04,2024-10-05,Same Day,CUST-1166,Priya Patil,Consumer,India,West,Gujarat,Ahmedabad,Technology,Accessories,1285,1,0.3,150
+ORD-20628,2025-02-15,2025-02-20,Standard Class,CUST-1088,Zoya Joshi,Home Office,India,West,Maharashtra,Mumbai,Furniture,Chairs,32094,2,0,4360
+ORD-20002,2024-03-04,2024-03-11,Standard Class,CUST-1043,Diya Sharma,Corporate,India,West,Maharashtra,Mumbai,Technology,Phones,73736,4,0,9193
+ORD-21074,2025-05-28,2025-05-30,Same Day,CUST-1108,Aditya Khan,Consumer,India,South,Tamil Nadu,Coimbatore,Technology,Phones,112135,3,0.2,8610
+ORD-20669,2024-08-17,2024-08-23,Second Class,CUST-1101,Meera Khan,Consumer,India,North,Uttar Pradesh,Noida,Office Supplies,Paper,3656,4,0,1028
+ORD-20739,2025-09-13,2025-09-17,Standard Class,CUST-1057,Uma Mehta,Home Office,India,West,Maharashtra,Pune,Office Supplies,Storage,6936,4,0,590
+ORD-20847,2024-02-02,2024-02-09,Same Day,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Furniture,Chairs,11253,1,0.1,936
+ORD-21028,2024-05-25,2024-05-27,First Class,CUST-1124,Meera Reddy,Corporate,India,South,Karnataka,Bengaluru,Furniture,Chairs,27972,5,0.2,482
+ORD-21004,2025-02-18,2025-02-21,Second Class,CUST-1046,Aarav Das,Corporate,India,West,Maharashtra,Mumbai,Technology,Accessories,11170,5,0,3062
+ORD-20984,2025-05-07,2025-05-09,Standard Class,CUST-1019,Kavya Das,Consumer,India,West,Maharashtra,Pune,Furniture,Tables,16382,1,0.3,-2949
+ORD-20260,2025-11-23,2025-11-26,First Class,CUST-1087,Priya Verma,Home Office,India,South,Karnataka,Mysuru,Furniture,Bookcases,37505,4,0.4,-7545
+ORD-20928,2024-11-09,2024-11-12,Same Day,CUST-1054,Nikhil Nair,Corporate,India,East,Odisha,Bhubaneswar,Furniture,Chairs,7637,1,0.1,463
+ORD-20674,2024-06-13,2024-06-19,Standard Class,CUST-1136,Meera Reddy,Consumer,India,South,Tamil Nadu,Chennai,Furniture,Chairs,3781,1,0,476
+ORD-20615,2025-03-04,2025-03-07,Second Class,CUST-1052,Kabir Reddy,Consumer,India,North,Delhi,New Delhi,Technology,Accessories,17717,6,0.2,2618
+ORD-20699,2024-06-11,2024-06-13,First Class,CUST-1121,Tara Khan,Corporate,India,West,Maharashtra,Nagpur,Furniture,Chairs,32368,2,0,3532
+ORD-21162,2025-12-24,2025-12-29,Same Day,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Furniture,Chairs,27040,2,0.1,2878
+ORD-20895,2024-02-18,2024-02-20,Second Class,CUST-1012,Kavya Gupta,Home Office,India,North,Uttar Pradesh,Lucknow,Furniture,Bookcases,17434,4,0.05,-451
+ORD-20684,2025-11-26,2025-11-27,Standard Class,CUST-1040,Aditya Joshi,Home Office,India,North,Uttar Pradesh,Noida,Furniture,Tables,50442,2,0,-478
+ORD-20920,2025-03-25,2025-03-26,Standard Class,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Technology,Accessories,4220,4,0,889
+ORD-21131,2024-11-19,2024-11-26,Same Day,CUST-1156,Meera Khan,Consumer,India,South,Tamil Nadu,Coimbatore,Furniture,Tables,107584,4,0,-881
+ORD-20315,2025-04-15,2025-04-17,Second Class,CUST-1088,Zoya Joshi,Home Office,India,West,Maharashtra,Mumbai,Technology,Phones,62872,4,0,9984
+ORD-20393,2025-02-04,2025-02-10,Second Class,CUST-1070,Meera Gupta,Home Office,India,North,Punjab,Amritsar,Furniture,Tables,27204,4,0,533
+ORD-20348,2025-10-17,2025-10-20,First Class,CUST-1037,Uma Verma,Corporate,India,North,Delhi,New Delhi,Furniture,Chairs,63990,4,0.1,4141
+ORD-20980,2024-07-01,2024-07-05,Standard Class,CUST-1098,Rohan Joshi,Consumer,India,West,Maharashtra,Nagpur,Furniture,Tables,40624,4,0,-1605
+ORD-20163,2025-05-14,2025-05-21,Same Day,CUST-1146,Neha Joshi,Corporate,India,North,Punjab,Ludhiana,Office Supplies,Binders,7260,3,0,1848
+ORD-20566,2024-07-11,2024-07-15,Second Class,CUST-1055,Zoya Nair,Corporate,India,West,Gujarat,Surat,Office Supplies,Paper,805,1,0,253
+ORD-20621,2024-12-20,2024-12-21,Second Class,CUST-1150,Rohan Mehta,Consumer,India,North,Punjab,Amritsar,Furniture,Chairs,27048,3,0,2812
+ORD-20298,2025-10-26,2025-11-02,Standard Class,CUST-1177,Tara Sharma,Corporate,India,North,Punjab,Amritsar,Office Supplies,Storage,5534,6,0.2,293
+ORD-20573,2024-11-16,2024-11-20,Same Day,CUST-1003,Arjun Patil,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Chairs,3389,1,0.05,279
+ORD-20672,2024-04-26,2024-04-30,Second Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Furniture,Bookcases,22644,5,0.4,-3598
+ORD-21039,2024-12-21,2024-12-25,First Class,CUST-1104,Vikram Singh,Consumer,India,East,Odisha,Bhubaneswar,Furniture,Chairs,13868,1,0,1543
+ORD-20555,2025-11-25,2025-12-01,Standard Class,CUST-1047,Meera Nair,Consumer,India,North,Uttar Pradesh,Noida,Furniture,Tables,137860,5,0,2201
+ORD-20859,2024-11-25,2024-11-28,Same Day,CUST-1177,Tara Sharma,Corporate,India,North,Punjab,Amritsar,Technology,Accessories,6660,5,0,1768
+ORD-20278,2025-06-28,2025-07-02,Same Day,CUST-1037,Uma Verma,Corporate,India,North,Delhi,New Delhi,Technology,Laptops,198954,3,0,25078
+ORD-20095,2024-04-12,2024-04-15,Standard Class,CUST-1111,Zoya Mehta,Home Office,India,West,Gujarat,Surat,Technology,Accessories,12190,5,0,3365
+ORD-20773,2024-08-18,2024-08-25,Second Class,CUST-1129,Arjun Sharma,Corporate,India,West,Maharashtra,Mumbai,Office Supplies,Binders,7692,6,0,1399
+ORD-20597,19/05/2024,2024-05-22,Standard Class,CUST-1072,Zoya Reddy,Consumer,India,West,Gujarat,Surat,Office Supplies,Binders,11788,6,0.05,1983
+ORD-20636,2024-12-30,2025-01-03,Second Class,CUST-1005,Neha Khan,Consumer,India,East,West Bengal,Kolkata,Furniture,Bookcases,11238,1,0.3,-1463
+ORD-20304,2024-06-29,2024-07-02,Same Day,CUST-1118,Uma Mehta,Consumer,India,East,Odisha,Bhubaneswar,Technology,Laptops,361174,5,0.1,38229
+ORD-21104,2024-08-22,2024-08-24,First Class,CUST-1082,Kabir Sharma,Consumer,India,North,Punjab,Amritsar,Office Supplies,Storage,25260,6,0,3875
+ORD-20219,2024-01-07,2024-01-11,First Class,CUST-1060,Vikram Iyer,Home Office,India,West,Maharashtra,Pune,Technology,Accessories,13245,5,0,2741
+ORD-20136,2025-11-20,2025-11-26,First Class,CUST-1121,Tara Khan,Corporate,India,West,Maharashtra,Nagpur,Technology,Laptops,90070,2,0.05,5269
+ORD-20482,2025-11-07,2025-11-12,Standard Class,CUST-1158,Priya Mehta,Consumer,India,South,Karnataka,Bengaluru,Furniture,Chairs,23592,2,0.05,3473
+ORD-20709,2025-02-01,2025-02-06,Same Day,CUST-1102,Arjun Patil,Consumer,India,East,West Bengal,Kolkata,Technology,Laptops,72501,1,0.05,9137
+ORD-20809,2024-07-21,2024-07-25,Standard Class,CUST-1111,Zoya Mehta,Home Office,India,West,Gujarat,Surat,Office Supplies,Storage,1130,3,0.3,-75
+ORD-21117,2025-11-01,2025-11-08,Second Class,CUST-1066,Diya Nair,Home Office,India,South,Tamil Nadu,Coimbatore,Technology,Phones,104595,5,0,13453
+ORD-20502,2024-12-11,2024-12-17,Standard Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Technology,Laptops,161388,4,0,16018
+ORD-20166,2024-03-18,2024-03-19,Second Class,CUST-1080,Nikhil Reddy,Home Office,India,South,Kerala,Kochi,Office Supplies,Storage,7860,5,0,999
+ORD-20273,2024-03-21,2024-03-24,Second Class,CUST-1057,Uma Mehta,Home Office,India,West,Maharashtra,Pune,Furniture,Bookcases,34177,6,0.05,413
+ORD-20039,2025-07-01,2025-07-06,First Class,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Technology,Laptops,465491,6,0.1,17331
+ORD-21183,2025-05-11,2025-05-18,First Class,CUST-1031,Vikram Verma,Consumer,India,West,Gujarat,Surat,Office Supplies,Binders,2490,2,0,460
+ORD-20516,2025-08-22,2025-08-26,Standard Class,CUST-1127,Kabir Patil,Consumer,India,East,Odisha,Bhubaneswar,Furniture,Chairs,27849,3,0,4184
+ORD-20244,2025-10-13,2025-10-14,First Class,CUST-1009,Kabir Patil,Home Office,India,North,Delhi,New Delhi,Office Supplies,Binders,9882,6,0,2401
+ORD-21046,2025-07-23,2025-07-29,First Class,CUST-1084,Kabir Nair,Consumer,India,North,Uttar Pradesh,Lucknow,Office Supplies,Paper,2105,4,0.05,592
+ORD-20808,2025-04-28,2025-04-30,First Class,CUST-1051,Priya Joshi,Consumer,India,South,Karnataka,Bengaluru,Technology,Accessories,2632,2,0.4,147
+ORD-21193,2024-12-26,2024-12-28,Second Class,CUST-1069,Aditya Das,Corporate,India,South,Karnataka,Bengaluru,Furniture,Bookcases,56886,3,0,-1017
+ORD-20992,07/10/2025,2025-10-10,Second Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Furniture,Bookcases,,4,0,343
+ORD-20527,2025-10-10,2025-10-13,Same Day,CUST-1021,Vikram Gupta,Consumer,India,West,Maharashtra,Mumbai,Technology,Laptops,78262,3,0.4,-3625
+ORD-20697,2025-03-14,2025-03-20,Same Day,CUST-1010,Neha Gupta,Corporate,India,North,Punjab,Amritsar,Office Supplies,Storage,31698,6,0,3000
+ORD-20231,2024-04-05,2024-04-12,Standard Class,CUST-1052,Kabir Reddy,Consumer,India,North,Delhi,New Delhi,Furniture,Chairs,26865,3,0.3,-88
+ORD-21033,2025-10-26,2025-10-30,Second Class,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Furniture,Bookcases,99084,6,0,3250
+ORD-20196,2024-05-31,2024-06-07,Same Day,CUST-1096,Aditya Gupta,Consumer,India,South,Karnataka,Bengaluru,Technology,Phones,72974,5,0.05,10026
+ORD-20549,2024-08-13,2024-08-18,First Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Office Supplies,Storage,27518,6,0.1,2500
+ORD-21153,2025-11-28,2025-12-02,Standard Class,CUST-1024,Sanjay Khan,Corporate,India,South,Tamil Nadu,Coimbatore,Technology,Laptops,202079,6,0.1,6286
+ORD-20276,2025-08-14,2025-08-19,First Class,CUST-1099,Uma Singh,Consumer,India,South,Tamil Nadu,Coimbatore,Technology,Laptops,46340,1,0,3812
+ORD-20438,2025-06-13,2025-06-18,First Class,CUST-1049,Zoya Nair,Consumer,India,East,West Bengal,Kolkata,Office Supplies,Storage,19673,6,0.3,-523
+ORD-20481,2025-11-24,2025-12-01,Same Day,CUST-1037,Uma Verma,Corporate,India,North,Delhi,New Delhi,Furniture,Chairs,43192,5,0.2,949
+ORD-20487,2025-10-13,2025-10-16,Same Day,CUST-1128,Uma Patil,Consumer,India,West,Maharashtra,Nagpur,Office Supplies,Binders,1770,4,0.3,127
+ORD-20051,2024-11-05,2024-11-10,Standard Class,CUST-1072,Zoya Reddy,Consumer,India,West,Gujarat,Surat,Technology,Laptops,63224,1,0,7922
+ORD-20893,2024-02-25,2024-02-27,Same Day,CUST-1038,Kabir Patil,Home Office,India,East,Odisha,Bhubaneswar,Technology,Accessories,13005,5,0,3087
+ORD-21042,2025-06-26,2025-07-02,Second Class,CUST-1163,Kavya Joshi,Consumer,India,North,Uttar Pradesh,Lucknow,Technology,Accessories,14387,4,0.05,3402
+ORD-20665,2025-08-01,2025-08-04,Same Day,CUST-1125,Aarav Iyer,Consumer,India,South,Tamil Nadu,Coimbatore,Office Supplies,Paper,5712,6,0,1779
+ORD-21002,2025-04-08,2025-04-12,First Class,CUST-1021,Vikram Gupta,Consumer,India,West,Maharashtra,Mumbai,Furniture,Bookcases,42428,4,0,966
+ORD-21080,2024-10-05,2024-10-09,Same Day,CUST-1024,Sanjay Khan,Corporate,India,South,Tamil Nadu,Coimbatore,Office Supplies,Paper,3644,4,0,1169
+ORD-20862,2025-01-09,2025-01-13,Second Class,CUST-1065,Diya Khan,Consumer,India,West,Maharashtra,Pune,Office Supplies,Paper,920,1,0,309
+ORD-20685,2024-12-11,2024-12-13,Standard Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Office Supplies,Binders,2176,3,0.1,349
+ORD-20022,2024-08-29,2024-08-31,Standard Class,CUST-1107,Rohan Verma,Consumer,India,South,Tamil Nadu,Chennai,Furniture,Chairs,29878,2,0,5366
+ORD-21058,2025-05-20,2025-05-22,Same Day,CUST-1006,Ananya Gupta,Consumer,India,West,Gujarat,Ahmedabad,Technology,Laptops,78221,2,0.1,5993
+ORD-20053,2024-04-14,2024-04-18,Standard Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Furniture,Bookcases,25944,4,0,523
+ORD-20747,2024-06-08,2024-06-10,Same Day,CUST-1001,Kavya Patil,Consumer,India,West,Maharashtra,Mumbai,Office Supplies,Binders,9670,5,0.1,1417
+ORD-20374,2024-08-06,2024-08-11,First Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Technology,Accessories,4269,6,0.05,892
+ORD-20540,2025-12-03,2025-12-04,First Class,CUST-1074,Zoya Nair,Home Office,India,West,Maharashtra,Nagpur,Furniture,Tables,106881,6,0.05,-8166
+ORD-20440,2025-10-31,2025-11-06,First Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Technology,Laptops,75986,2,0.4,-5139
+ORD-20822,2025-04-27,2025-04-28,First Class,CUST-1080,Nikhil Reddy,Home Office,India,South,Kerala,Kochi,Office Supplies,Storage,3308,2,0.05,291
+ORD-20589,2025-04-16,2025-04-22,First Class,CUST-1024,Sanjay Khan,Corporate,India,South,Tamil Nadu,Coimbatore,Furniture,Bookcases,34505,5,0,743
+ORD-21196,2025-08-30,2025-09-06,Same Day,CUST-1093,Zoya Patil,Consumer,India,West,Maharashtra,Nagpur,Technology,Laptops,273910,5,0,36103
+ORD-20855,2024-09-02,2024-09-05,First Class,CUST-1111,Zoya Mehta,Home Office,India,West,Gujarat,Surat,Office Supplies,Paper,5227,6,0.2,933
+ORD-21167,2024-08-25,2024-09-01,Second Class,CUST-1084,Kabir Nair,Consumer,India,North,Uttar Pradesh,Lucknow,Furniture,Chairs,29640,4,0.05,3385
+ORD-20070,2025-10-17,2025-10-22,Second Class,CUST-1093,Zoya Patil,Consumer,India,West,Maharashtra,Nagpur,Technology,Accessories,989,1,0.2,119
+ORD-20314,2024-01-08,2024-01-09,Same Day,CUST-1116,Kabir Das,Corporate,India,East,Odisha,Bhubaneswar,Furniture,Tables,108612,6,0,-4476
+ORD-20208,2025-02-09,2025-02-15,Second Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Technology,Laptops,232006,4,0.1,18739
+ORD-20396,2024-05-25,2024-06-01,Standard Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Office Supplies,Storage,34758,6,0,2793
+ORD-20942,2025-07-03,2025-07-05,Second Class,CUST-1037,Uma Verma,Corporate,India,North,Delhi,New Delhi,Technology,Phones,199208,4,0,36266
+ORD-20994,2025-12-18,2025-12-21,Second Class,CUST-1168,Rahul Sharma,Consumer,India,North,Delhi,New Delhi,Furniture,Bookcases,57004,5,0.3,-6924
+ORD-20694,2024-11-24,2024-11-26,Same Day,CUST-1166,Priya Patil,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Chairs,26662,2,0.2,1150
+ORD-20476,2025-08-31,2025-09-04,Standard Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Furniture,Bookcases,48405,5,0,-13
+ORD-21027,2025-11-01,2025-11-03,Second Class,CUST-1005,Neha Khan,Consumer,India,East,West Bengal,Kolkata,Technology,Laptops,190275,3,0,24051
+ORD-20498,2025-04-21,2025-04-27,Second Class,CUST-1043,Diya Sharma,Corporate,India,West,Maharashtra,Mumbai,Office Supplies,Binders,2808,5,0.2,449
+ORD-21059,2024-12-06,2024-12-07,Second Class,CUST-1012,Kavya Gupta,Home Office,India,North,Uttar Pradesh,Lucknow,Office Supplies,Paper,1383,1,0,379
+ORD-20398,2024-10-02,2024-10-03,First Class,CUST-1059,Meera Iyer, Consumer ,India,West,Gujarat,Ahmedabad,Furniture,Chairs,25459,2,0.2,1252
+ORD-20871,2024-04-06,2024-04-10,Same Day,CUST-1024,Sanjay Khan,Corporate,India,South,Tamil Nadu,Coimbatore,Office Supplies,Storage,33474,6,0,3425
+ORD-20879,2025-08-26,2025-08-31,Same Day,CUST-1140,Uma Reddy,Home Office,India,West,Maharashtra,Mumbai,Furniture,Chairs,10650,5,0.3,260
+ORD-21001,2025-10-29,2025-11-01,Second Class,CUST-1113,Uma Gupta,Corporate,India,South,Karnataka,Mysuru,Technology,Laptops,102195,2,0.05,11266
+ORD-21163,2024-02-22,2024-02-28,Second Class,CUST-1150,Rohan Mehta,Consumer,India,North,Punjab,Amritsar,Technology,Accessories,7809,4,0.3,572
+ORD-20483,2024-01-10,2024-01-14,Second Class,CUST-1017,Diya Verma,Corporate,India,North,Delhi,New Delhi,Furniture,Tables,63675,6,0.05,-1118
+ORD-21093,2025-08-29,2025-08-31,Same Day,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Office Supplies,Binders,893,1,0,171
+ORD-20270,2024-08-29,2024-09-04,Second Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Office Supplies,Storage,10972,4,0,1567
+ORD-21145,2025-10-08,2025-10-12,Second Class,CUST-1024,Sanjay Khan,Corporate,India,South,Tamil Nadu,Coimbatore,Furniture,Chairs,41993,3,0.1,2141
+ORD-20738,2024-04-23,2024-04-28,Same Day,CUST-1158,Priya Mehta,Consumer,India,South,Karnataka,Bengaluru,Furniture,Bookcases,69060,5,0,-1582
+ORD-20996,2025-04-20,2025-04-27,Standard Class,CUST-1135,Aarav Reddy,Home Office,India,South,Tamil Nadu,Chennai,Office Supplies,Binders,2485,5,0.3,135
+ORD-20818,2024-03-12,2024-03-19,Second Class,CUST-1001,Kavya Patil,Consumer,India,West,Maharashtra,Mumbai,Technology,Laptops,333854,5,0.05,24532
+ORD-20822,2025-04-27,2025-04-28,First Class,CUST-1080,Nikhil Reddy,Home Office,India,South,Kerala,Kochi,Office Supplies,Storage,3308,2,0.05,291
+ORD-20724,2024-02-14,2024-02-16,Same Day,CUST-1087,Priya Verma,Home Office,India,South,Karnataka,Mysuru,Office Supplies,Storage,18052,6,0.1,606
+ORD-20612,2024-08-26,2024-09-02,Same Day,CUST-1019,Kavya Das,Consumer,India,West,Maharashtra,Pune,Furniture,Tables,74059,4,0.1,-2762
+ORD-20341,2024-06-26,2024-06-27,Standard Class,CUST-1018,Isha Singh,Consumer,India,North,Punjab,Ludhiana,Technology,Phones,124876,3,0.3,6116
+ORD-20464,2025-09-09,2025-09-15,Standard Class,CUST-1032,Kavya Sharma,Consumer,India,West,Gujarat,Ahmedabad,Office Supplies,Binders,1335,3,0,243
+ORD-21151,2024-06-12,2024-06-16,Second Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Furniture,Tables,88149,4,0.05,-5732
+ORD-20543,2024-11-01,2024-11-02,Second Class,CUST-1153,Rahul Das,Consumer,India,South,Kerala,Kochi,Technology,Laptops,190147,5,0.05,11105
+ORD-20853,2024-11-04,2024-11-08,Same Day,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Office Supplies,Binders,7029,5,0.1,1108
+ORD-20981,2024-02-28,2024-03-04,Standard Class,CUST-1021,Vikram Gupta,Consumer,India,West,Maharashtra,Mumbai,Office Supplies,Storage,18464,4,0,2085
+ORD-21053,2025-12-12,2025-12-18,Same Day,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Furniture,Tables,72306,6,0,-3922
+ORD-20512,2025-11-14,2025-11-15,Second Class,CUST-1034,Kavya Nair,Consumer,India,West,Maharashtra,Nagpur,Technology,Laptops,115567,3,0.4,-9411
+ORD-21085,2025-11-28,2025-12-03,First Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Technology,Phones,112926,3,0,20408
+ORD-20698,2024-04-27,2024-05-01,Standard Class,CUST-1024,Sanjay Khan,Corporate,India,South,Tamil Nadu,Coimbatore,Furniture,Tables,84968,5,0.2,-10247
+ORD-20886,2024-11-17,2024-11-20,First Class,CUST-1042,Uma Khan,Consumer,India,South,Karnataka,Mysuru,Office Supplies,Paper,7070,5,0,2280
+ORD-20782,2024-03-28,2024-04-03,Same Day,CUST-1037,Uma Verma,Corporate,India,North,Delhi,New Delhi,Office Supplies,Paper,5358,6,0,1587
+ORD-20681,2025-04-19,2025-04-26,First Class,CUST-1016,Rahul Iyer,Consumer,India,South,Karnataka,Mysuru,Furniture,Chairs,26856,5,0.1,1455
+ORD-20844,2025-07-26,2025-07-30,Same Day,CUST-1084,Kabir Nair,Consumer,India,North,Uttar Pradesh,Lucknow,Office Supplies,Paper,1880,5,0,620
+ORD-20080,2025-06-03,2025-06-08,First Class,CUST-1175,Ananya Khan,Corporate,India,North,Delhi,New Delhi,Technology,Laptops,164814,2,0.05,20038
+ORD-20334,2025-10-25,2025-10-26,Second Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Office Supplies,Storage,5777,4,0.4,-241
+ORD-20128,2025-02-12,2025-02-18,Second Class,CUST-1019,Kavya Das,Consumer,India,West,Maharashtra,Pune,Furniture,Chairs,33949,4,0.2,2105
+ORD-20860,2025-07-23,2025-07-28,Standard Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Office Supplies,Storage,4481,1,0.2,167
+ORD-20688,2024-03-29,2024-04-05,Second Class,CUST-1001,Kavya Patil,Consumer,India,West,Maharashtra,Mumbai,Furniture,Chairs,42076,5,0.05,6276
+ORD-20954,2025-09-20,2025-09-25,Second Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Furniture,Bookcases,11205,2,0.1,-612
+ORD-20444,2024-12-26,2024-12-28,Standard Class,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Technology,Accessories,13503,6,0.3,715
+ORD-20370,2024-04-04,2024-04-05,Second Class,CUST-1005,Neha Khan,Consumer,India,East,West Bengal,Kolkata,Technology,Laptops,208078,3,0.2,8240
+ORD-20618,2024-12-12,2024-12-19,Standard Class,CUST-1159,Zoya Reddy,Consumer,India,South,Kerala,Kochi,Furniture,Bookcases,54012,6,0,-1006
+ORD-20119,2024-03-10,2024-03-14,Same Day,CUST-1055,Zoya Nair,Corporate,India,West,Gujarat,Surat,Office Supplies,Binders,3802,4,0.1,620
+ORD-20856,2025-04-16,2025-04-23,First Class,CUST-1172,Diya Sharma,Corporate,India,West,Gujarat,Surat,Furniture,Tables,75684,4,0,-1346
+ORD-20460,2024-10-24,2024-10-27,First Class,CUST-1128,Uma Patil,Consumer,India,West,Maharashtra,Nagpur,Technology,Accessories,8882,2,0.2,967
+ORD-20286,2024-12-12,2024-12-13,Second Class,CUST-1032,Kavya Sharma,Consumer,India,West,Gujarat,Ahmedabad,Office Supplies,Storage,21804,4,0.05,2776
+ORD-20922,2025-12-21,2025-12-25,Standard Class,CUST-1052,Kabir Reddy,Consumer,India,North,Delhi,New Delhi,Technology,Laptops,227788,6,0.1,15127
+ORD-20090,2024-05-04,2024-05-06,Same Day,CUST-1104,Vikram Singh,Consumer,India,East,Odisha,Bhubaneswar,Furniture,Chairs,12779,2,0.05,1839
+ORD-20875,2025-01-04,2025-01-10,First Class,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Office Supplies,Storage,6671,4,0.1,275
+ORD-20422,2024-01-06,2024-01-11,Same Day,CUST-1039,Nikhil Gupta,Consumer,India,West,Maharashtra,Pune,Technology,Phones,42201,3,0,7883
+ORD-20966,2024-03-25,2024-03-27,First Class,CUST-1165,Uma Reddy,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Tables,28019,4,0.2,-4106
+ORD-20217,2025-05-23,2025-05-25,First Class,CUST-1101,Meera Khan,Consumer,India,North,Uttar Pradesh,Noida,Technology,Phones,20887,2,0.1,2839
+ORD-20649,2025-08-31,2025-09-04,Second Class,CUST-1003,Arjun Patil,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Bookcases,4783,1,0.1,-38
+ORD-20756,2025-08-17,2025-08-21,Second Class,CUST-1146,Neha Joshi,Corporate,India,North,Punjab,Ludhiana,Technology,Accessories,9489,3,0,2509
+ORD-20146,2024-09-16,2024-09-23,Same Day,CUST-1060,Vikram Iyer,Home Office,India,West,Maharashtra,Pune,Furniture,Chairs,16152,1,0,2427
+ORD-20624,2024-02-28,2024-03-04,First Class,CUST-1018,Isha Singh,Consumer,India,North,Punjab,Ludhiana,Technology,Accessories,15376,4,0,3581
+ORD-20616,2025-02-14,2025-02-21,Standard Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Furniture,Tables,46407,4,0.3,-9055
+ORD-21176,2024-06-10,2024-06-16,Standard Class,CUST-1175,Ananya Khan,Corporate,India,North,Delhi,New Delhi,Furniture,Chairs,4261,1,0,475
+ORD-20326,2024-01-24,2024-01-31,First Class,CUST-1066,Diya Nair,Home Office,India,South,Tamil Nadu,Coimbatore,Office Supplies,Storage,1002,2,0,93
+ORD-20906,2024-12-20,2024-12-25,Same Day,CUST-1047,Meera Nair,Consumer,India,North,Uttar Pradesh,Noida,Office Supplies,Binders,6236,4,0,1240
+ORD-20787,2024-12-25,2024-12-31,Standard Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Technology,Accessories,18125,5,0,4244
+ORD-20387,2025-05-03,2025-05-10,First Class,CUST-1098,Rohan Joshi,Consumer,India,West,Maharashtra,Nagpur,Furniture,Bookcases,41940,3,0,638
+ORD-21018,2025-08-05,2025-08-08,Second Class,CUST-1018,Isha Singh,Consumer,India,North,Punjab,Ludhiana,Technology,Laptops,531156,6,0,64390
+ORD-20407,2024-12-10,2024-12-11,Second Class,CUST-1117,Isha Patil,Consumer,India,South,Karnataka,Bengaluru,Office Supplies,Binders,2025,2,0.05,354
+ORD-20413,2025-12-02,2025-12-09,Second Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Furniture,Bookcases,40284,4,0.3,-6614
+ORD-20111,2025-06-08,2025-06-13,Same Day,CUST-1028,Diya Joshi,Consumer,India,South,Kerala,Kochi,Furniture,Tables,120145,6,0.3,-21930
+ORD-21005,2025-01-09,2025-01-15,Same Day,CUST-1106,Ananya Mehta,Corporate,India,North,Punjab,Amritsar,Furniture,Tables,90650,6,0.1,-5118
+ORD-20442,2024-12-11,2024-12-12,First Class,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Technology,Laptops,399874,6,0.2,-2047
+ORD-20125,2024-09-09,2024-09-15,Standard Class,CUST-1104,Vikram Singh,Consumer,India,East,Odisha,Bhubaneswar,Furniture,Bookcases,91465,5,0,2749
+ORD-20761,2025-03-31,2025-04-07,Standard Class,CUST-1061,Zoya Khan,Home Office,India,South,Karnataka,Mysuru,Technology,Accessories,11999,3,0.3,708
+ORD-20958,2025-07-17,2025-07-20,Standard Class,CUST-1020,Diya Patil,Corporate,India,East,Odisha,Bhubaneswar,Office Supplies,Binders,2022,6,0,418
+ORD-21035,2025-12-13,2025-12-15,Standard Class,CUST-1070,Meera Gupta,Home Office,India,North,Punjab,Amritsar,Furniture,Tables,13121,1,0,-336
+ORD-21023,2024-11-21,2024-11-23,Standard Class,CUST-1107,Rohan Verma,Consumer,India,South,Tamil Nadu,Chennai,Technology,Accessories,8359,6,0.1,1370
+ORD-20827,2025-10-04,2025-10-07,Standard Class,CUST-1038,Kabir Patil,Home Office,India,East,Odisha,Bhubaneswar,Office Supplies,Paper,4110,3,0,1162
+ORD-20052,2025-03-07,2025-03-12,Second Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Office Supplies,Paper,486,4,0.05,141
+ORD-20431,2025-04-29,2025-04-30,Second Class,CUST-1100,Aditya Singh,Corporate,India,East,West Bengal,Siliguri,Furniture,Tables,9655,1,0.05,-311
+ORD-20385,2025-08-27,2025-08-31,Second Class,CUST-1122,Priya Sharma,Consumer,India,North,Punjab,Amritsar,Furniture,Tables,22250,2,0,-357
+ORD-21199,2025-10-23,2025-10-28,First Class,CUST-1017,Diya Verma,Corporate,India,North,Delhi,New Delhi,Technology,Phones,94507,6,0.2,5894
+ORD-20829,2025-03-22,2025-03-28,Standard Class,CUST-1122,Priya Sharma,Consumer,India,North,Punjab,Amritsar,Technology,Phones,46344,2,0,6909
+ORD-20213,2025-12-29,2025-12-30,Same Day,CUST-1068,Meera Sharma,Consumer,India,South,Tamil Nadu,Chennai,Furniture,Bookcases,8457,1,0.1,-95
+ORD-20020,2024-06-22,2024-06-26,Second Class,CUST-1119,Kabir Patil,Home Office,India,North,Delhi,New Delhi,Office Supplies,Binders,5261,6,0.2,474
+ORD-20872,2025-05-04,2025-05-11,Standard Class,CUST-1167,Uma Sharma,Consumer,India,East,West Bengal,Kolkata,Furniture,Bookcases,34184,3,0.3,-4663
+ORD-20220,2025-02-08,2025-02-15,Same Day,CUST-1120,Rahul Das,Consumer,India,North,Punjab,Ludhiana,Furniture,Bookcases,32497,4,0.1,-1808
+ORD-21158,2025-09-03,2025-09-08,Standard Class,CUST-1003,Arjun Patil,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Bookcases,60442,4,0.2,-4993
+ORD-20492,2024-11-04,2024-11-08,Standard Class,CUST-1162,Uma Iyer,Corporate,India,West,Gujarat,Surat,Technology,Laptops,47089,1,0.2,-465
+ORD-20547,2025-07-29,2025-08-04,Standard Class,CUST-1106,Ananya Mehta,Corporate,India,North,Punjab,Amritsar,Office Supplies,Binders,2286,3,0.4,52
+ORD-21144,2024-04-29,2024-05-01,First Class,CUST-1086,Aditya Gupta,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Tables,30208,2,0.2,-4465
+ORD-21029,2024-08-26,2024-09-02,Standard Class,CUST-1073,Rahul Sharma,Consumer,India,North,Delhi,New Delhi,Furniture,Bookcases,21111,3,0,1030
+ORD-20843,2025-02-03,2025-02-06,Second Class,CUST-1117,Isha Patil,Consumer,India,South,Karnataka,Bengaluru,Office Supplies,Binders,3738,2,0,759
+ORD-20383,2024-01-07,2024-01-13,Same Day,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Office Supplies,Storage,26608,6,0.05,2804
+ORD-20469,2025-11-04,2025-11-06,Same Day,CUST-1082,Kabir Sharma,Consumer,India,North,Punjab,Amritsar,Technology,Laptops,85686,2,0.05,7626
+ORD-21051,2024-12-14,2024-12-16,Same Day,CUST-1135,Aarav Reddy,Home Office,India,South,Tamil Nadu,Chennai,Technology,Accessories,15795,3,0,4279
+ORD-20424,2024-03-31,2024-04-07,Same Day,CUST-1016,Rahul Iyer,Consumer,India,South,Karnataka,Mysuru,Technology,Laptops,52458,1,0.05,3197
+ORD-20126,2025-01-29,2025-02-04,Standard Class,CUST-1097,Aarav Singh,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Bookcases,49091,6,0.1,-3868
+ORD-20218,2025-12-08,2025-12-15,Second Class,CUST-1092,Meera Sharma, Consumer ,India,West,Maharashtra,Pune,Technology,Accessories,19165,5,0,5085
+ORD-20583,2024-08-10,2024-08-12,First Class,CUST-1104,Vikram Singh,Consumer,India,East,Odisha,Bhubaneswar,Furniture,Tables,78156,3,0,396
+ORD-20580,2024-09-03,2024-09-04,Second Class,CUST-1159,Zoya Reddy,Consumer,India,South,Kerala,Kochi,Technology,Accessories,18257,6,0.3,1562
+ORD-20144,2025-12-17,2025-12-21,Second Class,CUST-1111,Zoya Mehta,Home Office,India,West,Gujarat,Surat,Office Supplies,Storage,1452,2,0,119
+ORD-20354,2024-02-05,2024-02-09,Standard Class,CUST-1014,Vikram Verma,Corporate,India,North,Delhi,New Delhi,Office Supplies,Storage,4138,1,0.3,-35
+ORD-21118,2024-01-27,2024-02-03,Same Day,CUST-1059,Meera Iyer,Home Office,India,West,Gujarat,Ahmedabad,Technology,Accessories,3728,2,0,776
+ORD-20122,2025-11-11,2025-11-14,Second Class,CUST-1039,Nikhil Gupta,Consumer,India,West,Maharashtra,Pune,Technology,Laptops,87020,2,0,7606
+ORD-20031,2025-02-05,2025-02-06,First Class,CUST-1034,Kavya Nair,Consumer,India,West,Maharashtra,Nagpur,Office Supplies,Paper,1086,1,0.2,205
+ORD-20313,2024-01-31,2024-02-03,Second Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Technology,Laptops,118972,2,0.3,-4672
+ORD-20287,2024-04-16,2024-04-21,Same Day,CUST-1032,Kavya Sharma,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Tables,28587,2,0.3,-4959
+ORD-20972,2024-03-29,2024-04-03,Standard Class,CUST-1008,Uma Gupta,Consumer,India,West,Gujarat,Surat,Office Supplies,Binders,2208,1,0,477
+ORD-20931,2024-07-11,2024-07-15,Standard Class,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Furniture,Bookcases,28414,3,0.05,186
+ORD-20938,2025-06-19,2025-06-21,First Class,CUST-1130,Meera Nair,Corporate,India,West,Maharashtra,Nagpur,Furniture,Tables,22638,2,0.05,-1037
+ORD-20129,2025-11-10,2025-11-12,Same Day,CUST-1166,Priya Patil,Consumer,India,West,Gujarat,Ahmedabad,Technology,Phones,216492,4,0,38090
+ORD-20344,2024-12-15,2024-12-22,Second Class,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Office Supplies,Binders,4890,2,0,1195
+ORD-20779,2025-12-01,2025-12-05,Standard Class,CUST-1131,Aditya Das,Corporate,India,South,Karnataka,Bengaluru,Technology,Accessories,17229,3,0,3945
+ORD-21012,2025-07-28,2025-08-02,Same Day,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Furniture,Bookcases,106294,6,0.1,-400
+ORD-20785,2024-04-01,2024-04-02,First Class,CUST-1165,Uma Reddy,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Bookcases,14241,1,0,-66
+ORD-20045,2024-08-03,2024-08-06,First Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Furniture,Tables,68839,3,0.05,-5561
+ORD-20491,2025-11-10,2025-11-11,Standard Class,CUST-1017,Diya Verma,Corporate,India,North,Delhi,New Delhi,Office Supplies,Binders,4097,3,0.3,356
+ORD-20687,2025-03-07,2025-03-11,Same Day,CUST-1162,Uma Iyer,Corporate,India,West,Gujarat,Surat,Office Supplies,Storage,3795,5,0,445
+ORD-21114,2025-05-04,2025-05-08,Second Class,CUST-1028,Diya Joshi,Consumer,India,South,Kerala,Kochi,Technology,Phones,70585,2,0.1,5906
+ORD-21119,2024-12-07,2024-12-14,Second Class,CUST-1065,Diya Khan,Consumer,India,West,Maharashtra,Pune,Technology,Accessories,,5,0.3,2070
+ORD-20609,2024-11-07,2024-11-09,Same Day,CUST-1175,Ananya Khan,Corporate,India,North,Delhi,New Delhi,Furniture,Chairs,9996,4,0.3,-209
+ORD-20130,2024-07-05,2024-07-06,Same Day,CUST-1068,Meera Sharma,Consumer,India,South,Tamil Nadu,Chennai,Office Supplies,Paper,1151,3,0.3,192
+ORD-20817,2024-05-24,2024-05-26,Same Day,CUST-1081,Meera Singh,Corporate,India,West,Maharashtra,Mumbai,Furniture,Chairs,7440,1,0,1055
+ORD-20789,2025-11-23,2025-11-30,Standard Class,CUST-1007,Aditya Gupta,Corporate,India,West,Maharashtra,Nagpur,Technology,Phones,39364,1,0,6972
+ORD-21184,2025-03-13,2025-03-14,Second Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Furniture,Chairs,7297,3,0.4,-720
+ORD-20239,2024-01-16,2024-01-22,Second Class,CUST-1131,Aditya Das,Corporate,India,South,Karnataka,Bengaluru,Office Supplies,Storage,4913,1,0.05,353
+ORD-21125,05/09/2025,2025-09-12,Same Day,CUST-1067,Aditya Das,Home Office,India,North,Uttar Pradesh,Noida,Technology,Phones,103582,2,0.05,10492
+ORD-20041,2025-05-19,2025-05-21,Same Day,CUST-1038,Kabir Patil,Home Office,India,East,Odisha,Bhubaneswar,Technology,Laptops,168963,4,0.05,18761
+ORD-21165,2024-04-24,2024-04-29,Second Class,CUST-1119,Kabir Patil,Home Office,India,North,Delhi,New Delhi,Office Supplies,Storage,20226,6,0,1675
+ORD-20924,2024-10-17,2024-10-22,Same Day,CUST-1043,Diya Sharma,Corporate,India,West,Maharashtra,Mumbai,Technology,Phones,333048,6,0,64715
+ORD-20546,2024-07-09,2024-07-12,Second Class,CUST-1073,Rahul Sharma,Consumer,India,North,Delhi,New Delhi,Technology,Laptops,103531,2,0.2,5763
+ORD-21109,2025-12-04,2025-12-05,Second Class,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Office Supplies,Storage,4080,2,0.2,-2
+ORD-20404,2024-05-01,2024-05-08,Second Class,CUST-1082,Kabir Sharma,Consumer,India,North,Punjab,Amritsar,Office Supplies,Binders,2174,2,0.2,183
+ORD-20265,2025-02-09,2025-02-16,Standard Class,CUST-1133,Priya Joshi,Consumer,India,North,Punjab,Amritsar,Furniture,Tables,20933,3,0.3,-3961
+ORD-20114,2025-08-03,2025-08-08,Second Class,CUST-1121,Tara Khan,Corporate,India,West,Maharashtra,Nagpur,Technology,Phones,175169,6,0.3,8718
+ORD-20295,2024-04-23,2024-04-24,Second Class,CUST-1145,Rohan Iyer,Consumer,India,West,Maharashtra,Pune,Furniture,Chairs,8336,1,0.05,1077
+ORD-20744,2024-06-09,2024-06-14,Standard Class,CUST-1028,Diya Joshi,Consumer,India,South,Kerala,Kochi,Technology,Phones,165738,3,0,22488
+ORD-20084,2024-01-16,2024-01-18,First Class,CUST-1147,Isha Patil,Corporate,India,South,Tamil Nadu,Coimbatore,Furniture,Chairs,55612,4,0,6746
+ORD-20215,2024-03-07,2024-03-13,Second Class,CUST-1085,Sanjay Gupta,Corporate,India,West,Maharashtra,Mumbai,Furniture,Chairs,61332,4,0,10179
+ORD-20358,2025-04-21,2025-04-25,Standard Class,CUST-1172,Diya Sharma,Corporate,India,West,Gujarat,Surat,Office Supplies,Binders,1088,2,0.2,152
+ORD-20394,2025-10-03,2025-10-04,Same Day,CUST-1027,Rahul Gupta,Consumer,India,North,Uttar Pradesh,Lucknow,Technology,Laptops,71987,1,0.05,7879
+ORD-21197,2025-03-11,2025-03-14,Same Day,CUST-1115,Neha Das,Consumer,India,North,Punjab,Amritsar,Technology,Accessories,9309,4,0.2,1295
+ORD-20107,2024-11-27,2024-12-01,Standard Class,CUST-1103,Nikhil Joshi,Consumer,India,North,Punjab,Ludhiana,Technology,Laptops,225408,5,0.2,-824
+ORD-20834,2025-12-22,2025-12-26,Second Class,CUST-1082,Kabir Sharma,Consumer,India,North,Punjab,Amritsar,Furniture,Bookcases,27468,2,0.3,-3343
+ORD-20097,2024-10-27,2024-11-02,First Class,CUST-1089,Zoya Nair,Consumer,India,South,Kerala,Kochi,Office Supplies,Paper,2990,5,0,953
+ORD-20162,2025-09-09,2025-09-13,Standard Class,CUST-1021,Vikram Gupta,Consumer,India,West,Maharashtra,Mumbai,Office Supplies,Binders,9606,6,0,1878
+ORD-20308,2025-12-07,2025-12-10,First Class,CUST-1055,Zoya Nair,Corporate,India,West,Gujarat,Surat,Furniture,Bookcases,76066,6,0.3,-8019
+ORD-21022,2024-02-25,2024-03-01,Same Day,CUST-1017,Diya Verma,Corporate,India,North,Delhi,New Delhi,Furniture,Bookcases,118596,6,0,4109
+ORD-20027,2025-10-05,2025-10-11,Second Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Furniture,Tables,76444,4,0,-225
+ORD-20005,2025-04-08,2025-04-14,First Class,CUST-1148,Ananya Nair,Consumer,India,West,Gujarat,Surat,Office Supplies,Binders,308,1,0,58
+ORD-20042,2024-01-07,2024-01-10,Same Day,CUST-1027,Rahul Gupta,Consumer,India,North,Uttar Pradesh,Lucknow,Office Supplies,Storage,14558,3,0.05,1380
+ORD-20035,2024-08-23,2024-08-27,Standard Class,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Furniture,Tables,71863,4,0.1,-4002
+ORD-20121,2024-05-06,2024-05-09,First Class,CUST-1064,Kabir Patil,Consumer,India,West,Maharashtra,Mumbai,Furniture,Tables,50471,3,0.1,-4780
+ORD-20293,2024-01-31,2024-02-07,Standard Class,CUST-1159,Zoya Reddy,Consumer,India,South,Kerala,Kochi,Technology,Phones,46191,1,0.05,6653
+ORD-20221,2024-11-08,2024-11-14,Same Day,CUST-1138,Rohan Sharma, Consumer ,India,North,Uttar Pradesh,Noida,Office Supplies,Binders,1681,1,0,428
+ORD-20141,2024-11-12,2024-11-15,First Class,CUST-1055,Zoya Nair,Corporate,India,West,Gujarat,Surat,Technology,Accessories,4146,1,0,985
+ORD-21076,2025-02-19,2025-02-21,Standard Class,CUST-1061,Zoya Khan,Home Office,India,South,Karnataka,Mysuru,Office Supplies,Paper,1277,1,0,346
+ORD-20288,2024-06-22,2024-06-26,Same Day,CUST-1134,Kabir Sharma,Home Office,India,West,Maharashtra,Nagpur,Office Supplies,Storage,10349,6,0.3,-131
+ORD-20109,2025-11-23,2025-11-29,Second Class,CUST-1079,Aditya Joshi,Corporate,India,West,Maharashtra,Mumbai,Furniture,Chairs,18268,2,0,2559
+ORD-20230,2024-12-07,2024-12-09,Standard Class,CUST-1025,Rohan Patil,Consumer,India,North,Punjab,Ludhiana,Technology,Laptops,58056,1,0,5212
+ORD-20503,2024-10-01,2024-10-08,Second Class,CUST-1130,Meera Nair, Consumer ,India,West,Maharashtra,Nagpur,Technology,Laptops,210816,4,0.05,21737
+ORD-20152,2025-11-23,2025-11-26,Same Day,CUST-1140,Uma Reddy,Home Office,India,West,Maharashtra,Mumbai,Technology,Accessories,31068,6,0,7260
+ORD-20508,2025-05-11,2025-05-14,Same Day,CUST-1111,Zoya Mehta,Home Office,India,West,Gujarat,Surat,Office Supplies,Storage,19684,4,0,2304
+ORD-20392,2024-06-21,2024-06-27,Second Class,CUST-1061,Zoya Khan,Home Office,India,South,Karnataka,Mysuru,Office Supplies,Storage,4234,2,0,545
+ORD-20381,2025-06-14,2025-06-15,First Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Furniture,Tables,106348,5,0.05,-7600
+ORD-20450,2025-03-08,2025-03-15,First Class,CUST-1178,Tara Sharma,Consumer,India,North,Punjab,Amritsar,Technology,Accessories,28455,5,0,5777
+ORD-20069,2024-07-04,2024-07-10,Same Day,CUST-1148,Ananya Nair,Consumer,India,West,Gujarat,Surat,Furniture,Chairs,12132,1,0,1572
+ORD-20590,2025-03-19,2025-03-24,Same Day,CUST-1001,Kavya Patil,Consumer,India,West,Maharashtra,Mumbai,Office Supplies,Storage,4179,3,0,609
+ORD-20331,2025-06-27,2025-07-01,Standard Class,CUST-1090,Aditya Sharma,Corporate,India,South,Karnataka,Bengaluru,Furniture,Bookcases,41511,3,0.3,-5618
+ORD-20752,2024-10-09,2024-10-10,Same Day,CUST-1148,Ananya Nair,Consumer,India,West,Gujarat,Surat,Furniture,Bookcases,31320,5,0.1,-836
+ORD-21037,2025-12-07,2025-12-08,First Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Furniture,Bookcases,30598,6,0.05,-1335
+ORD-20711,2024-03-01,2024-03-07,Second Class,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Furniture,Chairs,20360,2,0.3,-944
+ORD-20885,2025-04-20,2025-04-22,Standard Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Furniture,Tables,46342,2,0.2,-4888
+ORD-20388,2025-10-05,2025-10-07,Same Day,CUST-1003,Arjun Patil,Consumer,India,West,Gujarat,Ahmedabad,Furniture,Chairs,16206,3,0.3,255
+ORD-20815,2024-11-24,2024-11-26,Same Day,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Furniture,Tables,50861,6,0.2,-6146
+ORD-21030,2024-07-30,2024-08-02,First Class,CUST-1023,Zoya Gupta,Corporate,India,south,Maharashtra,Nagpur,Technology,Phones,95314,5,0.05,16419
+ORD-20202,2025-11-15,2025-11-19,First Class,CUST-1123,Zoya Nair,Consumer,India,North,Punjab,Ludhiana,Furniture,Bookcases,81125,5,0,1767
+ORD-21124,2024-06-13,2024-06-16,Standard Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Technology,Phones,38250,4,0.1,2843
+ORD-21072,2025-06-23,2025-06-26,Second Class,CUST-1092,Meera Sharma,Consumer,India,West,Maharashtra,Pune,Furniture,Bookcases,9986,2,0,-55
+ORD-20478,2024-09-18,2024-09-21,Same Day,CUST-1032,Kavya Sharma,Consumer,India,West,Gujarat,Ahmedabad,Technology,Phones,19953,1,0,2794
+ORD-20135,2024-12-14,2024-12-19,Standard Class,CUST-1169,Nikhil Gupta,Home Office,India,West,Maharashtra,Mumbai,Furniture,Tables,143537,6,0.1,-8601
+ORD-20117,2024-03-05,2024-03-09,Standard Class,CUST-1047,Meera Nair,Consumer,India,North,Uttar Pradesh,Noida,Technology,Accessories,2376,4,0.1,367
+ORD-21168,2025-01-03,2025-01-10,Second Class,CUST-1071,Isha Das,Consumer,India,North,Delhi,New Delhi,Office Supplies,Paper,2049,5,0.4,139
+ORD-20652,2025-03-30,2025-04-01,First Class,CUST-1152,Aditya Sharma,Corporate,India,West,Maharashtra,Pune,Technology,Phones,59398,2,0.1,5480
+ORD-21138,2024-03-18,2024-03-23,Same Day,CUST-1137,Vivaan Verma,Corporate,India,East,West Bengal,Siliguri,Furniture,Bookcases,15041,2,0.1,-1010
+ORD-20660,2024-02-14,2024-02-19,First Class,CUST-1131,Aditya Das,Corporate,India,South,Karnataka,Bengaluru,Furniture,Bookcases,41915,3,0.05,-729
+ORD-21075,2024-09-16,2024-09-17,First Class,CUST-1012,Kavya Gupta,Home Office,India,North,Uttar Pradesh,Lucknow,Technology,Laptops,247291,6,0.2,12201
+ORD-20952,2025-08-28,2025-09-02,Same Day,CUST-1021,Vikram Gupta,Consumer,India,West,Maharashtra,Mumbai,Office Supplies,Storage,10959,3,0.1,1014
+ORD-20599,2025-10-26,2025-10-28,Same Day,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Technology,Laptops,279072,6,0,25313
+ORD-20086,2025-12-29,2025-12-30,Same Day,CUST-1069,Aditya Das,Corporate,India,South,Karnataka,Bengaluru,Technology,Laptops,156044,5,0.2,519
+ORD-21065,2024-07-21,2024-07-25,Standard Class,CUST-1030,Vikram Das,Home Office,India,East,Odisha,Bhubaneswar,Office Supplies,Paper,1554,3,0,485
+ORD-20200,2024-01-06,2024-01-12,Same Day,CUST-1151,Kabir Joshi,Consumer,India,East,West Bengal,Siliguri,Technology,Accessories,9051,5,0.3,955
+ORD-20171,2025-01-06,2025-01-09,Standard Class,CUST-1123,Zoya Nair,Consumer,India,North,Punjab,Ludhiana,Furniture,Tables,144276,6,0,-396
+ORD-21003,2025-04-18,2025-04-23,First Class,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Furniture,Chairs,61588,6,0.05,5163
+ORD-20383,2024-01-07,2024-01-13,Same Day,CUST-1091,Uma Nair,Consumer,India,South,Karnataka,Mysuru,Office Supplies,Storage,26608,6,0.05,2804
+ORD-20506,2024-08-21,2024-08-25,Standard Class,CUST-1037,Uma Verma,Corporate,India,North,Delhi,New Delhi,Furniture,Chairs,9260,2,0,1268
+ORD-20340,2025-09-01,2025-09-02,Second Class,CUST-1149,Tara Patil,Home Office,India,West,Gujarat,Surat,Office Supplies,Paper,859,6,0.1,185
+ORD-20911,2024-12-20,2024-12-24,First Class,CUST-1106,Ananya Mehta,Corporate,India,North,Punjab,Amritsar,Furniture,Chairs,19703,4,0.05,1511
+ORD-20333,2024-02-28,2024-02-29,Same Day,CUST-1121,Tara Khan,Corporate,India,West,Maharashtra,Nagpur,Technology,Accessories,12748,4,0,3365
+ORD-20743,2025-06-01,2025-06-06,Standard Class,CUST-1034,Kavya Nair,Consumer,India,West,Maharashtra,Nagpur,Furniture,Chairs,13754,3,0.05,1574
+ORD-20180,2024-01-14,2024-01-19,First Class,CUST-1138,Rohan Sharma,Consumer,India,North,Uttar Pradesh,Noida,Office Supplies,Binders,3869,3,0.1,520
+ORD-20477,2024-11-10,2024-11-15,Standard Class,CUST-1176,Isha Khan,Corporate,India,West,Maharashtra,Nagpur,Technology,Accessories,5312,5,0.2,557
+ORD-20410,2024-11-21,2024-11-24,First Class,CUST-1095,Sanjay Patil,Corporate,India,West,Gujarat,Surat,Technology,Accessories,6093,2,0.3,534
+ORD-20160,2024-07-25,2024-08-01,First Class,CUST-1088,Zoya Joshi,Home Office,India,West,Maharashtra,Mumbai,Technology,Accessories,7879,6,0.3,625
